@@ -1,0 +1,16 @@
+title: "Structurally Different, Functionally Persistent: Capability Regions Under Model Optimization"
+authors_org: "Soongsil University"
+venue: "EACL 2027 (게재 승인; arXiv 2026)"
+year: 2026
+arxiv_id: '2611.27445'
+url: https://arxiv.org/abs/2611.27445
+abstract_ko: >-
+  언어 모델의 코딩 능력과 관련된 매개변수 영역이 양자화·가지치기·LoRA 적응 뒤에도 기능적으로 유지되는지 분석한다. 세 모델에서 영역의 매개변수 위치 변화와 해당 영역을 제거했을 때의 능력 저하를 분리해 측정한다.
+related_ids: []
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2611.27445
+  - type: paper
+    url: https://arxiv.org/html/2611.27445v1
+last_verified: '2026-11-23'
+verification_status: official-source

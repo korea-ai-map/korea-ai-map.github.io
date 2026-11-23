@@ -1,0 +1,19 @@
+name: Ko-MultimodalMind2Web 데이터
+organization_id: kaist-mlp-lab
+category: multimodal
+description_ko: >-
+  한국어 사용자 요청과 브라우저 화면·행동 이력을 짝지은 사람 시연 데이터.
+  549개 과업·144개 사이트의 기록 14,042단계 중 이동·대기·종료를 제외한
+  12,905단계를 오프라인 채점 대상으로 제공한다. 표적 상자와 대체 정답을 검토했으며
+  전체 압축 자료·통계·채점 코드를 공개한다. 뷰어는 10개 예시만 표시하고
+  Ko-Screenspot 등과 원천 시연을 공유한다.
+# 카드의 private 안내와 달리 검증일에는 API private/gated=false 및 전체 파일의 무인증 206 응답을 확인.
+languages:
+  - ko
+license: CC-BY-4.0
+url: https://huggingface.co/datasets/KORMo-VL/Ko-MultimodalMind2Web
+sources:
+  - type: huggingface
+    url: https://huggingface.co/datasets/KORMo-VL/Ko-MultimodalMind2Web
+last_verified: '2026-11-23'
+verification_status: official-source

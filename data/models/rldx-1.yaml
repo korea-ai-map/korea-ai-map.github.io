@@ -1,42 +1,55 @@
 name: RLDX-1
 organization_id: rlwrld
 model_family: RLDX
+release_date: '2026-05-06'
 status: active
 modalities:
+  - text
   - image
   - video
+  - structured-data
 tasks:
   - dexterous-manipulation
   - robot-control
 parameter_count:
-  value: null
-  disclosure: undisclosed
+  # 대표 RLDX-1-PT 사전학습 체크포인트 기준이다.
+  value: 6900000000
+  disclosure: confident
 context_length:
   value: null
   confidence: not-applicable
 availability:
   api: false
-  weights: false
+  weights: true
   demo: false
 license:
-  name: proprietary
-  commercial_use: unknown
+  name: RLWRLD Model License v1.0
+  commercial_use: prohibited
 deployment:
   cloud: false
   on_premise: true
 languages:
   - en
+base_model: Qwen/Qwen3-VL-8B-Instruct
+# 외산 VLM에 MSAT의 인지·물리·행동 스트림을 결합하고 로봇 데이터로 단계별 학습했다.
+# 공개 가중치의 v1.0 라이선스는 비상업 이용만 허용한다. 1.1의 v2.0 약관과 구분한다.
 benchmark_results: []
 links:
   official: https://www.rlwrld.ai
-  model_card: null
-  huggingface: null
-  github: null
-  paper: null
+  model_card: https://huggingface.co/RLWRLD/RLDX-1-PT
+  huggingface: https://huggingface.co/RLWRLD/RLDX-1-PT
+  github: https://github.com/RLWRLD/RLDX-1
+  paper: https://arxiv.org/abs/2605.03269
 sources:
   - type: official-website
     url: https://www.rlwrld.ai/en
   - type: press
     url: https://www.therobotreport.com/rlwrld-releases-rldx-1-a-dexterity-first-foundation-model-for-robot-hands/
-last_verified: '2026-07-22'
-verification_status: needs-review
+  - type: model-card
+    url: https://huggingface.co/RLWRLD/RLDX-1-PT
+  - type: official-docs
+    url: https://huggingface.co/RLWRLD/RLDX-1-PT/blob/main/LICENSE.md
+  - type: github
+    url: https://github.com/RLWRLD/RLDX-1/tree/v1.1.0
+last_verified: '2026-11-23'
+verification_status: official-source

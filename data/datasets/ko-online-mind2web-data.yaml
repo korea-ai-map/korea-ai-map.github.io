@@ -1,0 +1,18 @@
+name: Ko-Online-Mind2Web 데이터
+organization_id: kaist-mlp-lab
+category: domain-specific
+description_ko: >-
+  한국어 웹 에이전트의 실시간 수행 평가용 312개 요청·시작 URL·난도·범주 데이터.
+  한국어 화자들이 직접 작성하고 104개 사이트에서 시연했으며, 전체 과업은 별도 JSON으로 제공한다.
+  뷰어의 10개 과업은 예시이다. Ko-Screenspot·Ko-MultimodalMind2Web과 수집 프로젝트를 공유하며
+  실제 웹사이트와 에이전트 실행 환경은 자료에 포함되지 않는다.
+# 카드의 private 안내와 달리 검증일에는 API private/gated=false 및 전체 JSON의 무인증 접근을 확인.
+languages:
+  - ko
+license: CC-BY-4.0
+url: https://huggingface.co/datasets/KORMo-VL/Ko-Online-Mind2Web
+sources:
+  - type: huggingface
+    url: https://huggingface.co/datasets/KORMo-VL/Ko-Online-Mind2Web
+last_verified: '2026-11-23'
+verification_status: official-source

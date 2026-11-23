@@ -1,0 +1,48 @@
+name: KORMo-Web-9B
+organization_id: kaist-mlp-lab
+model_family: KORMo-Web
+# 가중치 업로드와 공개 전환 날짜를 구분할 공식 최초 배포 공지가 없어 출시일을 생략한다.
+status: active
+modalities:
+  - text
+  - image
+tasks:
+  - web-navigation
+  - gui-grounding
+  - tool-use
+  - agentic
+parameter_count:
+  # 모델명 크기와 별도로 공개 safetensors 전체 파라미터 수를 기록한다.
+  value: 9409813744
+  disclosure: confident
+context_length:
+  value: null
+  confidence: undisclosed
+availability:
+  api: false
+  weights: true
+  demo: false
+license:
+  name: Apache-2.0
+  commercial_use: allowed
+deployment:
+  cloud: true
+  on_premise: true
+languages:
+  - ko
+  - en
+base_model: Qwen/Qwen3.5-9B
+# 외산 Qwen3.5 가중치에서 출발한 국내 연구 모델이며 from-scratch 모델로 표시하지 않는다.
+# 1,000만 건 이상 한영 웹 요소 사전학습과 10만 건 이상 행동 궤적 학습을 수행했다.
+# DOM 없이 스크린샷으로 웹을 조작한다. 로컬 서빙 예시는 공개 호스팅 API로 간주하지 않는다.
+links:
+  model_card: https://huggingface.co/KORMo-VL/KORMo-Web-9B
+  huggingface: https://huggingface.co/KORMo-VL/KORMo-Web-9B
+  github: https://github.com/MLP-Lab/KORMo-Web-Extension
+sources:
+  - type: model-card
+    url: https://huggingface.co/KORMo-VL/KORMo-Web-9B
+  - type: github
+    url: https://github.com/MLP-Lab/KORMo-Web-Extension
+last_verified: '2026-11-23'
+verification_status: official-source

@@ -1,0 +1,19 @@
+title: "V-JEPA-LM: Video-Language Models That Read Dynamics Beyond Static, Text-Aligned Representations"
+authors_org: "Hanyang University"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2611.17831'
+url: https://arxiv.org/abs/2611.17831
+abstract_ko: >-
+  고정된 V-JEPA 영상 인코더에 담긴 방향·속도·순서·상태 변화 정보를 언어 모델이 활용하도록 반사실적 학습 데이터를 구성한다. 공개 영상의 변환으로 정답이 달라지는 쌍을 만들고 Qwen3·Llama 기반 영상 언어 모델의 동적 장면 이해를 평가한다.
+related_ids:
+  - llama-v-jepa-lm
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2611.17831
+  - type: paper
+    url: https://arxiv.org/html/2611.17831v1
+  - type: github
+    url: https://github.com/kkt94/Llama-V-JEPA-LM
+last_verified: '2026-11-23'
+verification_status: verified

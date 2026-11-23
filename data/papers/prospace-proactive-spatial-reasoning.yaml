@@ -1,0 +1,16 @@
+title: "Thinking in Streams: Proactive Spatial Reasoning with Vision-Language Models"
+authors_org: "Yonsei University"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2611.25865'
+url: https://arxiv.org/abs/2611.25865
+abstract_ko: >-
+  영상 스트림을 보며 사전에 주어진 공간 조건이 언제 성립하는지 판단하는 ProSpace를 제안한다. 물체·카메라·장면의 아홉 과제로 평가를 구성하고, 프레임에서 추정한 기하 정보와 KV 캐시의 공간 기억을 활용하는 방법을 분석한다.
+related_ids: []
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2611.25865
+  - type: paper
+    url: https://arxiv.org/html/2611.25865v1
+last_verified: '2026-11-23'
+verification_status: official-source

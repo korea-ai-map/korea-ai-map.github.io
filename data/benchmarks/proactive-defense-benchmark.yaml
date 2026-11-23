@@ -1,0 +1,18 @@
+name: Proactive Defense Benchmark against Deepfake Generation
+category: safety
+description_ko: >-
+  UNIST·중앙대 연구진이 딥페이크 생성 전 원본 이미지를 보호하는 방어 기법을 비교한 평가 체계.
+  대표 방어 7종과 생성기 8종을 대상으로 생성 방해, JPEG·흐림·잡음 후 강건성,
+  미지의 생성기로의 전이를 구분한다. 픽셀·지각·정체성·시각 품질 지표와
+  생성기 자체의 정체성 변화를 보정하는 CIDR을 사용하며 평가 코드·리더보드를 공개한다.
+  외부 데이터·생성기 가중치는 별도로 준비해야 하고 공개 코드의 라이선스는 미명시이다.
+url: https://proactivedefensebenchmark.github.io/
+sources:
+  - type: official-website
+    url: https://proactivedefensebenchmark.github.io/
+  - type: paper
+    url: https://arxiv.org/abs/2611.27253
+  - type: github
+    url: https://github.com/proactivedefensebenchmark/proactivedefensebenchmark
+last_verified: '2026-11-23'
+verification_status: official-source

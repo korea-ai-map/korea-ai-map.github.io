@@ -2,7 +2,7 @@ name_ko: 리얼월드
 name_en: RLWRLD
 organization_type: startup
 country: KR
-headquarters: Seoul
+headquarters: San Francisco (미국 본사) / Seoul (한국 사무소)
 website: https://www.rlwrld.ai
 founded_year: 2024
 ai_core_level: foundation_model
@@ -17,13 +17,20 @@ description_ko: >-
   5지 로봇손 조작에 특화. 2025년 해시드 주도로 LG전자·SKT·KDDI·ANA 등이 참여한 약 210억원 시드 투자와 함께 출범했다.
 models:
   - rldx-1
+  - rldx-1-1-pt
+  - rldx-1-1-pt-img
 products:
   - rlwrld-rldx-product
-open_source_links: []
+open_source_links:
+  - https://github.com/RLWRLD/DexBench
 sources:
   - type: official-website
     url: https://www.rlwrld.ai/en
   - type: press
     url: https://www.therobotreport.com/rlwrld-releases-rldx-1-a-dexterity-first-foundation-model-for-robot-hands/
-last_verified: '2026-07-22'
+  - type: official-blog
+    url: https://www.rlwrld.ai/ko/news/117
+  - type: github
+    url: https://github.com/RLWRLD/DexBench
+last_verified: '2026-11-23'
 verification_status: official-source

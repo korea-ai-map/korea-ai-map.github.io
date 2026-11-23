@@ -1,0 +1,49 @@
+name: KoTag 0.8B
+organization_id: gogamza
+model_family: KoTag
+release_date: '2026-11-03'
+status: active
+modalities:
+  - text
+tasks:
+  - token-classification
+  - word-spacing
+  - named-entity-recognition
+  - part-of-speech-tagging
+  - pii-detection
+parameter_count:
+  value: 852985920
+  disclosure: confident
+context_length:
+  value: null
+  confidence: undisclosed
+availability:
+  api: false
+  weights: true
+  demo: false
+license:
+  name: Apache-2.0
+  commercial_use: allowed
+deployment:
+  cloud: true
+  on_premise: true
+languages:
+  - ko
+base_model: Qwen/Qwen3.5-0.8B
+# 외산 backbone 전체를 1,709 step 학습하고 별도 255-way readout을 학습했다.
+# 생성 대신 문자·단어별 레이블을 한 번의 forward pass로 예측하는 17태스크 모델이다.
+# 11월 17일 v1.2에서 KDPII·합성 ko-pii-ner 데이터로 개인정보 마스킹을 추가했다.
+# 개인이 직접 수행한 연구로, 소속 회사 NAVER의 공식 모델로 취급하지 않는다.
+links:
+  model_card: https://huggingface.co/gogamza/kotag-0.8b
+  huggingface: https://huggingface.co/gogamza/kotag-0.8b
+  github: https://github.com/haven-jeon/PyKoSpacing
+sources:
+  - type: model-card
+    url: https://huggingface.co/gogamza/kotag-0.8b
+  - type: huggingface
+    url: https://huggingface.co/gogamza/kotag-0.8b/commits/main
+  - type: github
+    url: https://github.com/haven-jeon/PyKoSpacing
+last_verified: '2026-11-23'
+verification_status: official-source

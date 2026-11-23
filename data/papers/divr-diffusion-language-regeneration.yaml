@@ -1,0 +1,16 @@
+title: "Learning When Diffusion Language Models Should Regenerate"
+authors_org: "Seoul National University · KAIST"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2611.17320'
+url: https://arxiv.org/abs/2611.17320
+abstract_ko: >-
+  확산 언어 모델의 부분 생성 결과가 정답으로 이어질지 예측하는 검증기 DiVR를 제안한다. 생성 모델의 궤적과 최종 정답 여부로 검증기를 학습해 블록을 다시 생성할 시점과 남길 후보를 결정하며 추론 과제에서 평가한다.
+related_ids: []
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2611.17320
+  - type: paper
+    url: https://arxiv.org/html/2611.17320v1
+last_verified: '2026-11-23'
+verification_status: official-source

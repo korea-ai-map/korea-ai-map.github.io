@@ -1,0 +1,15 @@
+name: Ko-MultimodalMind2Web
+organization_id: kaist-mlp-lab
+category: multimodal
+description_ko: >-
+  KAIST MLP Lab의 한국어 웹 에이전트 오프라인 다음 행동 평가.
+  사람이 시연한 144개 사이트·549개 과업에서 채점 가능한 12,905단계를 제공한다.
+  화면·지시·이전 행동을 보고 동작과 표적·값을 예측하며, 허용된 대체 행동을 고려해
+  요소 정확도·단계 성공률·과업 성공률을 계산한다. 실제 웹의 종단 간 수행 평가와 구분되며
+  다른 KORMo 웹 평가와 수집 기반을 공유한다. 데이터는 CC BY 4.0이다.
+url: https://huggingface.co/datasets/KORMo-VL/Ko-MultimodalMind2Web
+sources:
+  - type: huggingface
+    url: https://huggingface.co/datasets/KORMo-VL/Ko-MultimodalMind2Web
+last_verified: '2026-11-23'
+verification_status: official-source

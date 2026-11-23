@@ -1,0 +1,19 @@
+title: 'Trinity: Human–Agent–Environment Alignment for Embodied Task Planning'
+authors_org: ETRI
+venue: Findings of EMNLP 2026
+year: 2026
+url: https://aclanthology.org/2026.findings-emnlp.237/
+abstract_ko: >-
+  사용자의 개인적 특성에 따라 같은 지시에도 서로 다른 적절한 계획이 필요한 문제를
+  Planning with Human Attributes로 정의하고 Trinity 평가를 제안한다. 물리적 환경뿐
+  아니라 사용자를 고려하는 장기 작업 계획 능력을 분석하며, 에이전트의 실패 유형과
+  설계 원칙을 정리한다. 2026년 10월 발표된 연구다.
+related_ids:
+  - etri
+sources:
+  - type: paper
+    url: https://aclanthology.org/2026.findings-emnlp.237/
+  - type: official-website
+    url: https://ksp.etri.re.kr/ksp/article/read?id=73522
+last_verified: '2026-11-23'
+verification_status: official-source

@@ -1,0 +1,15 @@
+name: Ko-Online-Mind2Web
+organization_id: kaist-mlp-lab
+category: multimodal
+description_ko: >-
+  KAIST MLP Lab이 한국어로 직접 작성·시연한 104개 웹사이트의 312개 과업으로
+  실제 웹 에이전트의 종단 간 성공을 평가한다. Online Mind2Web 형식을 따르며
+  로그인 없는 과업 풀에서 날짜에 종속된 14건을 제외했다. 웹 상태가 바뀔 수 있어
+  평가일과 판정 절차를 함께 보고해야 한다. 다른 KORMo 웹 평가와 수집 기반을 공유하며
+  과업별 범주는 결과 확인 후 정리된 탐색적 분류이다. 데이터는 CC BY 4.0이다.
+url: https://huggingface.co/datasets/KORMo-VL/Ko-Online-Mind2Web
+sources:
+  - type: huggingface
+    url: https://huggingface.co/datasets/KORMo-VL/Ko-Online-Mind2Web
+last_verified: '2026-11-23'
+verification_status: official-source

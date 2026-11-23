@@ -1,0 +1,22 @@
+title: "CADET: Construction of PCB Routing Instances with Executable Demonstrations"
+authors_org: "LG AI Research"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2611.16913'
+url: https://arxiv.org/abs/2611.16913
+abstract_ko: >-
+  PCB 합성 보드와 배선 엔진에서 실행할 수 있는 시연을 함께 생성하는 CADET를 제안한다. 설계 규칙 위반이 없는 합성 보드 10만 개의 RouteDemos를 구성하고 행동 복제 후 강화학습으로 배선 정책을 학습하며 실제 보드에서 평가한다.
+related_ids:
+  - lg-ai-research
+  - cadet-pcb-routing
+  - cadet
+  - pcbworld
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2611.16913
+  - type: paper
+    url: https://arxiv.org/html/2611.16913v1
+  - type: github
+    url: https://github.com/LGAI-Research/CADET
+last_verified: '2026-11-23'
+verification_status: verified

@@ -1,0 +1,16 @@
+title: "CANDID: Candidate-Driven Intervention for Disciplined Execution in Local Computer-Use Agents"
+authors_org: "Hanyang University"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2611.24977'
+url: https://arxiv.org/abs/2611.24977
+abstract_ko: >-
+  로컬 컴퓨터 사용 에이전트의 반복 행동과 성급한 완료 선언을 줄이는 실행 제어 방법이다. 실패 위험이 큰 시점에 대안 행동을 생성·선택하고, 후보들이 모두 완료에 동의할 때 종료하도록 하며 OSWorld에서 평가한다.
+related_ids: []
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2611.24977
+  - type: paper
+    url: https://arxiv.org/html/2611.24977v1
+last_verified: '2026-11-23'
+verification_status: official-source

@@ -1,5 +1,5 @@
 title: 'KORMo: Korean Open Reasoning Model for Everyone'
-authors_org: Korea University (NLP&AI Lab)
+authors_org: KAIST (MLP Lab·NLPCL Lab·U&I Lab) · SeoulTech
 venue: arXiv
 year: 2025
 arxiv_id: '2510.09426'
@@ -8,9 +8,11 @@ abstract_ko: 합성 데이터를 주로 사용해 학습한 10.8B 한국어·영
 related_ids:
   - kormo-10b
   - ultrafineweb-ko-synth
-  - korea-university-nlpai-lab
+  - kaist-mlp-lab
 sources:
   - type: paper
     url: https://arxiv.org/abs/2510.09426
-last_verified: '2026-07-22'
+  - type: paper
+    url: https://arxiv.org/html/2510.09426v1
+last_verified: '2026-11-23'
 verification_status: verified

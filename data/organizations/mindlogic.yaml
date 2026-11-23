@@ -1,0 +1,26 @@
+name_ko: 마인드로직
+name_en: Mindlogic
+organization_type: startup
+country: KR
+headquarters: Seoul
+website: https://mindlogic.ai/
+ai_core_level: ai_infrastructure
+categories:
+  - agent
+  - conversational-ai
+  - developer-tools
+status: active
+description_ko: >-
+  서울 소재 대화형 AI 기업. 개인·기관용 베이즈 플랫폼과 AI 상담원·아티스트 페르소나 서비스를 개발한다.
+  베이즈에서는 외부 AI 모델을 활용하는 에이전트 실행, 지식 연결, 앱 제작·배포와 기관별 접근 관리를 제공한다.
+models: []
+products:
+  - mindlogic-baze
+open_source_links: []
+sources:
+  - type: official-website
+    url: https://mindlogic.ai/
+  - type: official-website
+    url: https://baze.co/enterprise/
+last_verified: '2026-11-23'
+verification_status: official-source

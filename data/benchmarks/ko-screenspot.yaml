@@ -1,0 +1,14 @@
+name: Ko-Screenspot
+organization_id: kaist-mlp-lab
+category: multimodal
+description_ko: >-
+  KAIST MLP Lab의 한국어 웹 GUI 위치 지정 평가. 사람이 수집한 540개 과업에서
+  142개 웹사이트의 화면·한국어 지시 3,319쌍을 구성하고 예측 좌표가 정답 상자 안에
+  들어가는지 평가한다. ScreenSpot의 평가 형식을 따르며 다른 KORMo 웹 평가와 수집 기반을 공유한다.
+  10개 미리보기 외 전체 데이터와 채점 코드를 별도로 배포하며 데이터는 CC BY 4.0이다.
+url: https://huggingface.co/datasets/KORMo-VL/Ko-Screenspot
+sources:
+  - type: huggingface
+    url: https://huggingface.co/datasets/KORMo-VL/Ko-Screenspot
+last_verified: '2026-11-23'
+verification_status: official-source

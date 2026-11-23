@@ -1,0 +1,31 @@
+name_ko: 업스테이지 도큐먼트 클래시파이
+name_en: Upstage Document Classify
+organization_id: upstage
+description_ko: >-
+  업스테이지의 문서 분류 API. 사용자가 정의한 범주 이름과 설명을 바탕으로 스캔 이미지·PDF·Office·HWP/HWPX 문서의 유형을 판정해
+  후속 추출이나 업무 처리로 연결한다. 분류 체계를 바꿀 때 별도 템플릿이나 추가 학습을 요구하지 않는다.
+  2026년 11월 13일 261113 버전을 공개하고 기본 별칭을 갱신했다.
+categories:
+  - document-ai
+  - classification
+target_users:
+  - enterprise
+  - developer
+delivery_type:
+  - api
+models_used: []
+model_ownership: own-model
+pricing_public: true
+status: active
+website: https://console.upstage.ai/docs/capabilities/classify/document-classification
+sources:
+  - type: official-docs
+    url: https://console.upstage.ai/docs/capabilities/classify/document-classification
+  - type: api-docs
+    url: https://console.upstage.ai/api/document-classification
+  - type: official-docs
+    url: https://console.upstage.ai/docs/resources/changelog
+  - type: official-website
+    url: https://www.upstage.ai/pricing/api
+last_verified: '2026-11-23'
+verification_status: official-source

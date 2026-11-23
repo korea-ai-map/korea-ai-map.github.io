@@ -1,0 +1,17 @@
+title: "VMSA: Video Memory Skill Agent for Long Video Understanding"
+authors_org: "Seoul National University (IPAI·AIIS) · Samsung Advanced Institute of Technology · DGIST"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2611.27381'
+url: https://arxiv.org/abs/2611.27381
+abstract_ko: >-
+  긴 영상의 구간 설명·개체 사건·개체 중심 에피소드를 세 종류의 기억으로 구성하는 영상 질의응답 방법이다. 성공한 검색 궤적에서 기억 활용 절차를 추출해 재사용하며, 일주일 규모의 일인칭 영상을 포함한 일곱 벤치마크에서 평가한다.
+related_ids:
+  - snu-aiis
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2611.27381
+  - type: paper
+    url: https://arxiv.org/html/2611.27381v1
+last_verified: '2026-11-23'
+verification_status: official-source

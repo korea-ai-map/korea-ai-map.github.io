@@ -1,0 +1,25 @@
+name_ko: 에이아이스페라
+name_en: AI SPERA
+organization_type: startup
+country: KR
+headquarters: Seoul
+website: https://www.aispera.com/ko
+ai_core_level: ai_native
+categories:
+  - cybersecurity
+  - threat-intelligence
+status: active
+description_ko: >-
+  서울에 본사를 둔 AI 보안 기업. 인터넷 노출 자산과 위협 데이터를 수집·분석하는 Criminal IP를 개발하며,
+  공격 표면 관리와 위협 인텔리전스를 AI 조사·위험 우선순위 판단·보안 운영 자동화에 연결한다.
+models: []
+products:
+  - criminal-ip-aitem
+open_source_links: []
+sources:
+  - type: official-website
+    url: https://www.aispera.com/ko
+  - type: official-website
+    url: https://www.aispera.com/en/about
+last_verified: '2026-11-23'
+verification_status: official-source

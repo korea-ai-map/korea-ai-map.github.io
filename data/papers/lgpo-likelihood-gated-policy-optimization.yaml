@@ -1,0 +1,17 @@
+title: "Is the Importance Ratio Necessary for Stable Reinforcement Learning in LLMs?"
+authors_org: "KRAFTON · University of Wisconsin–Madison"
+venue: "NeurIPS 2026"
+year: 2026
+arxiv_id: '2611.15404'
+url: https://arxiv.org/abs/2611.15404
+abstract_ko: >-
+  언어 모델 강화학습에서 이전 정책의 우도를 계산하는 중요도 비율 대신 현재 우도 기반 게이트로 신뢰 영역을 제어하는 LGPO를 제안한다. 중요도 보정과 신뢰 영역의 역할을 분리하고, 완전 온폴리시 설정을 포함해 학습 안정성과 계산량을 분석한다.
+related_ids:
+  - krafton-ai
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2611.15404
+  - type: paper
+    url: https://arxiv.org/html/2611.15404v1
+last_verified: '2026-11-23'
+verification_status: official-source

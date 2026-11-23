@@ -1,0 +1,19 @@
+name: Proactive Defense Benchmark Evaluation
+repo_type: eval-tool
+url: https://github.com/proactivedefensebenchmark/proactivedefensebenchmark
+description_ko: >-
+  UNIST·중앙대학교 연구진의 선제적 딥페이크 방어 평가 구현. 이미지 교란 기반
+  방어를 여러 생성기에 적용하고 화이트박스 강건성과 전이성을 비교하는 실행
+  스크립트, 생성기 연결 코드, 평가 지표를 제공한다. 생성기 체크포인트와
+  평가 데이터는 각 원출처에서 별도로 준비해야 한다. 검증 시점에 코드의
+  별도 라이선스 파일은 확인되지 않았다.
+language: Python
+sources:
+  - type: github
+    url: https://github.com/proactivedefensebenchmark/proactivedefensebenchmark
+  - type: official-website
+    url: https://proactivedefensebenchmark.github.io/
+  - type: paper
+    url: https://arxiv.org/abs/2611.27253
+last_verified: '2026-11-23'
+verification_status: verified

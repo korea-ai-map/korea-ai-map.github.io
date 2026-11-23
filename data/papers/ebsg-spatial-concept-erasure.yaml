@@ -1,0 +1,16 @@
+title: "Example-Based Spatial Guidance for Training-Free Concept Erasure in Diffusion Models"
+authors_org: "KAIST"
+venue: "NeurIPS 2026"
+year: 2026
+arxiv_id: '2611.20623'
+url: https://arxiv.org/abs/2611.20623
+abstract_ko: >-
+  사용자가 수정할 수 있는 텍스트·이미지 예시 묶음으로 확산 모델의 특정 개념을 공간적으로 억제하는 추가 학습 없는 방법이다. 큰 개념을 세부 범주로 나누어 제어하고, 결과의 유해성뿐 아니라 내용 보존 여부도 살피는 시각 언어 모델 기반 평가를 제안한다.
+related_ids: []
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2611.20623
+  - type: paper
+    url: https://arxiv.org/html/2611.20623v1
+last_verified: '2026-11-23'
+verification_status: official-source

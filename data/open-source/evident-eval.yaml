@@ -1,0 +1,19 @@
+name: EVIDENT Evaluation Pipeline
+organization_id: kaist-mlp-lab
+repo_type: eval-tool
+url: https://github.com/yerinNam/EVIDENT
+description_ko: >-
+  KAIST 연구진의 GUI 에이전트 근거 기반 평가 구현. 실행 기록의 화면에서 관찰된
+  근거를 추출하고 최종 답변의 주장과 연결한 뒤 평가 기준에 따라 판정하는 3단계
+  파이프라인을 제공한다. 단일 실행과 배치 평가, 로컬 vLLM 및 API 평가 모델을
+  지원한다. 검증 시점에 코드의 별도 라이선스 파일은 확인되지 않았다.
+language: Python
+sources:
+  - type: github
+    url: https://github.com/yerinNam/EVIDENT
+  - type: paper
+    url: https://arxiv.org/abs/2611.20488
+  - type: paper
+    url: https://arxiv.org/html/2611.20488v1
+last_verified: '2026-11-23'
+verification_status: verified

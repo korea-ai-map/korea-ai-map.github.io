@@ -1,0 +1,19 @@
+name: EVIDENT 과업 메타데이터
+organization_id: kaist-mlp-lab
+category: domain-specific
+description_ko: >-
+  GUI·웹 에이전트의 증거 기반 평가를 위한 한국어 150건·영어 70건의 과업 정의.
+  요청·시작 URL·사용자 의도·근거 확인 항목을 제공한다. 두 명이 작성·교차 검토하고
+  별도 검수자가 표본을 검증했다. 공개 JSON은 과업 메타데이터이며
+  에이전트 실행 궤적이나 스크린샷을 포함하지 않는다. 재사용 라이선스는 미명시이다.
+languages:
+  - ko
+  - en
+url: https://huggingface.co/datasets/KORMo-VL/EVIDENT
+sources:
+  - type: huggingface
+    url: https://huggingface.co/datasets/KORMo-VL/EVIDENT
+  - type: github
+    url: https://github.com/yerinNam/EVIDENT
+last_verified: '2026-11-23'
+verification_status: official-source

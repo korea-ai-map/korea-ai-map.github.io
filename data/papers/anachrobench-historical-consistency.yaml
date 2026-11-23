@@ -1,0 +1,16 @@
+title: "AnachroBench: Evaluating Historical Consistency in Large Vision-Language Models"
+authors_org: "Chung-Ang University"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2611.21292'
+url: https://arxiv.org/abs/2611.21292
+abstract_ko: >-
+  역사 사진과 현대 물체를 삽입한 사진을 짝지어 시각 언어 모델의 시대·국가 일관성 판단을 평가한다. 여덟 국가의 이미지 1,600쌍으로 삽입 물체를 알아보는 능력과 그 물체가 시대에 맞지 않음을 판단하는 능력을 구분한다.
+related_ids: []
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2611.21292
+  - type: paper
+    url: https://arxiv.org/html/2611.21292v1
+last_verified: '2026-11-23'
+verification_status: official-source

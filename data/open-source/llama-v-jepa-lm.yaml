@@ -1,0 +1,20 @@
+name: Llama-V-JEPA-LM
+repo_type: github-repo
+url: https://github.com/kkt94/Llama-V-JEPA-LM
+description_ko: >-
+  한양대학교 연구진의 V-JEPA 기반 영상 이해 연구 구현. 고정된 V-JEPA 2.1
+  영상 인코더와 언어 모델을 연결하는 모델·전처리 코드, 반사실적 학습 자료
+  생성, 학습·평가·추론 절차를 제공한다. 모델 연결 코드는 Apache-2.0,
+  수정된 V-JEPA 인코더는 MIT이며 기반 언어 모델에는 원래 조건이 적용된다.
+  README는 학습 데이터 조건에 따라 공개 가중치를 연구·비상업 용도로 안내한다.
+language: Python
+license: Apache-2.0 (model code); MIT (V-JEPA encoder); weights and datasets separately licensed
+sources:
+  - type: github
+    url: https://github.com/kkt94/Llama-V-JEPA-LM
+  - type: github
+    url: https://github.com/kkt94/Llama-V-JEPA-LM/blob/main/LICENSE
+  - type: paper
+    url: https://arxiv.org/abs/2611.17831
+last_verified: '2026-11-23'
+verification_status: verified

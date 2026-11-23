@@ -1,0 +1,18 @@
+name: DexBench 시연 데이터
+organization_id: rlwrld
+category: multimodal
+description_ko: >-
+  리얼월드 DexBench의 15개 정밀 조작 과업별 240회, 총 3,600개 시연·2,947,227프레임 데이터.
+  RB-Y1 이동형 양팔 로봇과 WUJI 손의 66개 관절 상태·동작 및 4개 카메라 영상을
+  LeRobot v3.0 형식으로 제공한다. 과업별 자료와 multitask 통합본은 같은 시연이므로 합산하지 않는다.
+  별도 시뮬레이션 자산의 권리는 이 데이터의 CC BY 4.0과 구분된다.
+languages: []
+license: CC-BY-4.0
+url: https://huggingface.co/datasets/RLWRLD/DexBench-datasets
+sources:
+  - type: huggingface
+    url: https://huggingface.co/datasets/RLWRLD/DexBench-datasets
+  - type: github
+    url: https://github.com/RLWRLD/DexBench
+last_verified: '2026-11-23'
+verification_status: official-source

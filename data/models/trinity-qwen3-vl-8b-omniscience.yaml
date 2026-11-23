@@ -1,0 +1,48 @@
+name: Trinity-Qwen3-VL-8B-OmniScience
+organization_id: etri
+model_family: Trinity
+release_date: '2026-11-11'
+status: active
+modalities:
+  - image
+  - text
+tasks:
+  - visual-question-answering
+  - reasoning
+  - scientific-reasoning
+parameter_count:
+  value: 8767123696
+  disclosure: confident
+context_length:
+  value: null
+  confidence: undisclosed
+availability:
+  api: false
+  weights: true
+  demo: false
+license:
+  name: Apache-2.0
+  commercial_use: allowed
+deployment:
+  cloud: true
+  on_premise: true
+languages:
+  - en
+base_model: Qwen/Qwen3-VL-8B-Instruct
+# 외산 VLM 기반이지만 질문자·해결자·EMA 검증자의 자체 검증 학습 루프를 제안한 ETRI 연구 모델이다.
+# 300개 형식 예시로 준비 학습 후 OmniScience의 질문·정답을 사용하지 않고 이미지로만
+# GSPO 300 step을 수행했다. 언어 LoRA를 학습·병합하며 시각 인코더는 고정했다.
+# 평가 수치는 단일 실행 및 프롬프트·후처리 의존성이 있어 일반 성능 주장으로 옮기지 않는다.
+links:
+  model_card: https://huggingface.co/etri-vilab/Trinity-Qwen3-VL-8B-OmniScience
+  huggingface: https://huggingface.co/etri-vilab/Trinity-Qwen3-VL-8B-OmniScience
+  paper: https://arxiv.org/abs/2610.04469
+sources:
+  - type: model-card
+    url: https://huggingface.co/etri-vilab/Trinity-Qwen3-VL-8B-OmniScience
+  - type: paper
+    url: https://arxiv.org/abs/2610.04469
+  - type: huggingface
+    url: https://huggingface.co/etri-vilab/Trinity-Qwen3-VL-8B-OmniScience/commits/main
+last_verified: '2026-11-23'
+verification_status: official-source

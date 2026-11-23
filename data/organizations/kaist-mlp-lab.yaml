@@ -1,0 +1,35 @@
+name_ko: KAIST 멀티모달 자연어처리 연구실 (MLP Lab)
+name_en: KAIST Multimodal Language Processing Lab
+organization_type: university-lab
+country: KR
+headquarters: Daejeon
+website: https://kaist-mlplab.github.io/
+ai_core_level: research_only
+categories:
+  - natural-language-processing
+  - multimodal
+  - web-agent
+  - evaluation
+status: active
+description_ko: >-
+  임경태 교수가 이끄는 KAIST 멀티모달 자연어처리 연구실.
+  KORMo와 KORMo-VL 프로젝트, 한국어 웹 에이전트 및 근거 기반 평가를 연구하며
+  모델·데이터·평가 코드를 공개한다.
+models:
+  - kormo-10b
+  - kormo-web-11b
+  - kormo-web-4b
+  - kormo-web-9b
+products: []
+open_source_links:
+  - https://github.com/MLP-Lab/KORMo-Web-Extension
+  - https://github.com/yerinNam/EVIDENT
+sources:
+  - type: official-website
+    url: https://kaist-mlplab.github.io/
+  - type: official-website
+    url: https://sites.google.com/view/aailab
+  - type: huggingface
+    url: https://huggingface.co/KORMo-VL
+last_verified: '2026-11-23'
+verification_status: official-source

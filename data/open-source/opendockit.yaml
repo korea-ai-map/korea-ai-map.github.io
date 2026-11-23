@@ -1,0 +1,22 @@
+name: OpenDocKit
+repo_type: github-repo
+url: https://github.com/hyeonsang010716/OpenDocKit
+description_ko: >-
+  서울 기반 개발자 Hyeonsang Cho가 공개한 LLM·RAG용 문서 변환 Python 라이브러리.
+  직접 구현한 HWP 5.x 파서와 HWPX·PDF·Office 등의 처리기로 문서 구조를 Markdown과 페이지·슬라이드·시트 단위 결과로 변환한다.
+  기본 변환은 모델·GPU 없이 로컬에서 수행하며, 비전 모델 연결과 LangChain·LlamaIndex·MCP 연동은 선택 기능이다.
+  2026년 11월 23일 0.3.15에서 문서 평가 코드와 Windows 지원 등을 추가했다.
+  코드는 MIT이며 선택 설치하는 HEIC/HEIF 코덱에는 별도 GPL/LGPL 조건이 적용된다.
+language: Python
+license: MIT
+sources:
+  - type: github
+    url: https://github.com/hyeonsang010716/OpenDocKit
+  - type: github
+    url: https://github.com/hyeonsang010716
+  - type: github
+    url: https://github.com/hyeonsang010716/OpenDocKit/blob/main/LICENSE
+  - type: github
+    url: https://github.com/hyeonsang010716/OpenDocKit/blob/main/CHANGELOG.md
+last_verified: '2026-11-23'
+verification_status: official-source

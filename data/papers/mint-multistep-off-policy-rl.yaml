@@ -1,0 +1,16 @@
+title: "MINT: Meeting-time Indicators for Truncation in Multi-Step Off-Policy RL"
+authors_org: "Seoul National University · Korea University"
+venue: "NeurIPS 2026"
+year: 2026
+arxiv_id: '2611.24413'
+url: https://arxiv.org/abs/2611.24413
+abstract_ko: >-
+  다단계 오프폴리시 강화학습에서 연속적인 추적 계수의 곱 대신 결합된 행동·목표 궤적의 만남을 기준으로 중단하는 지표를 제안한다. 전이 모델 없이 구현하는 근사 규칙과 수렴 조건을 제시하고 연속 제어·Atari·오프라인 과제에서 평가한다.
+related_ids: []
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2611.24413
+  - type: paper
+    url: https://arxiv.org/html/2611.24413v1
+last_verified: '2026-11-23'
+verification_status: official-source

@@ -1,0 +1,51 @@
+name: KORMo-Web-11B
+organization_id: kaist-mlp-lab
+model_family: KORMo-Web
+# 가중치 업로드와 공개 전환 날짜를 구분할 공식 최초 배포 공지가 없어 출시일을 생략한다.
+status: active
+modalities:
+  - text
+  - image
+tasks:
+  - web-navigation
+  - gui-grounding
+  - tool-use
+  - agentic
+parameter_count:
+  # 모델명 크기와 별도로 공개 safetensors 전체 파라미터 수를 기록한다.
+  value: 11191119728
+  disclosure: confident
+context_length:
+  value: 131072
+  confidence: confident
+availability:
+  api: false
+  weights: true
+  demo: false
+license:
+  name: Apache-2.0
+  commercial_use: allowed
+deployment:
+  cloud: true
+  on_premise: true
+languages:
+  - ko
+  - en
+base_model: KORMo-VL/KORMo-VL
+# 독자 사전학습 KORMo-10B 언어 모델에 SigLIP 시각 인코더를 결합한 KORMo-VL 계열이다.
+# 언어·시각 이해 능력을 유지하며 한국어 추론 및 웹 행동 능력을 학습했다.
+# 1,000만 건 이상 한영 웹 요소 사전학습과 10만 건 이상 행동 궤적 학습을 수행했다.
+# DOM 없이 스크린샷으로 웹을 조작한다. 로컬 서빙 예시는 공개 호스팅 API로 간주하지 않는다.
+links:
+  model_card: https://huggingface.co/KORMo-VL/KORMo-Web-11B
+  huggingface: https://huggingface.co/KORMo-VL/KORMo-Web-11B
+  github: https://github.com/MLP-Lab/KORMo-Web-Extension
+sources:
+  - type: model-card
+    url: https://huggingface.co/KORMo-VL/KORMo-Web-11B
+  - type: github
+    url: https://github.com/MLP-Lab/KORMo-Web-Extension
+  - type: official-docs
+    url: https://huggingface.co/KORMo-VL/KORMo-Web-11B/blob/main/config.json
+last_verified: '2026-11-23'
+verification_status: official-source

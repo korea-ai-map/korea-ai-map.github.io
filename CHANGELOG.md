@@ -8,6 +8,11 @@
 ## [2026.11]
 
 ### Added
+- **11월 23일 모델 보강 11건**: Solar Mini 4.5 Preview, K-EXAONE 2.5, KORMo-Web 3종, RLDX 1.1 사전학습 모델 2종, ThakiOCR G2M R3, KoTag, Yejin 8B v3 Base, Trinity OmniScience를 추가. 독자 학습과 외산 기반 후속학습을 구분하고 공개 전환일이 불명확하면 출시일을 생략. API·가중치별 이용 조건과 미리보기 종료 예정일을 기록.
+- **한국어 웹·로봇 평가 자산**: Ko-Screenspot·Ko-MultimodalMind2Web·Ko-Online-Mind2Web·EVIDENT 및 DexBench·Proactive Defense 벤치마크 6건과 데이터셋 7건을 추가. 공유 원천 시연, 뷰어 예시와 전체 배포 규모, 학습 시연과 평가 시작 조건, 자산별 이용 조건을 구분.
+- **제품·개발 도구 보강**: AITEM·이지아이·베이즈·Upstage Information Extract·Document Classify 제품 5건을 추가. KORMo-Web Extension·DexBench·EVIDENT·CADET·MoMoVL·V-JEPA-LM·Proactive Defense·OpenDocKit의 공개 코드 8건을 연결하고 미명시 라이선스와 외부 구성요소를 표시.
+- **국내 연구 논문 23건 보강**: 최근 arXiv 등록 21편과 10월 발표된 서로 다른 Trinity 연구 2편을 추가. EVIDENT·CADET·Proactive Defense를 배포된 자산과 연결하고, 2027년 학회 게재 승인과 2026년 사전공개를 구분. PAIR 등 코드·데이터가 공개 예정인 연구는 논문만 수록.
+- **개발 조직 6곳**: KAIST MLP Lab·예진·gogamza·에이아이스페라·더화이트커뮤니케이션·마인드로직을 추가.
 - **11월 12일 모델 보강 6건**: Raon-1 nano, KURE-Sparse-nano-inference-free, LG AI연구원의 CADET·PCBWorld 배선 정책, Zoro-1, ThakiOCR-KOEN-V1-Dense를 추가. 원 모델·공동 학습 기여와 실제 가중치 제공을 확인하고, 최초 공개일이 불명확한 모델은 날짜를 추정하지 않음. LG 가중치의 비상업 조건과 Zoro의 승인형 배포·데모 오류 상태를 명시.
 - **11월 제품·개발 도구**: 포스트에이아이의 SONA AI와 코벳의 엑스칼리버 2.0을 개발·운영 조직과 연결. ETRI TANGO2와 음성 보호 연구 MUTE의 공개 구현을 추가하고 코드·구성요소별 이용 조건을 구분.
 - **한국어 학습 데이터**: ENERZAi의 UltraData 에이전트 한국어 번역·정제 데이터와 pathcosmos의 사전학습 코퍼스를 추가. 외부 원천 계보, 접근 승인, 알려진 번역 오류, 원천별 라이선스·귀속 확인 범위를 기록하고 에너자이 조직을 연결.
@@ -17,9 +22,11 @@
 - **평가·데이터 자산**: K-Prism·KMME·KoEVD-Vision100 벤치마크, KoMMERCE·AI Hub 금융거래 합성데이터·ICIR-MCQ 데이터셋을 추가. 발표일과 최초 공개일, 부분집합 중복, 합성 이미지·사람 검수 범위 및 이용 조건을 구분.
 - **공개 코드 4건**: K-Prism 평가 도구, local-jev-bench, InstantHand, Axis-LoRA를 추가. 코드·데이터·모델별 라이선스와 미명시 라이선스를 구분하고 외산 평가 대상 모델을 국내 모델로 등재하지 않음.
 - **국내 연구 논문 12건**: TOPSD·Axis-LoRA·InstantHand·DreamX·Image Retrieval Heads·LeNO·Distilled Students·TRACK·Asynchronous Flow Map Language Models·PEEL·KEEPER·SciGraphSelect를 원문 소속과 제출일 기준으로 추가. 실제 공개된 데이터·코드만 별도 자산으로 연결.
-- **데이터 확충**: 조직 164 · 모델 222 · 제품 86 · 오픈소스 79 · 데이터셋 137 · 벤치마크 36 · 논문 347 (합계 1071).
+- **데이터 확충**: 조직 170 · 모델 233 · 제품 91 · 오픈소스 87 · 데이터셋 144 · 벤치마크 42 · 논문 370 (합계 1137).
 
 ### Changed
+- Solar Mini·Solar Pro 2·Solar Pro 3의 10월 30일 API 지원 종료를 공식 변경 이력에 따라 `deprecated`로 반영. CADET의 독립 코드·논문, EXAONE Tabular API 및 RLDX-1의 공개 가중치·라이선스를 갱신.
+- KORMo-10B·UltraFineWeb 및 관련 논문을 실제 개발 연구실과 연결하고, 기존 논문의 잘못된 소속 표기를 정정. 리얼월드의 미국 본사·한국 사무소 표기와 조직별 자산 연결을 갱신.
 - PCBWorld의 현재 공개 코드 라이선스를 BSD-3-Clause로 갱신하고, 별도 엔진의 GPLv3 및 모델 가중치의 비상업 조건과 구분. PCBWorld 논문·정책 모델·공개 구현을 연결.
 - KRAFTON AI·고려대 NLP & AI Lab·LG AI연구원·트릴리온랩스·타키클라우드·ETRI의 자산 연결과 검증일을 갱신.
 - K-MIND Dyadic에 KETI 공식 발표를 보강하고, KoEVD 발화 수 설명을 정정. KoEVD-Compact의 주 과업 400건·선택적 도구 진단 200건은 원본과 겹치는 파생 평가로 기존 항목에 반영.

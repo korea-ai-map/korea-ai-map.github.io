@@ -1,0 +1,48 @@
+name: Yejin Korean 8B v3 Base
+organization_id: yejin
+model_family: Yejin
+release_date: '2026-10-03'
+status: active
+modalities:
+  - text
+tasks:
+  - text-generation
+parameter_count:
+  # 공개 safetensors 총수. 모델 카드의 근삿값 7.52B와 구분한다.
+  value: 7241740288
+  disclosure: confident
+context_length:
+  value: 4096
+  confidence: confident
+availability:
+  api: false
+  weights: true
+  demo: false
+license:
+  name: Apache-2.0
+  commercial_use: allowed
+deployment:
+  cloud: true
+  on_premise: true
+languages:
+  - ko
+  - en
+base_model: from-scratch
+# Qwen3 계열 아키텍처를 사용하되 외부 가중치를 초기화에 사용하지 않았다.
+# 자체 64,000 어휘 BPE와 무작위 초기 가중치로 H200 8대에서 학습했다.
+# 10월 3일 Release 커밋은 40,000 step / 83.89B token Base 체크포인트이다.
+# 회사가 별도로 설명하는 138.4B 누적 전문지식 학습 모델과 혼동하지 않는다.
+# 지시 학습 전 Base 모델이므로 대화 모델로 표시하지 않는다.
+links:
+  official: https://www.yejinai.com/technology/foundation-model
+  model_card: https://huggingface.co/cooler8/yejin-korean-8b-v3-base
+  huggingface: https://huggingface.co/cooler8/yejin-korean-8b-v3-base
+sources:
+  - type: official-website
+    url: https://www.yejinai.com/technology/foundation-model
+  - type: model-card
+    url: https://huggingface.co/cooler8/yejin-korean-8b-v3-base
+  - type: huggingface
+    url: https://huggingface.co/cooler8/yejin-korean-8b-v3-base/commits/main
+last_verified: '2026-11-23'
+verification_status: official-source

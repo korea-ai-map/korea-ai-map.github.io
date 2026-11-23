@@ -1,0 +1,19 @@
+title: "MoMoVL: Modality-Aware Adaptive Compression for On-Device Sparsely-Activated Vision-Language Models"
+authors_org: "Korea University · Gachon University"
+venue: "Findings of WSDM 2027 (게재 승인; arXiv 2026)"
+year: 2026
+arxiv_id: '2611.23695'
+url: https://arxiv.org/abs/2611.23695
+abstract_ko: >-
+  MoE 시각 언어 모델에서 전문가별 활성화와 영상·텍스트 모달리티별 양자화 민감도를 함께 고려하는 혼합 정밀도 압축 방법이다. 기기 메모리 예산에 맞춰 비트 폭을 배정하고 정확도와 압축률의 관계를 평가한다.
+related_ids:
+  - momovl
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2611.23695
+  - type: paper
+    url: https://arxiv.org/html/2611.23695v1
+  - type: github
+    url: https://github.com/sco-edge/MoMoVL
+last_verified: '2026-11-23'
+verification_status: verified

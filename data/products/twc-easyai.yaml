@@ -1,0 +1,28 @@
+name_ko: 이지아이
+name_en: easyai
+organization_id: the-white-communication
+description_ko: >-
+  더화이트커뮤니케이션이 기존 클라우드게이트를 개편해 2026년 11월 선보인 AI 고객서비스 플랫폼.
+  챗봇·전화 상담, 상담 요약·상담사 이관, 고객의 소리(VOC) 분석과 맞춤형 CRM을 연결한다.
+  공식 문서에 Gemma 기반 로컬 처리·RAG와 GPT 연동을 명시하며, 고객사 데이터에 기반한 응답과 상담 운영을 제공한다.
+categories:
+  - customer-service
+  - speech
+  - data-analysis
+  - workflow-automation
+target_users:
+  - enterprise
+  - customer-support-team
+delivery_type:
+  - saas
+models_used: []
+model_ownership: external-model
+status: active
+website: https://thewc.co.kr/easyai/
+sources:
+  - type: official-website
+    url: https://thewc.co.kr/easyai/
+  - type: official-blog
+    url: https://thewc.co.kr/더화이트커뮤니케이션-고객-상담부터-crm까지-연결하/
+last_verified: '2026-11-23'
+verification_status: official-source

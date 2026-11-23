@@ -33,11 +33,16 @@ languages: []
 links:
   model_card: https://huggingface.co/LG-AI-Research/CADET
   huggingface: https://huggingface.co/LG-AI-Research/CADET
-  github: https://github.com/LGAI-Research/PCBWorld
+  github: https://github.com/LGAI-Research/CADET
+  paper: https://arxiv.org/abs/2611.16913
 sources:
   - type: model-card
     url: https://huggingface.co/LG-AI-Research/CADET
   - type: official-docs
     url: https://huggingface.co/LG-AI-Research/CADET/blob/main/LICENSE
-last_verified: '2026-11-12'
+  - type: github
+    url: https://github.com/LGAI-Research/CADET
+  - type: paper
+    url: https://arxiv.org/abs/2611.16913
+last_verified: '2026-11-23'
 verification_status: official-source

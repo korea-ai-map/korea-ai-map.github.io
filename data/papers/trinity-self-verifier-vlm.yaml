@@ -1,0 +1,21 @@
+title: 'Trinity: Self-Evolving Vision-Language Models with a Self-Verifier'
+authors_org: ETRI · KAIST · DeepAuto.ai
+venue: NeurIPS 2026 Workshop on Agentic AI for Biological Discovery
+year: 2026
+arxiv_id: '2610.04469'
+url: https://arxiv.org/abs/2610.04469
+abstract_ko: >-
+  하나의 시각 언어 모델을 질문자·해결자·검증자로 나누어 라벨 없는 이미지에서
+  스스로 학습 자료를 만드는 Trinity를 제안한다. 정책의 지수이동평균을 검증자로
+  사용해 질문의 이미지 근거와 답의 정확성을 확인하고, 참조 답과 합의가 충돌할 때
+  판정한다. 2026년 10월 최초 제출된 연구다.
+related_ids:
+  - etri
+  - trinity-qwen3-vl-8b-omniscience
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2610.04469
+  - type: paper
+    url: https://arxiv.org/html/2610.04469v1
+last_verified: '2026-11-23'
+verification_status: official-source

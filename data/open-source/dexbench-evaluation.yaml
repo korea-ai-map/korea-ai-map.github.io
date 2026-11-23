@@ -1,0 +1,20 @@
+name: DexBench 평가 환경
+organization_id: rlwrld
+repo_type: eval-tool
+url: https://github.com/RLWRLD/DexBench
+description_ko: >-
+  리얼월드가 공개한 15개 산업 정밀 조작 과업의 실행·채점 및 OpenXR 원격조작 구현.
+  Isaac Lab-Arena·Newton 기반 시뮬레이터에 외부 정책 서버를 연결하고 고정된 시작 상태로 평가한다.
+  RT 코어를 갖춘 NVIDIA GPU가 필요하며 데이터 생성·모델 학습 스크립트는 포함되지 않는다.
+  리얼월드 작성 코드는 Apache-2.0이고 데이터·자산·모델·런타임 구성요소의 조건은 별도이다.
+language: Python
+license: Apache-2.0 (RLWRLD-authored code; components separately licensed)
+sources:
+  - type: github
+    url: https://github.com/RLWRLD/DexBench
+  - type: official-website
+    url: https://dexbench.ai/
+  - type: huggingface
+    url: https://huggingface.co/datasets/RLWRLD/DexBench-assets
+last_verified: '2026-11-23'
+verification_status: official-source

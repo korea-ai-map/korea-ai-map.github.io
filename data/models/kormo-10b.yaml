@@ -1,5 +1,5 @@
 name: KORMo-10B
-organization_id: kaist
+organization_id: kaist-mlp-lab
 model_family: KORMo
 release_date: '2025-10-13'
 status: active
@@ -41,5 +41,5 @@ sources:
     url: https://arxiv.org/abs/2510.09426
   - type: github
     url: https://github.com/MLP-Lab/KORMo-tutorial
-last_verified: '2026-07-23'
+last_verified: '2026-11-23'
 verification_status: verified

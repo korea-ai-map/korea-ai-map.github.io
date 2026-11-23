@@ -1,0 +1,17 @@
+title: "Refin3R: Geometry-Guided Refinement for Feed-Forward 3D Reconstruction"
+authors_org: "KAIST AI"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2611.23051'
+url: https://arxiv.org/abs/2611.23051
+abstract_ko: >-
+  SfM의 희소한 기하 정보를 이용해 순방향 3차원 재구성 모델의 조밀한 점 지도를 보정한다. 영상 격자의 2차원 분기와 다중 시점 SfM 점을 다루는 3차원 분기가 정보를 교환하며, 실내·실외 및 사람·수술 장면에서 평가한다.
+related_ids:
+  - kaist
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2611.23051
+  - type: paper
+    url: https://arxiv.org/html/2611.23051v1
+last_verified: '2026-11-23'
+verification_status: official-source

@@ -1,0 +1,16 @@
+title: "Latent Action Policies from Suboptimal Data"
+authors_org: "Korea University · Microsoft Research Asia"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2611.24482'
+url: https://arxiv.org/abs/2611.24482
+abstract_ko: >-
+  행동 라벨이 없는 영상에서 학습한 잠재 행동 공간에 오프라인 강화학습을 적용할 때의 실행 불가능한 행동과 보상 혼합 문제를 분석한다. 관측된 상태·잠재 행동 전이와 조건부 흐름 정책을 이용하는 LAPIS로 목표 조건부 정책 개선을 수행한다.
+related_ids: []
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2611.24482
+  - type: paper
+    url: https://arxiv.org/html/2611.24482v1
+last_verified: '2026-11-23'
+verification_status: official-source

@@ -1,0 +1,51 @@
+name: K-EXAONE 2.5
+organization_id: lg-ai-research
+model_family: K-EXAONE
+release_date: '2026-11-09'
+status: active
+modalities:
+  - text
+tasks:
+  - chat
+  - reasoning
+  - coding
+  - tool-use
+  - structured-output
+  - agentic
+parameter_count:
+  value: 750000000000
+  disclosure: confident
+context_length:
+  value: 524288
+  confidence: confident
+availability:
+  api: true
+  weights: false
+  demo: false
+license:
+  name: EXAONE API Platform Terms of Use
+  commercial_use: prohibited
+deployment:
+  cloud: true
+  on_premise: false
+languages:
+  - ko
+  - en
+base_model: K-EXAONE 2.0 750B-A37B
+# 2.0에 계속 사전학습·사후학습과 합성 데이터 선별을 적용한 기술 검증 모델이다.
+# 총 750B 중 31B가 활성화되며 API 식별자는 k-exaone_v2.5이다.
+# API 약관 2.1은 모델·출력의 상업 이용 및 제3자 호출을 금지한다.
+# 이전 버전의 Apache-2.0 가중치 라이선스를 이 API에 적용하지 않는다.
+links:
+  official: https://docs.exaone.ai/en/docs/k-exaone-2.5
+sources:
+  - type: official-blog
+    url: https://www.lgresearch.ai/news/view?seq=754
+  - type: official-docs
+    url: https://docs.exaone.ai/en/docs/models
+  - type: api-docs
+    url: https://docs.exaone.ai/en/docs/k-exaone-2.5
+  - type: official-docs
+    url: https://docs.exaone.ai/en/terms/terms-of-service
+last_verified: '2026-11-23'
+verification_status: official-source

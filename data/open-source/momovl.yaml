@@ -1,0 +1,19 @@
+name: MoMoVL
+repo_type: inference-tool
+url: https://github.com/sco-edge/MoMoVL
+description_ko: >-
+  고려대학교·가천대학교 연구진의 MoE 시각 언어 모델 혼합 정밀도 압축 구현.
+  전문가 활성화와 모달리티별 양자화 민감도를 측정해 기기 메모리 예산에 맞는
+  비트 폭을 배정하고 추론 정확도를 평가한다. 자체 코드는 MIT이며 포함된
+  외부 구성 요소에는 각각의 MIT·Apache-2.0 조건이 적용된다.
+language: Python
+license: MIT (own code); MIT and Apache-2.0 (third-party components)
+sources:
+  - type: github
+    url: https://github.com/sco-edge/MoMoVL
+  - type: github
+    url: https://github.com/sco-edge/MoMoVL/blob/main/LICENSE
+  - type: paper
+    url: https://arxiv.org/abs/2611.23695
+last_verified: '2026-11-23'
+verification_status: verified

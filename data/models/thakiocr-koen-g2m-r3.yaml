@@ -1,0 +1,47 @@
+name: ThakiOCR-KOEN-G2M-R3
+organization_id: thakicloud
+model_family: ThakiOCR
+# 11월 15일 가중치 커밋은 private staging으로 명시되어 최초 공개일을 단정하지 않는다.
+status: active
+modalities:
+  - image
+  - text
+tasks:
+  - ocr
+  - text-recognition
+parameter_count:
+  value: 8926251
+  disclosure: confident
+context_length:
+  value: null
+  confidence: not-applicable
+availability:
+  api: false
+  weights: true
+  demo: false
+license:
+  name: Apache-2.0
+  commercial_use: allowed
+deployment:
+  cloud: true
+  on_premise: true
+languages:
+  - ko
+  - en
+base_model: ThakiCloud/ThakiOCR-KOEN-G2M-R2
+# 독자 G2M CNN-CTC 계열은 무작위 초기화로 학습한 8.93M 문자행 인식기이다.
+# R3는 R2에서 30,000 step 추가 학습(누적 150,000)하며 금융 문서 AI Hub 632를 보강했다.
+# 잘라낸 한 줄만 인식하며 문서 영역 검출 기능은 없다. 연구용 preview이며 개발사는
+# 운영 환경 사용을 권장하지 않는다. 개발 세트의 소폭 개선을 일반 성능으로 단정하지 않는다.
+links:
+  model_card: https://huggingface.co/ThakiCloud/ThakiOCR-KOEN-G2M-R3
+  huggingface: https://huggingface.co/ThakiCloud/ThakiOCR-KOEN-G2M-R3
+sources:
+  - type: model-card
+    url: https://huggingface.co/ThakiCloud/ThakiOCR-KOEN-G2M-R3
+  - type: model-card
+    url: https://huggingface.co/ThakiCloud/ThakiOCR-KOEN-G2M-Preview
+  - type: official-blog
+    url: https://thakicloud.com/tech-blog/en/research/korean-ocr-open-models-2m-to-27b/
+last_verified: '2026-11-23'
+verification_status: official-source

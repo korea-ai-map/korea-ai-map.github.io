@@ -1,0 +1,29 @@
+name_ko: 업스테이지 인포메이션 익스트랙트
+name_en: Upstage Information Extract
+organization_id: upstage
+description_ko: >-
+  업스테이지의 문서 정보 추출 API. 사용자가 지정한 JSON Schema에 따라 PDF·스캔·Office·HWP/HWPX 문서에서
+  필요한 필드와 값을 구조화해 반환하며, 문서 유형마다 별도 템플릿이나 추가 학습을 요구하지 않는다.
+  2026년 11월 13일 261113 버전을 공개하고 기본 별칭을 갱신했으며, 한국 리전용 버전도 제공한다.
+categories:
+  - document-ai
+  - information-extraction
+target_users:
+  - enterprise
+  - developer
+delivery_type:
+  - api
+models_used: []
+model_ownership: own-model
+pricing_public: true
+status: active
+website: https://console.upstage.ai/docs/capabilities/extract/universal-extraction
+sources:
+  - type: official-docs
+    url: https://console.upstage.ai/docs/capabilities/extract/universal-extraction
+  - type: official-docs
+    url: https://console.upstage.ai/docs/resources/changelog
+  - type: official-website
+    url: https://www.upstage.ai/pricing/api
+last_verified: '2026-11-23'
+verification_status: official-source

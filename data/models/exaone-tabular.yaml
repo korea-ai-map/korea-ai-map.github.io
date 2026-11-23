@@ -10,10 +10,12 @@ tasks:
   - tabular-regression
   - in-context-learning
 availability:
-  api: false
+  api: true
   weights: true
   demo: false
 license:
+  # 아래 라이선스는 공개 가중치에 적용된다. API는 별도 EXAONE API Platform
+  # 약관 2.1의 비상업 이용·제3자 호출 금지 조건을 따른다.
   name: EXAONE 1.1 NC
   commercial_use: prohibited
 deployment:
@@ -32,5 +34,9 @@ sources:
     url: https://huggingface.co/LG-AI-Research/EXAONE-Tabular
   - type: github
     url: https://github.com/LGAI-Research/EXAONE-Tabular
-last_verified: '2026-08-23'
+  - type: api-docs
+    url: https://docs.exaone.ai/en/docs/exaone-tabular
+  - type: official-docs
+    url: https://docs.exaone.ai/en/terms/terms-of-service
+last_verified: '2026-11-23'
 verification_status: verified

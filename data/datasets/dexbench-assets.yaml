@@ -1,0 +1,18 @@
+name: DexBench 시뮬레이션 자산
+organization_id: rlwrld
+category: domain-specific
+description_ko: >-
+  DexBench의 환경·조작 대상 물체·로봇 모델을 USD·USDZ 및 재질·텍스처·메타데이터로 제공한다.
+  자산별 크레딧과 권리 목록을 함께 배포하며 구성요소마다 이용 조건이 다르다.
+  로봇 부품과 NVIDIA MDL 재질은 각각의 조건을 유지하고, Fab Standard License 자산은
+  통합 장면에 포함된 형태로만 제공되어 개별 추출·재배포할 수 없다.
+languages: []
+license: Mixed asset-specific licenses
+url: https://huggingface.co/datasets/RLWRLD/DexBench-assets
+sources:
+  - type: huggingface
+    url: https://huggingface.co/datasets/RLWRLD/DexBench-assets
+  - type: github
+    url: https://github.com/RLWRLD/DexBench
+last_verified: '2026-11-23'
+verification_status: official-source

@@ -1,0 +1,16 @@
+title: "Global Importance Estimation for KV Cache Eviction"
+authors_org: "KAIST"
+venue: "NeurIPS 2026"
+year: 2026
+arxiv_id: '2611.24969'
+url: https://arxiv.org/abs/2611.24969
+abstract_ko: >-
+  어텐션으로 만든 그래프에 Personalized PageRank를 적용해 여러 단계에 걸친 토큰 중요도를 추정하는 KV 캐시 제거 방법 PRKV를 제안한다. 추가 학습 없이 긴 문맥 이해·희소 검색·추론 작업에서 정확도와 메모리 사용의 관계를 평가한다.
+related_ids: []
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2611.24969
+  - type: paper
+    url: https://arxiv.org/html/2611.24969v1
+last_verified: '2026-11-23'
+verification_status: official-source

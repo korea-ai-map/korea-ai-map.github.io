@@ -1,0 +1,16 @@
+title: "Same Judgement, Different Scores: Numerical Scoring Topology in LLM-as-a-Judge Evaluation"
+authors_org: "Soongsil University"
+venue: "Findings of EACL 2027 (게재 승인; arXiv 2026)"
+year: 2026
+arxiv_id: '2611.26077'
+url: https://arxiv.org/abs/2611.26077
+abstract_ko: >-
+  평가 기준과 응답을 고정하고 점수 범위·간격·오프셋·대칭성·경계 배치가 LLM 평가자의 판단에 미치는 영향을 조사한다. 평가 언어와 모델 규모에 따른 민감도 및 최대 점수 명시 등 완화 방법을 함께 분석한다.
+related_ids: []
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2611.26077
+  - type: paper
+    url: https://arxiv.org/html/2611.26077v1
+last_verified: '2026-11-23'
+verification_status: official-source

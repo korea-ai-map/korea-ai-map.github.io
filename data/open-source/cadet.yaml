@@ -1,0 +1,22 @@
+name: CADET
+organization_id: lg-ai-research
+repo_type: framework
+url: https://github.com/LGAI-Research/CADET
+description_ko: >-
+  LG AI연구원의 PCB 배선 문제와 실행 가능한 시연 생성·학습 프레임워크.
+  PCBWorld에서 경로를 생성하고 새 엔진 상태에서 시연을 재실행해 검증하며,
+  행동 복제·강화학습과 평가 코드를 제공한다. 코드는 BSD-3-Clause이고 공개
+  체크포인트에는 연구·교육 목적의 비상업 이용을 허용하는 EXAONE AI Model
+  License Agreement 1.2-NC가 별도로 적용된다. RouteDemos 생성 파이프라인을
+  포함하지만 완성된 10만 건 데이터 묶음의 별도 배포는 확인되지 않았다.
+language: Python
+license: BSD-3-Clause (code); EXAONE AI Model License Agreement 1.2-NC (checkpoints)
+sources:
+  - type: github
+    url: https://github.com/LGAI-Research/CADET
+  - type: github
+    url: https://github.com/LGAI-Research/CADET/blob/main/LICENSE
+  - type: paper
+    url: https://arxiv.org/abs/2611.16913
+last_verified: '2026-11-23'
+verification_status: verified

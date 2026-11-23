@@ -1,0 +1,22 @@
+title: "EVIDENT: Evaluating Evidence Grounding in GUI Agents"
+authors_org: "KAIST"
+venue: "Findings of EACL 2027 (게재 승인; arXiv 2026)"
+year: 2026
+arxiv_id: '2611.20488'
+url: https://arxiv.org/abs/2611.20488
+abstract_ko: >-
+  GUI 에이전트의 답이 실제 탐색 중 관찰한 근거에 뒷받침되는지 평가하는 EVIDENT를 제안한다. 한국어·영어 실제 웹 작업 220개와 사람 검증 메타데이터를 사용해 작업 성공, 필수 근거 관찰, 주장별 근거 지원을 구분한다.
+related_ids:
+  - kaist-mlp-lab
+  - evident-benchmark
+  - evident-dataset
+  - evident-eval
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2611.20488
+  - type: paper
+    url: https://arxiv.org/html/2611.20488v1
+  - type: github
+    url: https://github.com/yerinNam/EVIDENT
+last_verified: '2026-11-23'
+verification_status: verified

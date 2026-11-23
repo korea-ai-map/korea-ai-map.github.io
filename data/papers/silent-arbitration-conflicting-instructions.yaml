@@ -1,0 +1,16 @@
+title: "Silent Arbitration: How Large Language Models Resolve Co-Authoritative Conflicting Instructions"
+authors_org: "Soongsil University"
+venue: "Findings of EACL 2027 (게재 승인; arXiv 2026)"
+year: 2026
+arxiv_id: '2611.27444'
+url: https://arxiv.org/abs/2611.27444
+abstract_ko: >-
+  동일한 권한의 상충하는 역할 지시를 받은 언어 모델이 충돌을 드러내는지, 어떻게 해결하는지, 어느 방향을 선호하는지 평가한다. 여덟 충돌 유형과 다섯 모델을 분석하며 지시 프레이밍에 따른 응답 전략 변화를 살핀다.
+related_ids: []
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2611.27444
+  - type: paper
+    url: https://arxiv.org/html/2611.27444v1
+last_verified: '2026-11-23'
+verification_status: official-source

@@ -28,10 +28,13 @@ models:
   - solar-pro-3
   - solar-pro-4
   - solar-pro-preview
+  - solar-mini-4-5-preview
 products:
   - upstage-document-parse
   - upstage-solar-llm-api
   - upstage-studio
+  - upstage-document-classify
+  - upstage-information-extract
 open_source_links:
   - https://huggingface.co/upstage
 sources:
@@ -39,5 +42,5 @@ sources:
     url: https://www.upstage.ai/about
   - type: huggingface
     url: https://huggingface.co/upstage
-last_verified: '2026-10-30'
+last_verified: '2026-11-23'
 verification_status: verified

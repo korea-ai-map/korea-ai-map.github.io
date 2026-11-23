@@ -1,0 +1,21 @@
+title: "Proactive Defense Benchmark against Deepfake Generation"
+authors_org: "UNIST · Chung-Ang University"
+venue: "ICML 2026"
+year: 2026
+arxiv_id: '2611.27253'
+url: https://arxiv.org/abs/2611.27253
+abstract_ko: >-
+  딥페이크 합성의 사전 방어 방법을 방해 효과·변형에 대한 강건성·미지 생성기로의 전이 관점에서 비교하는 평가 체계다. 픽셀·지각 품질과 신원 보존 지표가 다른 특성을 측정함을 분석하고 생성기의 신원 편향을 보정하는 평가를 제안한다.
+related_ids:
+  - unist-aigs
+  - proactive-defense-benchmark
+  - proactive-defense-eval
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2611.27253
+  - type: paper
+    url: https://arxiv.org/html/2611.27253v1
+  - type: github
+    url: https://github.com/proactivedefensebenchmark/proactivedefensebenchmark
+last_verified: '2026-11-23'
+verification_status: verified

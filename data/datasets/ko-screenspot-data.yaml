@@ -1,0 +1,18 @@
+name: Ko-Screenspot 데이터
+organization_id: kaist-mlp-lab
+category: multimodal
+description_ko: >-
+  한국어 웹 화면의 대상 UI 요소를 찾기 위한 3,319개 이미지·지시·정답 상자 데이터.
+  142개 사이트의 사람 시연을 기반으로 하며, 텍스트 요소 2,874개와 아이콘·위젯 445개를 포함한다.
+  모호한 표적을 사람이 검토해 제외했고, 전체 압축 파일과 evaluate.py를 제공한다.
+  뷰어의 10개 예시는 전체 자료의 일부이며 Ko-MultimodalMind2Web 등과 원천 시연이 겹친다.
+# 카드의 private 안내와 달리 검증일에는 API private/gated=false 및 전체 파일의 무인증 206 응답을 확인.
+languages:
+  - ko
+license: CC-BY-4.0
+url: https://huggingface.co/datasets/KORMo-VL/Ko-Screenspot
+sources:
+  - type: huggingface
+    url: https://huggingface.co/datasets/KORMo-VL/Ko-Screenspot
+last_verified: '2026-11-23'
+verification_status: official-source

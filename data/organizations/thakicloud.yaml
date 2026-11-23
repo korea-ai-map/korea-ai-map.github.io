@@ -16,6 +16,7 @@ description_ko: 서울 강남구에 본사를 둔 Thaki Cloud Korea의 엔터프
 models:
   - thakiocr-koen-v1-dense
   - qwen3-8-27b-human-ko-safety
+  - thakiocr-koen-g2m-r3
 products: []
 open_source_links:
   - https://huggingface.co/ThakiCloud
@@ -24,5 +25,5 @@ sources:
     url: https://thakicloud.com
   - type: huggingface
     url: https://huggingface.co/ThakiCloud
-last_verified: '2026-11-12'
+last_verified: '2026-11-23'
 verification_status: official-source

@@ -1,0 +1,16 @@
+title: "ReuseMem: One Memory, Multiple Goals in Robot Manipulation"
+authors_org: "Chung-Ang University"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2611.21115'
+url: https://arxiv.org/abs/2611.21115
+abstract_ko: >-
+  미래 요청을 모르는 상태에서 기록한 하나의 시각 기억을 여러 로봇 조작 목표에 재사용하는 방법이다. 전문가 행동 예측에 유용한 기억을 검색하도록 학습하고 중복 특징과 계산을 공유하며, 시뮬레이션 네 과제와 실제 두 시나리오에서 평가한다.
+related_ids: []
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2611.21115
+  - type: paper
+    url: https://arxiv.org/html/2611.21115v1
+last_verified: '2026-11-23'
+verification_status: official-source

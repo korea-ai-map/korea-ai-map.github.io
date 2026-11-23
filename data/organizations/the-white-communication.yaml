@@ -1,0 +1,27 @@
+name_ko: 더화이트커뮤니케이션
+name_en: The White Communication
+organization_type: startup
+country: KR
+headquarters: Seoul
+website: https://thewc.co.kr/main/
+ai_core_level: ai_enabled
+categories:
+  - customer-service
+  - speech
+  - data-analysis
+status: active
+description_ko: >-
+  서울 본사와 판교 AI 연구개발센터를 둔 고객상담 솔루션 기업.
+  고객 상담 데이터와 운영 경험을 바탕으로 콜·채팅 통합 SaaS를 개발하며,
+  AI 챗봇·콜봇, 상담 요약, 고객의 소리 분석과 후속 고객관리를 이지아이 플랫폼으로 제공한다.
+models: []
+products:
+  - twc-easyai
+open_source_links: []
+sources:
+  - type: official-website
+    url: https://thewc.co.kr/main/
+  - type: official-website
+    url: https://thewc.co.kr/easyai/
+last_verified: '2026-11-23'
+verification_status: official-source

@@ -1,0 +1,18 @@
+name: DexBench 평가 시작 조건
+organization_id: rlwrld
+category: domain-specific
+description_ko: >-
+  모든 로봇 정책을 같은 에피소드에서 비교하기 위한 DexBench의 고정 초기 장면 데이터.
+  46개 주요 평가 조건의 5,520행과 민감도 분석 3,000행, 시작 상태·실행 입력을 제공한다.
+  저장소가 지정한 리비전·SHA-256·행 수를 검증한 뒤 평가하며 학습 시연과 구분된다.
+  11월 10일 이력 교체 후에는 갱신된 코드의 데이터 잠금 파일을 사용해야 한다.
+languages: []
+license: CC-BY-4.0
+url: https://huggingface.co/datasets/RLWRLD/DexBench-eval
+sources:
+  - type: huggingface
+    url: https://huggingface.co/datasets/RLWRLD/DexBench-eval
+  - type: github
+    url: https://github.com/RLWRLD/DexBench
+last_verified: '2026-11-23'
+verification_status: official-source

@@ -2,7 +2,8 @@ name: Solar Pro 3
 organization_id: upstage
 model_family: solar
 release_date: '2026-01-26'
-status: active
+# Upstage Console API의 해당 모델과 모든 버전 지원이 2026-10-30 종료되었다.
+status: deprecated
 modalities:
   - text
 tasks:
@@ -12,9 +13,9 @@ tasks:
   - tool-use
   - agentic
 availability:
-  api: true
+  api: false
   weights: false
-  demo: true
+  demo: false
 license:
   name: proprietary
   commercial_use: unknown
@@ -43,5 +44,7 @@ sources:
     url: https://www.upstage.ai/blog/en/solar-pro-3-0323
   - type: api-docs
     url: https://console.upstage.ai/api-keys?api=chat
-last_verified: '2026-07-23'
+  - type: official-docs
+    url: https://console.upstage.ai/docs/resources/changelog
+last_verified: '2026-11-23'
 verification_status: verified

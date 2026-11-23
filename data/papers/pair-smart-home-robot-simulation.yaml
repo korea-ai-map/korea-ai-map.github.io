@@ -1,0 +1,16 @@
+title: "PAIR: Bringing Household Robots into the Smart Home"
+authors_org: "Seoul National University Graduate School of Data Science"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2611.23070'
+url: https://arxiv.org/abs/2611.23070
+abstract_ko: >-
+  가전의 물리적 조작과 Matter 기반 API 호출이 동일한 기기 상태에 반영되는 스마트홈 시뮬레이션 환경을 제안한다. 스마트 기기 자산 84개, 작업 40개와 사람 시연 340개를 사용해 로봇 조작·계획의 병목을 분석하며 코드·데이터는 공개 예정으로 명시한다.
+related_ids: []
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2611.23070
+  - type: paper
+    url: https://arxiv.org/html/2611.23070v1
+last_verified: '2026-11-23'
+verification_status: official-source

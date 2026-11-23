@@ -1,0 +1,23 @@
+name_ko: 예진
+name_en: YEJIN
+organization_type: startup
+country: KR
+headquarters: Seoul
+website: https://www.yejinai.com
+ai_core_level: foundation_model
+categories:
+  - llm
+  - korean-nlp
+  - enterprise-ai
+status: active
+description_ko: 서울에 소재한 AI 개발사. 자체 한국어 중심 토크나이저와 무작위 초기 가중치로 사전학습한 Yejin 8B v3 기반 모델을 공개하고 기업용 AI 솔루션을 개발한다.
+models:
+  - yejin-korean-8b-v3-base
+products: []
+open_source_links:
+  - https://huggingface.co/cooler8/yejin-korean-8b-v3-base
+sources:
+  - type: official-website
+    url: https://www.yejinai.com/technology/foundation-model
+last_verified: '2026-11-23'
+verification_status: official-source
