@@ -1,0 +1,16 @@
+name: "Any-Rate"
+repo_type: inference-tool
+url: https://github.com/hoonki2002/Any-Rate
+description_ko: >-
+  국방과학연구소·연세대학교 연구진의 다중 정밀도 양자화 구현. 하나의 체크포인트에서 2~8비트 정밀도를 선택하는 인코딩·평가 코드, 디코딩 커널과 시연 앱을 제공한다. 자체 코드는 MIT이며 기반 모델과 외부 비교 구현에는 각각의 조건이 적용된다.
+language: Python
+license: "MIT (code); external models, data and assets subject to their respective terms"
+sources:
+  - type: github
+    url: https://github.com/hoonki2002/Any-Rate
+  - type: github
+    url: https://raw.githubusercontent.com/hoonki2002/Any-Rate/main/LICENSE
+  - type: paper
+    url: https://arxiv.org/abs/2611.34402
+last_verified: '2026-11-29'
+verification_status: verified

@@ -1,0 +1,16 @@
+title: "ReQOR: Operator-Discrepancy Subspace Repair for Quantization-Conditioned Backdoors in Large Language Models"
+authors_org: "UNIST"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2611.32755'
+url: https://arxiv.org/abs/2611.32755
+abstract_ko: >-
+  양자화 후에만 활성화되는 언어 모델 백도어에 대응하는 ReQOR를 제안한다. 동일한 내부 상태에서 고정밀·양자화 모듈의 연산 차이를 측정하고 주요 차이 방향을 잔차 어댑터로 복원한다. 공격 정보나 기울기 학습 없이 정상 보정 데이터로 수리를 구성한다.
+related_ids: []
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2611.32755
+  - type: paper
+    url: https://arxiv.org/html/2611.32755v1
+last_verified: '2026-11-29'
+verification_status: official-source

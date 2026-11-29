@@ -1,0 +1,17 @@
+title: 'ε̃: Does Initial Noise Induce Directional Bias in Vision-Language-Action Models?'
+authors_org: "Yonsei University · Korea Electronics Technology Institute (KETI) · GIST"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2611.33816'
+url: https://arxiv.org/abs/2611.33816
+abstract_ko: >-
+  확산 기반 시각 언어 행동 모델에서 초기 노이즈의 시간 평균이 행동의 방향 편향과 연결되는 현상을 분석한다. 학습 중 서로 반대인 노이즈 쌍의 행동 예측을 일치시키고 추론 시 노이즈의 시간 평균을 제거해 행동의 일관성을 높인다.
+related_ids:
+  - keti
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2611.33816
+  - type: paper
+    url: https://arxiv.org/pdf/2611.33816
+last_verified: '2026-11-29'
+verification_status: official-source

@@ -1,0 +1,17 @@
+title: "Let Vision-Language Models Generate Images through Their Representations"
+authors_org: "NAVER Cloud · KAIST"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2611.31237'
+url: https://arxiv.org/abs/2611.31237
+abstract_ko: >-
+  사전학습 시각 언어 모델의 이해 능력을 유지하면서 이미지 생성 경로를 추가하는 Integral을 제안한다. 고정된 시각 인코더의 계층별 특징을 공유 토큰으로 결합하고 블록 경계에서 상호작용하는 생성 경로를 두어 이해와 생성의 시각 표현을 연결한다.
+related_ids:
+  - naver-cloud
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2611.31237
+  - type: paper
+    url: https://arxiv.org/html/2611.31237v1
+last_verified: '2026-11-29'
+verification_status: official-source

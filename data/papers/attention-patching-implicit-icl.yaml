@@ -1,0 +1,16 @@
+title: "Learn the Effects, Not the Examples: Implicit ICL via Attention Patching"
+authors_org: "University of Seoul"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2611.30690'
+url: https://arxiv.org/abs/2611.30690
+abstract_ko: >-
+  매번 시연 예시를 문맥에 포함하는 비용을 줄이기 위한 Attention-Patching을 제안한다. 예시가 있을 때와 없을 때의 주의집중 출력 차이를 층별 아핀 변환으로 학습해, 짧은 입력으로도 질의와 토큰 위치에 따라 문맥 학습 효과를 적용한다.
+related_ids: []
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2611.30690
+  - type: paper
+    url: https://arxiv.org/html/2611.30690v1
+last_verified: '2026-11-29'
+verification_status: official-source

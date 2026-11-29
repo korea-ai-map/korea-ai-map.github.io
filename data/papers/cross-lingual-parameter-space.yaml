@@ -1,0 +1,16 @@
+title: "Localizing Cross-Lingual Generalization in Parameter Space"
+authors_org: "Seoul National University (IPAI) · Snowflake AI Research"
+venue: "EMNLP 2026"
+year: 2026
+arxiv_id: '2611.31975'
+url: https://arxiv.org/abs/2611.31975
+abstract_ko: >-
+  영어와 목표 언어의 LoRA 어댑터가 낮은 오류 영역으로 연결되는지 분석해 과제별 언어 간 일반화 차이를 설명한다. 언어별 인코딩과 언어 공통 의미 조합 부분을 나눠 적응시키는 방식으로 저자원 언어의 수학 추론 전이를 연구한다.
+related_ids: []
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2611.31975
+  - type: paper
+    url: https://arxiv.org/html/2611.31975v1
+last_verified: '2026-11-29'
+verification_status: official-source

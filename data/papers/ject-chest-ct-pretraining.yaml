@@ -1,0 +1,21 @@
+title: "JECT: Addressing the Context Shortcut in Joint-Embedding Predictive Learning for Chest CT"
+authors_org: "Seoul National University · Seoul National University Hospital · Teamreboott"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2611.31849'
+url: https://arxiv.org/abs/2611.31849
+abstract_ko: >-
+  흉부 CT의 가려진 병변을 주변 해부학적 맥락만으로 예측하면 병변 표현을 충분히 학습하지 못하는 문제를 다룬다. JECT는 영상 판독문을 예측기의 조건과 인코더의 학습 목표로 함께 활용하며, 계층적 3차원 인코더를 17만 3천 개 볼륨에서 사전학습한다.
+related_ids:
+  - snuh
+  - ject
+  - ject-training
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2611.31849
+  - type: paper
+    url: https://arxiv.org/html/2611.31849v1
+  - type: github
+    url: https://github.com/lukeingawesome/JECT
+last_verified: '2026-11-29'
+verification_status: verified

@@ -1,0 +1,16 @@
+title: "MoCA4D: Monocular 3D Bounding Box Lifting and Tracking with Camera and Object Motion"
+authors_org: "Yonsei University"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2611.34370'
+url: https://arxiv.org/abs/2611.34370
+abstract_ko: >-
+  단안 영상과 2차원 박스·카메라 내부 파라미터로 3차원 물체 박스를 추적하는 MoCA4D를 제안한다. 카메라 이동과 물체별 강체 이동을 분리하고 과거 박스를 전파한 결과와 현재 관측을 결합해 깊이와 방향을 보정한다.
+related_ids: []
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2611.34370
+  - type: paper
+    url: https://arxiv.org/html/2611.34370v1
+last_verified: '2026-11-29'
+verification_status: official-source

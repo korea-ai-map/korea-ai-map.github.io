@@ -1,0 +1,49 @@
+name: Thaki-LangMix-KoEn-0.7M-Research
+organization_id: thakicloud
+model_family: Thaki-LangMix
+# 공식 Release 커밋은 11월 24일 23:50 UTC이며 한국 시간으로 11월 25일이다.
+release_date: '2026-11-25'
+status: active
+modalities:
+  - text
+tasks:
+  - token-classification
+  - language-identification
+  - code-switching-detection
+parameter_count:
+  value: 684655
+  disclosure: confident
+context_length:
+  # 입력 상한은 토큰이 아닌 512문자이다.
+  value: null
+  confidence: not-applicable
+availability:
+  api: false
+  weights: true
+  demo: false
+license:
+  name: CC-BY-SA-4.0
+  commercial_use: allowed
+deployment:
+  cloud: true
+  on_premise: true
+languages:
+  - ko
+  - en
+base_model: from-scratch
+# ThakiCloud가 무작위 초기화에서 137,398개 행으로 학습한 문자 단위 합성곱 태거이다.
+# 7개 문자 범주와 문장 분류 head를 조합해 한국어·영어 외 언어의 혼입 여부를 검출한다.
+# 범용 언어 식별기가 아니며 짧은 외국어 구절 누락·일상 영어 오탐이 남은 연구 체크포인트이다.
+# 가중치·어휘·판정 규칙은 CC-BY-SA-4.0, 추론·평가 코드는 별도 MIT 라이선스이다.
+links:
+  model_card: https://huggingface.co/ThakiCloud/Thaki-LangMix-KoEn-0.7M-Research
+  huggingface: https://huggingface.co/ThakiCloud/Thaki-LangMix-KoEn-0.7M-Research
+sources:
+  - type: model-card
+    url: https://huggingface.co/ThakiCloud/Thaki-LangMix-KoEn-0.7M-Research
+  - type: official-docs
+    url: https://huggingface.co/ThakiCloud/Thaki-LangMix-KoEn-0.7M-Research/blob/main/LICENSE.md
+  - type: huggingface
+    url: https://huggingface.co/ThakiCloud/Thaki-LangMix-KoEn-0.7M-Research/commit/15338ee31be1fbd8008c3bba4412136cfcf06dd2
+last_verified: '2026-11-29'
+verification_status: official-source

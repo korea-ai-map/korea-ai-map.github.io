@@ -2,7 +2,8 @@ name: Raon-1 mini preview
 organization_id: krafton-ai
 model_family: Raon
 release_date: '2026-10-21'
-status: active
+# 공식 카드의 new_version이 정식 Raon-1 mini를 가리키는 대체된 preview이다.
+status: deprecated
 modalities:
   - text
 tasks:
@@ -17,9 +18,10 @@ context_length:
   value: 262144
   confidence: confident
 availability:
-  api: true
+  # 현행 호스팅 문서는 정식판 raon-1-mini만 안내하므로 preview 서비스로 중복 표시하지 않는다.
+  api: false
   weights: true
-  demo: true
+  demo: false
 license:
   name: Apache-2.0
   commercial_use: allowed
@@ -39,7 +41,7 @@ languages:
 # 공개 가중치는 Apache-2.0이며 호스팅 API·플레이그라운드는 별도 서비스 약관을 적용한다.
 base_model: from-scratch
 links:
-  official: https://raon-console.krafton.ai/playground/guest
+  official: https://huggingface.co/KRAFTON/Raon-1-mini-preview
   model_card: https://huggingface.co/KRAFTON/Raon-1-mini-preview
   huggingface: https://huggingface.co/KRAFTON/Raon-1-mini-preview
   github: https://github.com/krafton-ai/Raon-1-mini-preview
@@ -50,5 +52,7 @@ sources:
     url: https://github.com/krafton-ai/Raon-1-mini-preview
   - type: official-website
     url: https://raon-console.krafton.ai/playground/guest
-last_verified: '2026-10-30'
+  - type: api-docs
+    url: https://raon.krafton.ai/ko/docs/models
+last_verified: '2026-11-29'
 verification_status: verified

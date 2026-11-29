@@ -1,0 +1,16 @@
+title: "Event-WAM: Learning to Act with Event-Derived Futures"
+authors_org: "Yonsei University"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2611.33917'
+url: https://arxiv.org/abs/2611.33917
+abstract_ko: >-
+  로봇 시연의 RGB 영상에서 이벤트 형태의 시간적 변화를 구성해 미래 예측의 보조 학습 신호로 사용하는 Event-WAM을 제안한다. RGB·이벤트 잠재 표현의 흐름 매칭을 함께 학습하며, 추론 시 이벤트 센서 관측이나 명시적 미래 영상 생성은 요구하지 않는다.
+related_ids: []
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2611.33917
+  - type: paper
+    url: https://arxiv.org/html/2611.33917v1
+last_verified: '2026-11-29'
+verification_status: official-source

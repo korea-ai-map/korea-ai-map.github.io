@@ -1,0 +1,16 @@
+title: "MoSk: A Unified Motion-Skeleton Foundation Model for Human Motion Understanding and Generation"
+authors_org: "KAIST"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2611.34022'
+url: https://arxiv.org/abs/2611.34022
+abstract_ko: >-
+  동작 데이터와 스켈레톤 데이터를 함께 학습하는 자기지도 표현 모델 MoSk를 제안한다. 관절 이름 임베딩으로 서로 다른 골격 형식을 연결하고 마스킹한 동작을 복원해 행동 인식과 동작 생성의 표현 정렬에 활용한다.
+related_ids: []
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2611.34022
+  - type: paper
+    url: https://arxiv.org/html/2611.34022v1
+last_verified: '2026-11-29'
+verification_status: official-source

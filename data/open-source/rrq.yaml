@@ -1,0 +1,16 @@
+name: "Rotate-and-Refine Quantization (RRQ)"
+repo_type: inference-tool
+url: https://github.com/kmc3661/RRQ
+description_ko: >-
+  KAIST·국립한밭대학교 연구진의 시각 언어 모델 양자화 구현. 국소 아다마르 변환과 그룹 양자화를 적용하는 보정, 평가, 추론 커널 및 비용 측정 절차를 제공한다. 코드는 Apache-2.0이며 기반 모델 가중치와 벤치마크 이미지에는 각 원출처 조건이 적용된다.
+language: Python
+license: "Apache-2.0 (code); external models, data and assets subject to their respective terms"
+sources:
+  - type: github
+    url: https://github.com/kmc3661/RRQ
+  - type: github
+    url: https://raw.githubusercontent.com/kmc3661/RRQ/main/LICENSE
+  - type: paper
+    url: https://arxiv.org/abs/2611.32096
+last_verified: '2026-11-29'
+verification_status: verified

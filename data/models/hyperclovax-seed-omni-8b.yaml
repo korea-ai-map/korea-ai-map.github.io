@@ -38,10 +38,14 @@ links:
   official: null
   model_card: https://huggingface.co/naver-hyperclovax/HyperCLOVAX-SEED-Omni-8B
   huggingface: https://huggingface.co/naver-hyperclovax/HyperCLOVAX-SEED-Omni-8B
-  github: null
-  paper: null
+  github: https://github.com/NAVER-Cloud-HyperCLOVA-X/OmniServe
+  paper: https://arxiv.org/abs/2601.01792
 sources:
   - type: model-card
     url: https://huggingface.co/naver-hyperclovax/HyperCLOVAX-SEED-Omni-8B
-last_verified: '2026-07-22'
+  - type: paper
+    url: https://arxiv.org/abs/2601.01792
+  - type: github
+    url: https://github.com/NAVER-Cloud-HyperCLOVA-X/OmniServe
+last_verified: '2026-11-29'
 verification_status: official-source

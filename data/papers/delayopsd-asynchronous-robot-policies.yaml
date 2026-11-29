@@ -1,0 +1,19 @@
+title: "DelayOPSD: On-Policy Self-Distillation from a Synchronous Teacher for Real-time Asynchronous Policies"
+authors_org: "KAIST · Sungkyunkwan University"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2611.30534'
+url: https://arxiv.org/abs/2611.30534
+abstract_ko: >-
+  비동기 로봇 정책이 오래된 관측으로 다음 행동을 생성하는 불일치를 줄이는 DelayOPSD를 제안한다. 정책이 직접 수행한 지연 실행 기록에서 실행 시점 관측을 사용하는 동기 교사를 구성하고, 과거 관측만 받는 학생이 노이즈 제거 과정 전반에서 교사를 모방하도록 학습한다.
+related_ids:
+  - delayopsd
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2611.30534
+  - type: paper
+    url: https://arxiv.org/html/2611.30534v1
+  - type: github
+    url: https://github.com/present091/DelayOPSD
+last_verified: '2026-11-29'
+verification_status: verified

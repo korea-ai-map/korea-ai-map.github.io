@@ -1,0 +1,16 @@
+title: "RAPID: Codec-Aware Video Decoding for Efficient Long-Video Understanding"
+authors_org: "Sungkyunkwan University (ECE·Semiconductor Systems Engineering)"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2611.30557'
+url: https://arxiv.org/abs/2611.30557
+abstract_ko: >-
+  장시간 영상 이해에서 영상 디코딩과 프레임 선택 비용을 줄이는 RAPID를 제안한다. 압축 비트스트림의 참조 프레임·임의 접근 지점을 이용해 필요한 프레임만 정확히 복원하고, 키프레임으로 구간을 대표해 후보 프레임 처리를 줄인다.
+related_ids: []
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2611.30557
+  - type: paper
+    url: https://arxiv.org/html/2611.30557v1
+last_verified: '2026-11-29'
+verification_status: official-source

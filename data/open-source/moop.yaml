@@ -1,0 +1,16 @@
+name: "Mixture-of-Objective Pruning (MoOP)"
+repo_type: inference-tool
+url: https://github.com/cvlab-kaist/MoOP
+description_ko: >-
+  KAIST·LG이노텍의 자율주행 시각 언어 행동 모델 가지치기 구현. 추론·행동 목표의 중요도 측정, 경량 모델 재구성, 개방·폐쇄 루프 평가를 제공한다. 코드는 Apache-2.0이며 NVIDIA 기반 모델·주행 데이터·LingoQA는 별도 취득과 원출처 조건 준수가 필요하다. 가지치기된 가중치 자체는 배포하지 않는다.
+language: Python
+license: "Apache-2.0 (code); external models, data and assets subject to their respective terms"
+sources:
+  - type: github
+    url: https://github.com/cvlab-kaist/MoOP
+  - type: github
+    url: https://raw.githubusercontent.com/cvlab-kaist/MoOP/main/LICENSE
+  - type: paper
+    url: https://arxiv.org/abs/2611.31240
+last_verified: '2026-11-29'
+verification_status: verified

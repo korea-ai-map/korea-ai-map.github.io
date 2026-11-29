@@ -1,0 +1,16 @@
+title: "Learning World Models through Contrastive Identification of Actions"
+authors_org: "Korea University · Gauss Labs"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2611.32776'
+url: https://arxiv.org/abs/2611.32776
+abstract_ko: >-
+  과거 상태에 비추어 가능한 행동 후보 중 실제 실행한 행동을 구별하는 CIA 학습 목표를 제안한다. 단순 행동 회귀가 놓칠 수 있는 행동 관련 정보를 잠재 세계 모델에 보존하고 동일한 계획기를 사용해 시각 제어 성능을 평가한다.
+related_ids: []
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2611.32776
+  - type: paper
+    url: https://arxiv.org/html/2611.32776v1
+last_verified: '2026-11-29'
+verification_status: official-source

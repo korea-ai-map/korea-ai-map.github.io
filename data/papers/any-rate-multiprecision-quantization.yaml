@@ -1,0 +1,19 @@
+title: "Any-Rate: Half-Bit Multi-Precision LLM Quantization with Coded Bit-Planes"
+authors_org: "Agency for Defense Development · Yonsei University"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2611.34402'
+url: https://arxiv.org/abs/2611.34402
+abstract_ko: >-
+  하나의 체크포인트로 여러 정밀도를 제공하는 Any-Rate 양자화를 제안한다. 부호화한 비트 평면을 공유해 2~8비트를 지원하며, 2~4비트 구간에서는 0.5비트 간격으로 저장 용량과 정확도를 조절한다.
+related_ids:
+  - any-rate
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2611.34402
+  - type: paper
+    url: https://arxiv.org/html/2611.34402v1
+  - type: github
+    url: https://github.com/hoonki2002/Any-Rate
+last_verified: '2026-11-29'
+verification_status: verified

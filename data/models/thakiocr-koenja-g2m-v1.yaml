@@ -1,0 +1,48 @@
+name: ThakiOCR-KOENJA-G2M-v1
+organization_id: thakicloud
+model_family: ThakiOCR
+# 11월 23일 가중치 커밋은 private staging이므로 최초 공개일을 단정하지 않는다.
+status: active
+modalities:
+  - image
+  - text
+tasks:
+  - ocr
+  - text-recognition
+parameter_count:
+  value: 10172694
+  disclosure: confident
+context_length:
+  value: null
+  confidence: not-applicable
+availability:
+  api: false
+  weights: true
+  demo: false
+license:
+  name: Apache-2.0
+  commercial_use: allowed
+deployment:
+  cloud: true
+  on_premise: true
+languages:
+  - ko
+  - en
+  - ja
+base_model: ThakiCloud/ThakiOCR-KOEN-G2M-R3
+# 독자 CNN-CTC G2M 계열에서 일본어 문자 3,883개를 추가해 18,133자 출력 어휘로 확장했다.
+# 일본어 head 확장 후 13,000 step, 역사 문헌 6,000 step, 현대 일본어 문서 6,000 step을 추가 학습했다.
+# 잘라낸 가로 문자행만 읽는 연구 preview이며 문서 검출·세로쓰기 기능은 없다.
+# 전각 숫자 원형 복원은 지원하지 않으며 운영 환경 사용을 개발사가 권장하지 않는다.
+links:
+  model_card: https://huggingface.co/ThakiCloud/ThakiOCR-KOENJA-G2M-v1
+  huggingface: https://huggingface.co/ThakiCloud/ThakiOCR-KOENJA-G2M-v1
+sources:
+  - type: model-card
+    url: https://huggingface.co/ThakiCloud/ThakiOCR-KOENJA-G2M-v1
+  - type: model-card
+    url: https://huggingface.co/ThakiCloud/ThakiOCR-KOEN-G2M-R3
+  - type: official-docs
+    url: https://huggingface.co/ThakiCloud/ThakiOCR-KOENJA-G2M-v1/blob/main/LICENSE
+last_verified: '2026-11-29'
+verification_status: official-source

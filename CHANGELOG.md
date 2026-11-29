@@ -8,6 +8,11 @@
 ## [2026.11]
 
 ### Added
+- **11월 29일 모델 보강 5건**: Raon-1 mini 정식판, Solar Decide Flash의 공식 출시 근거가 확인된 누락분, Thaki-LangMix 한국어·영어 문자 태거, ThakiOCR 한영일 확장판과 JECT 흉부 CT 모델 계열을 추가. 독자 학습과 외부 텍스트 인코더를 구분하고 해상도·정렬 변형을 중복 모델로 세지 않음.
+- **임상·다중 이미지·ESG 평가 자산**: ASCENT·ASTERISM·ESGU-Bench 벤치마크 3건과 데이터셋 7건을 추가. ASTERISM 평가·학습 분리, ESG-Instruct·ESGU-Bench의 영어 자료, DexEngine의 실제 배포 범위·접근 조건, FINTOS 공시 지식그래프의 증분·이용 조건을 기록.
+- **로컬 AI·인프라 운영 제품**: 래블업 AI:GO 2.0과 티사이언티픽 HawkEye 제품 2건을 추가. 티사이언티픽과 서울시립대 Machine Intelligence Lab 조직을 연결.
+- **공개 연구 구현 10건**: ASCENT·ASTERISM·ESGU-Bench·DexEngine·JECT·Any-Rate·RRQ·MoOP·DelayOPSD·OmniServe를 추가. 코드와 원천 데이터·모델 가중치의 서로 다른 이용 조건 및 실제 배포 범위를 구분.
+- **국내 연구 논문 33건 보강**: 이번 주 arXiv 등록 32편과 기존 HyperCLOVA X 8B Omni 모델의 기술보고서 누락분을 추가. 국내 주도 기관을 확인하고 일반 대학 소속을 특정 대학원·연구실에 임의 연결하지 않음. 코드·데이터가 공개 예정인 연구는 논문만 수록.
 - **11월 23일 모델 보강 11건**: Solar Mini 4.5 Preview, K-EXAONE 2.5, KORMo-Web 3종, RLDX 1.1 사전학습 모델 2종, ThakiOCR G2M R3, KoTag, Yejin 8B v3 Base, Trinity OmniScience를 추가. 독자 학습과 외산 기반 후속학습을 구분하고 공개 전환일이 불명확하면 출시일을 생략. API·가중치별 이용 조건과 미리보기 종료 예정일을 기록.
 - **한국어 웹·로봇 평가 자산**: Ko-Screenspot·Ko-MultimodalMind2Web·Ko-Online-Mind2Web·EVIDENT 및 DexBench·Proactive Defense 벤치마크 6건과 데이터셋 7건을 추가. 공유 원천 시연, 뷰어 예시와 전체 배포 규모, 학습 시연과 평가 시작 조건, 자산별 이용 조건을 구분.
 - **제품·개발 도구 보강**: AITEM·이지아이·베이즈·Upstage Information Extract·Document Classify 제품 5건을 추가. KORMo-Web Extension·DexBench·EVIDENT·CADET·MoMoVL·V-JEPA-LM·Proactive Defense·OpenDocKit의 공개 코드 8건을 연결하고 미명시 라이선스와 외부 구성요소를 표시.
@@ -22,9 +27,11 @@
 - **평가·데이터 자산**: K-Prism·KMME·KoEVD-Vision100 벤치마크, KoMMERCE·AI Hub 금융거래 합성데이터·ICIR-MCQ 데이터셋을 추가. 발표일과 최초 공개일, 부분집합 중복, 합성 이미지·사람 검수 범위 및 이용 조건을 구분.
 - **공개 코드 4건**: K-Prism 평가 도구, local-jev-bench, InstantHand, Axis-LoRA를 추가. 코드·데이터·모델별 라이선스와 미명시 라이선스를 구분하고 외산 평가 대상 모델을 국내 모델로 등재하지 않음.
 - **국내 연구 논문 12건**: TOPSD·Axis-LoRA·InstantHand·DreamX·Image Retrieval Heads·LeNO·Distilled Students·TRACK·Asynchronous Flow Map Language Models·PEEL·KEEPER·SciGraphSelect를 원문 소속과 제출일 기준으로 추가. 실제 공개된 데이터·코드만 별도 자산으로 연결.
-- **데이터 확충**: 조직 170 · 모델 233 · 제품 91 · 오픈소스 87 · 데이터셋 144 · 벤치마크 42 · 논문 370 (합계 1137).
+- **데이터 확충**: 조직 172 · 모델 238 · 제품 93 · 오픈소스 97 · 데이터셋 151 · 벤치마크 45 · 논문 403 (합계 1199).
 
 ### Changed
+- Raon-1 mini preview를 공식 후속 정식판 근거로 `deprecated` 처리. Solar Mini 4.5의 정식 출시 예정일이 12월 3일로 바뀌어 preview 활성 상태를 유지하고, Solar Decide 계열의 베타 약관 적용 예고를 기록.
+- KoTag의 맞춤법 검출·수정 학습, HyperCLOVA X Omni의 논문·공개 서버, CLOVA Studio 정부용 이미지 생성·MCP 연동과 현재 서비스 상태를 갱신. NOLLI v2 제목·학회 정보를 반영하고 관련 조직의 자산 연결을 갱신.
 - Solar Mini·Solar Pro 2·Solar Pro 3의 10월 30일 API 지원 종료를 공식 변경 이력에 따라 `deprecated`로 반영. CADET의 독립 코드·논문, EXAONE Tabular API 및 RLDX-1의 공개 가중치·라이선스를 갱신.
 - KORMo-10B·UltraFineWeb 및 관련 논문을 실제 개발 연구실과 연결하고, 기존 논문의 잘못된 소속 표기를 정정. 리얼월드의 미국 본사·한국 사무소 표기와 조직별 자산 연결을 갱신.
 - PCBWorld의 현재 공개 코드 라이선스를 BSD-3-Clause로 갱신하고, 별도 엔진의 GPLv3 및 모델 가중치의 비상업 조건과 구분. PCBWorld 논문·정책 모델·공개 구현을 연결.

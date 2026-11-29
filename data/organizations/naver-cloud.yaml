@@ -32,10 +32,13 @@ products:
   - naver-cue
 open_source_links:
   - https://huggingface.co/naver-hyperclovax
+  - https://github.com/NAVER-Cloud-HyperCLOVA-X/OmniServe
 sources:
   - type: official-website
     url: https://navercorp.com/en/tech/hyperclovax
   - type: huggingface
     url: https://huggingface.co/naver-hyperclovax
-last_verified: "2026-07-22"
+  - type: github
+    url: https://github.com/NAVER-Cloud-HyperCLOVA-X/OmniServe
+last_verified: '2026-11-29'
 verification_status: verified

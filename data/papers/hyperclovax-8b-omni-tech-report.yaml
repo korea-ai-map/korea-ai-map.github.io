@@ -1,0 +1,24 @@
+title: HyperCLOVA X 8B Omni
+authors_org: NAVER Cloud HyperCLOVA X Team
+venue: arXiv technical report
+year: 2026
+arxiv_id: '2601.01792'
+url: https://arxiv.org/abs/2601.01792
+abstract_ko: >-
+  텍스트·음성·시각의 이해와 생성을 하나의 다음 토큰 예측 체계로 통합한
+  HyperCLOVA X 8B Omni의 기술보고서. 연속 임베딩과 이산 모달리티 토큰을
+  결합하는 구조, 단계별 사전학습·후속학습, 한국어·영어의 모달리티 간 평가를
+  설명한다. 2026년 1월 최초 제출됐으며 11월 23일 개정본이 공개됐다.
+related_ids:
+  - naver-cloud
+  - hyperclovax-seed-omni-8b
+  - hyperclovax-omni-serve
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2601.01792
+  - type: paper
+    url: https://arxiv.org/html/2601.01792v2
+  - type: github
+    url: https://github.com/NAVER-Cloud-HyperCLOVA-X/OmniServe
+last_verified: '2026-11-29'
+verification_status: verified

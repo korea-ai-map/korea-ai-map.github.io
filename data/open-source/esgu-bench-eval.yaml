@@ -1,0 +1,16 @@
+name: "ESGU-Bench Evaluation"
+repo_type: eval-tool
+url: https://github.com/nowzer0/ESGPT
+description_ko: >-
+  한양대학교 연구진의 ESGU-Bench 평가 구현. ESG 과제별 프롬프트 구성, 정답 정규화와 채점 코드를 제공한다. 모델 추론은 이용자가 별도로 수행하며 학습 코드·가중치·데이터 레코드는 저장소에 포함하지 않는다. 평가 코드는 Apache-2.0이고 연결된 데이터와 모델에는 별도 조건이 적용된다.
+language: Python
+license: "Apache-2.0 (code); external models, data and assets subject to their respective terms"
+sources:
+  - type: github
+    url: https://github.com/nowzer0/ESGPT
+  - type: github
+    url: https://raw.githubusercontent.com/nowzer0/ESGPT/main/LICENSE
+  - type: paper
+    url: https://arxiv.org/abs/2611.30052
+last_verified: '2026-11-29'
+verification_status: verified

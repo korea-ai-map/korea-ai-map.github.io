@@ -1,0 +1,16 @@
+title: "CoTAMP: Cooperative Task and Motion Planning for Quadruped Robots with Large Language Models"
+authors_org: "KAIST Department of Mechanical Engineering"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2611.33911'
+url: https://arxiv.org/abs/2611.33911
+abstract_ko: >-
+  두 사족보행 로봇의 협력 작업과 동작을 계획하는 CoTAMP를 제안한다. 언어 모델이 기존 기술 목록에 없는 동작을 구성하고 코드가 기구학적 유효성을 검사하며, 최종 궤적 최적화로 동역학적 실행 가능성을 조정한다.
+related_ids: []
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2611.33911
+  - type: paper
+    url: https://arxiv.org/html/2611.33911v1
+last_verified: '2026-11-29'
+verification_status: official-source

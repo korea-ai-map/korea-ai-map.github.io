@@ -1,0 +1,23 @@
+title: "ASCENT: A Benchmark for Evaluating and Advancing Stepwise Diagnostic Reasoning in Large Language Models on Common Clinical Scenarios"
+authors_org: "NAVER Applied AI Research · Ewha Womans University Mokdong Hospital · Seoul National University Hospital (HARI) · Yonsei University Wonju College of Medicine · NAVER AI Lab"
+venue: "CHIL 2026 (PMLR 333)"
+year: 2026
+arxiv_id: '2611.32734'
+url: https://arxiv.org/abs/2611.32734
+abstract_ko: >-
+  임상 정보가 단계적으로 추가될 때 소견·진단적 판단·근거를 갱신하는 능력을 평가하는 ASCENT를 제안한다. MedQA-USMLE에서 구성한 임상의 주석 문제 3,078개를 활용해 불완전한 정보에서의 중간 추론과 이전 판단의 오류 전파를 분석한다.
+related_ids:
+  - naver
+  - snuh
+  - ascent-benchmark
+  - ascent-dataset
+  - ascent-eval
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2611.32734
+  - type: paper
+    url: https://arxiv.org/html/2611.32734v1
+  - type: github
+    url: https://github.com/naver-ai/ascent
+last_verified: '2026-11-29'
+verification_status: verified

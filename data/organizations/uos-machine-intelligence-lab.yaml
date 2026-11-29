@@ -1,0 +1,25 @@
+name_ko: 서울시립대학교 머신 인텔리전스 연구실
+name_en: University of Seoul Machine Intelligence Lab
+organization_type: university-lab
+country: KR
+headquarters: Seoul
+ai_core_level: research_only
+categories:
+  - computer-vision
+  - multimodal
+  - evaluation
+status: active
+description_ko: >-
+  서울시립대학교 소속 연구실. 여러 이미지의 근거를 함께 활용하는 시각 언어
+  모델을 연구하며 ASTERISM 벤치마크·학습 데이터와 평가 코드를 공개했다.
+models: []
+products: []
+open_source_links:
+  - https://github.com/chanseul01/ASTERISM
+sources:
+  - type: paper
+    url: https://arxiv.org/html/2611.32316v2
+  - type: github
+    url: https://github.com/chanseul01/ASTERISM
+last_verified: '2026-11-29'
+verification_status: verified

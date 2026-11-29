@@ -1,0 +1,16 @@
+title: "REBEAL: Human References Are No Longer the Best Translation, and Metrics Do Not Notice"
+authors_org: "Soongsil University"
+venue: "EACL 2027 Main (arXiv 메타데이터 표기; 사전공개 2026)"
+year: 2026
+arxiv_id: '2611.32623'
+url: https://arxiv.org/abs/2611.32623
+abstract_ko: >-
+  사람이 작성한 기준 번역에도 오류가 있을 때 번역 평가 지표가 이를 어떻게 처리하는지 조사한다. REBEAL은 7가지 기준 번역 오염을 통제해 3개 언어쌍과 8개 평가 지표의 강건성 및 시스템 순위 변화를 분석한다.
+related_ids: []
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2611.32623
+  - type: paper
+    url: https://arxiv.org/html/2611.32623v1
+last_verified: '2026-11-29'
+verification_status: official-source

@@ -1,0 +1,19 @@
+title: "Pruning Autonomous Driving VLAs: What to Preserve for Reasoning and Action"
+authors_org: "KAIST · LG Innotek"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2611.31240'
+url: https://arxiv.org/abs/2611.31240
+abstract_ko: >-
+  자율주행 시각 언어 행동 모델의 추론과 행동 예측이 서로 다른 구조에 중요도를 부여함을 분석한다. MoOP는 두 목표의 중요도 순위를 결합해 시각 언어 부분을 가지치기하고, 행동 전문가의 노이즈 제거 단계별 중요도로 MLP 채널을 선택한다.
+related_ids:
+  - moop
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2611.31240
+  - type: paper
+    url: https://arxiv.org/html/2611.31240v1
+  - type: github
+    url: https://github.com/cvlab-kaist/MoOP
+last_verified: '2026-11-29'
+verification_status: verified

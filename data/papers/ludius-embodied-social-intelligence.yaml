@@ -1,0 +1,17 @@
+title: "LUDIUS: A Benchmark for Embodied Social Intelligence in Everyday Human-Robot Interactions"
+authors_org: "LUDO robotics · KRAFTON · Seoul National University"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2611.34328'
+url: https://arxiv.org/abs/2611.34328
+abstract_ko: >-
+  로봇의 말과 행동을 통해 시각 언어 모델의 사회적 판단을 평가하는 LUDIUS를 제안한다. 사회과학에서 도출한 15개 능력을 가정 내 상황에 적용하고, 일주일 단위의 6개 시나리오 묶음으로 기억·다인 상호작용·안전·상황별 규범을 평가한다.
+related_ids:
+  - krafton-ai
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2611.34328
+  - type: paper
+    url: https://arxiv.org/html/2611.34328v1
+last_verified: '2026-11-29'
+verification_status: official-source

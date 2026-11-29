@@ -1,0 +1,38 @@
+name_ko: 에이아이고
+name_en: AI:GO
+organization_id: lablup
+description_ko: >-
+  래블업의 로컬 AI 실행·에이전트 데스크톱 앱. 2026년 11월 27일 공개한 2.0은
+  기존 Backend.AI:GO의 후속 버전으로, 언어·이미지·음성 모델 실행과 문서 검색,
+  작업 폴더의 파일을 읽고 수정하는 Cowork, 여러 에이전트의 Squad 실행을 제공한다.
+  Python·셸 실행에는 운영체제 샌드박스와 폴더·네트워크 제어를 적용하며,
+  로컬 네트워크의 여러 컴퓨터 및 Backend.AI 클러스터를 연결할 수 있다.
+  외부 모델을 실행하는 플랫폼이며 선택적으로 클라우드 API에도 연결한다.
+  개인·팀용 앱은 무료이고, 조직 정책·기기 등록·폐쇄망 배포를 지원하는 Enterprise는 별도 상용 제품이다.
+categories:
+  - local-ai
+  - inference-software
+  - agent
+target_users:
+  - individual
+  - developer
+  - enterprise
+delivery_type:
+  - desktop-app
+  - on-premise
+  - agent
+models_used: []
+model_ownership: external-model
+status: active
+website: https://go.backend.ai/en/
+sources:
+  - type: official-website
+    url: https://go.backend.ai/en/
+  - type: official-docs
+    url: https://go.backend.ai/en/manual/
+  - type: official-blog
+    url: https://www.lablup.com/ja/press/2026-11-lablup-launches-ai-go-v2
+  - type: github
+    url: https://github.com/lablup/backend.ai-go-releases/releases/tag/v2.0.3
+last_verified: '2026-11-29'
+verification_status: official-source

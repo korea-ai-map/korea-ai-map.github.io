@@ -1,0 +1,16 @@
+title: "ContextHands: Completing Hand Motion with Learned Context and Joint-Specific Body Kinematics"
+authors_org: "KAIST"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2611.34027'
+url: https://arxiv.org/abs/2611.34027
+abstract_ko: >-
+  몸 동작과 손별·시간 구간별 텍스트 설명으로 세부 손동작을 완성하는 ContextHands를 제안한다. 학습한 손 맥락과 각 손 관절이 조회하는 다중 시간 규모의 신체 특징을 확산 생성기에 결합한다.
+related_ids: []
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2611.34027
+  - type: paper
+    url: https://arxiv.org/html/2611.34027v1
+last_verified: '2026-11-29'
+verification_status: official-source

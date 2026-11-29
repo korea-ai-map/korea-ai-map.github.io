@@ -1,0 +1,17 @@
+title: "RePace: Reasoning about Demonstration Speedup for Faster Vision-Language-Action Policies"
+authors_org: "KAIST · Korea University · RLWRLD"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2611.34864'
+url: https://arxiv.org/abs/2611.34864
+abstract_ko: >-
+  사람 시연을 구간별로 얼마나 가속할지 추론해 더 빠른 시각 언어 행동 정책을 학습하는 RePace를 제안한다. 후보 속도별 관측·행동 쌍의 변화를 비교하고 언어 모델이 영상 맥락과 원래 동작을 해석해 전체 시연의 속도 계획을 정한다.
+related_ids:
+  - rlwrld
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2611.34864
+  - type: paper
+    url: https://arxiv.org/html/2611.34864v1
+last_verified: '2026-11-29'
+verification_status: official-source

@@ -1,0 +1,21 @@
+name: ASTERISM 평가 데이터
+organization_id: uos-machine-intelligence-lab
+category: multimodal
+description_ko: >-
+  서울시립대 Machine Intelligence Lab이 기존 다중 이미지 평가 19종에서 선별·수정한 18,696문항.
+  11,749문항은 이미지와 함께 배포하고 6,947문항은 식별자·주석 및 원천 자료 조립 스크립트로 제공한다.
+  400문항 ASTERISM-Lite는 본 데이터의 부분집합이다. 단일 이미지로 풀리는 문제를 걸러내고
+  수정 정답과 재작성 문항을 사람이 확인했다. 원천별 비상업·재배포·학습 제한을 유지하며
+  자체 주석도 일부 공유조건부 라이선스 예외가 있어 전체를 단일 자유 이용 데이터로 볼 수 없다.
+languages: [en, id, sw, ta, tr, zh]
+license: 원천별 혼합 라이선스; 자체 주석 CC-BY-4.0 및 일부 CC-BY-NC-SA-4.0
+url: https://huggingface.co/datasets/seul77/ASTERISM
+sources:
+  - type: huggingface
+    url: https://huggingface.co/datasets/seul77/ASTERISM
+  - type: huggingface
+    url: https://huggingface.co/datasets/seul77/ASTERISM-Lite
+  - type: github
+    url: https://github.com/chanseul01/ASTERISM
+last_verified: '2026-11-29'
+verification_status: official-source

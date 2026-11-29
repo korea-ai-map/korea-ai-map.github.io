@@ -1,6 +1,6 @@
-title: 'NOLLI: A Difficulty-Calibrated Puzzle Benchmark for Diagnosing the English-Korean Performance Gap'
+title: 'NOLLI: A Difficulty-Calibrated English-Korean Puzzle Benchmark'
 authors_org: AIM Intelligence · KT Corp. · Sionic AI · Lablup · Hankuk University of Foreign Studies · HAERAE LAB
-venue: arXiv
+venue: EACL 2027 Main (arXiv 메타데이터 표기; 사전공개 2026)
 year: 2026
 arxiv_id: '2608.04397'
 url: https://arxiv.org/abs/2608.04397
@@ -17,9 +17,11 @@ related_ids:
 sources:
   - type: paper
     url: https://arxiv.org/abs/2608.04397
+  - type: paper
+    url: https://arxiv.org/html/2608.04397v2
   - type: github
     url: https://github.com/HAE-RAE/NOLLI
   - type: huggingface
     url: https://huggingface.co/datasets/HAERAE-HUB/NOLLI
-last_verified: '2026-08-10'
+last_verified: '2026-11-29'
 verification_status: verified

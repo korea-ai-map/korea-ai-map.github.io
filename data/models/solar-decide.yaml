@@ -3,7 +3,8 @@ organization_id: upstage
 model_family: solar
 # 공식 변경 이력에 기록된 최초 베타 API 공개일.
 release_date: '2026-09-22'
-# 검증일 현재 공개 API로 제공되는 베타 모델이다.
+# 검증일 현재 공개 API로 제공되는 유료 베타 모델이다.
+# 12월 23일(KST)부터 조직 소유자가 beta model 약관에 동의하지 않으면 403이 반환될 예정이다.
 status: active
 modalities:
   - text
@@ -43,5 +44,7 @@ sources:
     url: https://console.upstage.ai/api/systemone
   - type: official-docs
     url: https://console.upstage.ai/docs/resources/changelog
-last_verified: '2026-10-30'
+  - type: official-docs
+    url: https://console.upstage.ai/docs/guides/beta
+last_verified: '2026-11-29'
 verification_status: official-source

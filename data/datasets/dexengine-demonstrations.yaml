@@ -1,0 +1,21 @@
+name: DexEngine 로봇 시연 데이터
+organization_id: rlwrld
+category: multimodal
+description_ko: >-
+  POSTECH·리얼월드 연구진이 사람의 손·물체 움직임을 물리 시뮬레이션의 전신 로봇 동작으로 변환한 시연 자료.
+  RB-Y1과 4종 로봇 손을 사용하며 영어 지시, 관절 상태·동작, 영상·깊이·힘 정보를 제공한다.
+  11월 26일 집계 배포판은 6개 원천의 297,985에피소드·496.3시간으로,
+  논문의 9개 원천 전체 329,350에피소드와 다르다. 재배포가 불가한 GRAB·ARCTIC·H2O는 제외됐다.
+  Hugging Face 계정 정보 공유·조건 동의 후 접근하며, 각 원천의 비상업·공유조건부 등 권리를 유지한다.
+languages: [en]
+license: 원천별 ODbL-1.0·CC-BY-4.0·CC-BY-SA-4.0·CC-BY-NC-4.0·CC-BY-NC-SA-4.0 등
+url: https://huggingface.co/datasets/Wongyun/DexEngine
+sources:
+  - type: huggingface
+    url: https://huggingface.co/datasets/Wongyun/DexEngine
+  - type: github
+    url: https://github.com/wongyun-yu/DexEngine
+  - type: paper
+    url: https://arxiv.org/abs/2611.33579
+last_verified: '2026-11-29'
+verification_status: official-source

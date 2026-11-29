@@ -1,0 +1,16 @@
+title: "Auditing the Judge: Human-Derived Bias Discovery, Quantification, and Mitigation in LLM Judges"
+authors_org: "Yonsei University · Microsoft Research Asia"
+venue: "NeurIPS 2026"
+year: 2026
+arxiv_id: '2611.33065'
+url: https://arxiv.org/abs/2611.33065
+abstract_ko: >-
+  사람과 언어 모델 평가자의 판단이 엇갈리는 사례에서 편향 요인을 찾아내는 HUB-J를 제안한다. 입력을 통제해 각 편향의 강도를 추정하고 회귀 기반 보정으로 평가 결과에서 그 영향을 줄이는 학습 없는 방법을 분석한다.
+related_ids: []
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2611.33065
+  - type: paper
+    url: https://arxiv.org/html/2611.33065v1
+last_verified: '2026-11-29'
+verification_status: official-source

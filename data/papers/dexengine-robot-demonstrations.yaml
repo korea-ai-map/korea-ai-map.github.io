@@ -1,0 +1,21 @@
+title: "DexEngine: Scaling Human Demonstrations into Physically Executable Whole-Robot Data"
+authors_org: "POSTECH · RLWRLD"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2611.33579'
+url: https://arxiv.org/abs/2611.33579
+abstract_ko: >-
+  사람의 손·물체 시연을 로봇 팔과 손이 실행할 수 있는 학습 궤적으로 변환하는 DexEngine을 제안한다. 도달 가능한 배치와 역기구학을 구한 뒤 물리 시뮬레이션의 잔차 강화학습으로 동작을 보정하고 데이터 증강을 적용한다.
+related_ids:
+  - rlwrld
+  - dexengine
+  - dexengine-demonstrations
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2611.33579
+  - type: paper
+    url: https://arxiv.org/html/2611.33579v1
+  - type: github
+    url: https://github.com/wongyun-yu/DexEngine
+last_verified: '2026-11-29'
+verification_status: verified

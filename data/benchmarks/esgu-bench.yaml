@@ -1,0 +1,18 @@
+name: ESGU-Bench
+category: domain-specific
+description_ko: >-
+  한양대 연구진의 ESG 특화 언어모델 이해도 평가로, 영어 9,514문항·21개 과업을 사용한다.
+  분류 F1·정확도와 질의응답 정확도를 과업·영역별로 산출하고 엄격한 출력 형식 파싱을 적용한다.
+  ESG 질의응답에서는 배포 기록의 추가 Context를 제거한 객관식 조건으로 채점한다.
+  평가 코드는 Apache-2.0, 데이터는 CC-BY-NC-4.0이며 제3자 원천 조건이 적용된다.
+  모델 추론은 별도로 실행해야 하고 종합 점수 비교에는 집계 방식의 명시가 필요하다.
+url: https://github.com/nowzer0/ESGPT
+sources:
+  - type: github
+    url: https://github.com/nowzer0/ESGPT
+  - type: huggingface
+    url: https://huggingface.co/datasets/nowzero/ESGU-Bench
+  - type: paper
+    url: https://arxiv.org/abs/2611.30052
+last_verified: '2026-11-29'
+verification_status: official-source

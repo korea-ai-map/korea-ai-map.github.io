@@ -1,0 +1,24 @@
+title: "ESGPT: A Data-Centric ESG Language Model with Unified Instruction and Benchmark Resources"
+authors_org: "Hanyang University Department of Data Science · Department of Artificial Intelligence"
+venue: "EMNLP 2026"
+year: 2026
+arxiv_id: '2611.30052'
+url: https://arxiv.org/abs/2611.30052
+abstract_ko: >-
+  다양한 ESG 자료와 과제를 통합한 ESG-Instruct 학습 데이터와 ESGU-Bench 평가 자원을 제안한다. 공개 자료에서 지시문 3만 건을 구성하고 Qwen3-8B 기반 ESGPT를 학습해 ESG 관련성·행동·영향·질의응답 등 여섯 영역을 평가한다.
+related_ids:
+  - esg-instruct
+  - esgu-bench-data
+  - esgu-bench
+  - esgu-bench-eval
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2611.30052
+  - type: paper
+    url: https://arxiv.org/html/2611.30052v1
+  - type: github
+    url: https://github.com/nowzer0/ESGPT
+  - type: paper
+    url: https://aclanthology.org/2026.emnlp-main.1361/
+last_verified: '2026-11-29'
+verification_status: verified

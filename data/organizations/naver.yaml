@@ -14,11 +14,13 @@ status: active
 description_ko: >-
   검색·커머스·콘텐츠 서비스를 운영하며 AI 검색과 사용자 업무 실행 기능을 개발하는 국내 인터넷 기업.
   네이버지도 플레이스 에이전트와 웨일 AI Chat 등 자사 서비스에 통합된 AI 기능을 제공한다.
+  Applied AI Research는 국내 의료기관과 단계별 임상 추론 평가 ASCENT를 공개했다.
 models: []
 products:
   - naver-place-agent
   - naver-whale-ai-chat
-open_source_links: []
+open_source_links:
+  - https://github.com/naver-ai/ascent
 sources:
   - type: official-website
     url: https://navercorp.com/company/about
@@ -26,5 +28,7 @@ sources:
     url: https://navercorp.com/media/pressReleasesDetail?seq=10034667
   - type: official-website
     url: https://navercorp.com/media/pressReleasesDetail?seq=10034705
-last_verified: '2026-10-14'
+  - type: github
+    url: https://github.com/naver-ai/ascent
+last_verified: '2026-11-29'
 verification_status: official-source

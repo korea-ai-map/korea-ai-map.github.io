@@ -33,14 +33,17 @@ languages:
   - en
   - ja
 # 자체 학습 방법을 적용한 35B MoE 모델이며 토큰당 활성 파라미터는 3B이다.
-# 11월 30일 종료 예정인 미리보기 API이며 정식 4.5 출시는 12월 1일 예정이다.
+# 정식 4.5 출시 예정일이 12월 3일로 변경되었다. 그날부터 preview 요청은
+# solar-mini-4-5로 자동 전달될 예정이며 11월 29일 현재 preview는 활성 상태이다.
 # 공개 tokenizer 저장소는 모델 가중치 공개로 간주하지 않는다.
 links:
-  official: https://console.upstage.ai/docs/models/history
+  official: https://console.upstage.ai/docs/models/solar-mini-4-5-preview
 sources:
+  - type: official-docs
+    url: https://console.upstage.ai/docs/models/solar-mini-4-5-preview
   - type: official-docs
     url: https://console.upstage.ai/docs/models/history
   - type: official-docs
     url: https://console.upstage.ai/docs/resources/changelog
-last_verified: '2026-11-23'
+last_verified: '2026-11-29'
 verification_status: official-source

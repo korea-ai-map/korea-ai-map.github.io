@@ -1,0 +1,50 @@
+name: Solar Decide Flash
+organization_id: upstage
+model_family: solar
+release_date: '2026-10-08'
+# 검증일 현재 공개 API로 제공되는 유료 베타 모델이다.
+status: active
+modalities:
+  - text
+tasks:
+  - structured-decision
+  - classification
+  - routing
+  - policy-checking
+parameter_count:
+  value: null
+  disclosure: undisclosed
+context_length:
+  # 공식 문서의 512K 표기를 정확한 정수 토큰 수로 환산하지 않는다.
+  value: null
+  confidence: undisclosed
+availability:
+  api: true
+  weights: false
+  demo: false
+license:
+  # 전체 beta model 약관은 콘솔 동의 화면에 제시되므로 미확인 이용 조건을 추정하지 않는다.
+  name: unknown
+  commercial_use: unknown
+deployment:
+  cloud: true
+  on_premise: false
+languages:
+  - ko
+base_model: Solar Mini 4
+# Solar Decide의 지연 시간을 줄이도록 조정한 별도 API 모델(solar-decide-flash)이다.
+# 자연어 생성 대신 선택·점수·참/거짓과 확률을 한 번의 forward pass로 반환한다.
+# 12월 23일(KST)부터 조직 소유자가 beta model 약관에 동의하지 않으면 403이 반환될 예정이다.
+links:
+  official: https://console.upstage.ai/docs/models/solar-decide-flash
+sources:
+  - type: official-docs
+    url: https://console.upstage.ai/docs/models/solar-decide-flash
+  - type: api-docs
+    url: https://console.upstage.ai/api/systemone
+  - type: official-docs
+    url: https://console.upstage.ai/docs/resources/changelog
+  - type: official-docs
+    url: https://console.upstage.ai/docs/guides/beta
+last_verified: '2026-11-29'
+verification_status: official-source

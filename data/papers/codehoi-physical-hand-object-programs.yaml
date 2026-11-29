@@ -1,0 +1,17 @@
+title: "CodeHOI: Code with Agents for Physically Plausible 4D Hand-Object Interaction"
+authors_org: "Korea Electronics Technology Institute (KETI)"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2611.31976'
+url: https://arxiv.org/abs/2611.31976
+abstract_ko: >-
+  코딩 에이전트가 물리적으로 타당한 손·물체 상호작용을 프로그램으로 생성하는 CodeHOI를 제안한다. 물체 구성·손 접촉과 시뮬레이션·결과 검증을 맡는 에이전트를 결합하고 서로 다른 물질 유형의 재구성과 생성 과제 100개로 평가한다.
+related_ids:
+  - keti
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2611.31976
+  - type: paper
+    url: https://arxiv.org/html/2611.31976v1
+last_verified: '2026-11-29'
+verification_status: official-source

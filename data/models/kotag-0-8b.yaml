@@ -11,6 +11,7 @@ tasks:
   - named-entity-recognition
   - part-of-speech-tagging
   - pii-detection
+  - spelling-correction
 parameter_count:
   value: 852985920
   disclosure: confident
@@ -30,9 +31,10 @@ deployment:
 languages:
   - ko
 base_model: Qwen/Qwen3.5-0.8B
-# 외산 backbone 전체를 1,709 step 학습하고 별도 255-way readout을 학습했다.
-# 생성 대신 문자·단어별 레이블을 한 번의 forward pass로 예측하는 17태스크 모델이다.
-# 11월 17일 v1.2에서 KDPII·합성 ko-pii-ner 데이터로 개인정보 마스킹을 추가했다.
+# 외산 backbone 전체를 단계별 학습하고 255-way readout을 함께 학습한 태깅 모델이다.
+# 문자·단어별 레이블과 문맥 속 수정 후보를 생성 없이 점수화한다.
+# 11월 25일 v1.6 가중치를 공개했다. 맞춤법 오류 검출·수정 후보 선택을 학습하며
+# 자모·발음 규칙 기반 CPU 후보 생성기와 결합한다. 기존 학습 step 수를 현행 버전에 전용하지 않는다.
 # 개인이 직접 수행한 연구로, 소속 회사 NAVER의 공식 모델로 취급하지 않는다.
 links:
   model_card: https://huggingface.co/gogamza/kotag-0.8b
@@ -45,5 +47,5 @@ sources:
     url: https://huggingface.co/gogamza/kotag-0.8b/commits/main
   - type: github
     url: https://github.com/haven-jeon/PyKoSpacing
-last_verified: '2026-11-23'
+last_verified: '2026-11-29'
 verification_status: official-source

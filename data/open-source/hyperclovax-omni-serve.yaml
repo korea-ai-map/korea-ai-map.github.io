@@ -1,0 +1,17 @@
+name: "HyperCLOVA X OmniServe"
+organization_id: naver-cloud
+repo_type: inference-tool
+url: https://github.com/NAVER-Cloud-HyperCLOVA-X/OmniServe
+description_ko: >-
+  네이버클라우드의 HyperCLOVA X SEED 멀티모달 추론 시스템. 시각·음성 인코더, vLLM 기반 언어 모델과 생성 디코더를 연결하고 OpenAI 호환 API와 Docker Compose 배포 구성을 제공한다. Think-32B와 Omni-8B를 지원하며 코드는 Apache-2.0, 모델 가중치는 별도 라이선스를 따른다.
+language: Python
+license: "Apache-2.0 (code); external models, data and assets subject to their respective terms"
+sources:
+  - type: github
+    url: https://github.com/NAVER-Cloud-HyperCLOVA-X/OmniServe
+  - type: github
+    url: https://raw.githubusercontent.com/NAVER-Cloud-HyperCLOVA-X/OmniServe/master/LICENSE
+  - type: paper
+    url: https://arxiv.org/abs/2601.01792
+last_verified: '2026-11-29'
+verification_status: verified

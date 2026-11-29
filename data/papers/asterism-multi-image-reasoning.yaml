@@ -1,0 +1,23 @@
+title: "ASTERISM: Do Multimodal LLMs Actually Look at All the Images?"
+authors_org: "University of Seoul Machine Intelligence Lab"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2611.32316'
+url: https://arxiv.org/abs/2611.32316
+abstract_ko: >-
+  여러 이미지가 필요한 문제에서도 단일 이미지에 의존하는 지름길을 분석하고 ASTERISM 평가·학습 자료를 제안한다. 기존 19개 벤치마크를 점검해 다중 이미지 근거가 필요한 항목을 선별하며, CICA는 여러 이미지에 의존하는 응답 토큰에 강화학습 보상을 더 배정한다.
+related_ids:
+  - uos-machine-intelligence-lab
+  - asterism-benchmark
+  - asterism-dataset
+  - asterism-train
+  - asterism-eval
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2611.32316
+  - type: paper
+    url: https://arxiv.org/html/2611.32316v2
+  - type: github
+    url: https://github.com/chanseul01/ASTERISM
+last_verified: '2026-11-29'
+verification_status: verified

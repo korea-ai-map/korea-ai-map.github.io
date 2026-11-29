@@ -1,0 +1,16 @@
+title: "TWIST: Teacher-Weighted Initial-Noise Spherical Transform for Quality-Preserving Diversity in Distilled Diffusion Models"
+authors_org: "KAIST"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2611.33895'
+url: https://arxiv.org/abs/2611.33895
+abstract_ko: >-
+  소수 단계 확산 모델의 생성 다양성을 높이는 TWIST를 제안한다. 교사 모델의 출력 분포를 반영한 학습 목표로 초기 노이즈의 저주파 성분을 변환하는 경량 신경망을 학습해 추론 시 역전파 없이 다양성과 품질의 균형을 조절한다.
+related_ids: []
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2611.33895
+  - type: paper
+    url: https://arxiv.org/html/2611.33895v1
+last_verified: '2026-11-29'
+verification_status: official-source

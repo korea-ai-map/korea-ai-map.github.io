@@ -1,0 +1,17 @@
+name: "ASCENT Training and Evaluation"
+organization_id: naver
+repo_type: eval-tool
+url: https://github.com/naver-ai/ascent
+description_ko: >-
+  NAVER 연구진의 단계별 임상 추론 평가 ASCENT 공식 구현. 임상 정보가 순차적으로 추가되는 입력 처리, 지도 미세조정, 추론, 응답 후처리와 평가 코드를 제공한다. 코드는 Apache-2.0이며 기반 모델과 원본 데이터의 이용 조건은 별도로 확인해야 한다.
+language: Python
+license: "Apache-2.0 (code); external models, data and assets subject to their respective terms"
+sources:
+  - type: github
+    url: https://github.com/naver-ai/ascent
+  - type: github
+    url: https://raw.githubusercontent.com/naver-ai/ascent/main/LICENSE
+  - type: paper
+    url: https://arxiv.org/abs/2611.32734
+last_verified: '2026-11-29'
+verification_status: verified

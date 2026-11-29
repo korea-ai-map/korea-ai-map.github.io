@@ -1,0 +1,19 @@
+name: ASTERISM-Train
+organization_id: uos-machine-intelligence-lab
+category: multimodal
+description_ko: >-
+  서울시립대 Machine Intelligence Lab의 다중 이미지 추론 학습용 49,105문항.
+  공개 학습 분할 26,443개·지시학습 자료 9,570개·합성 문항 13,092개를 모으고
+  ASTERISM 평가 이미지와 근접 중복인 항목을 제거했다.
+  22,943개는 이미지와 함께 제공하며 26,162개는 원천 자료를 별도 확보해 조립한다.
+  일부 원천은 접근 동의가 필요하고, 비상업·공유조건부 등 원천별 조건이 유지된다.
+languages: [en]
+license: 원천별 혼합 라이선스; 자체 주석 CC-BY-4.0 및 일부 CC-BY-NC-SA-4.0
+url: https://huggingface.co/datasets/seul77/ASTERISM-Train
+sources:
+  - type: huggingface
+    url: https://huggingface.co/datasets/seul77/ASTERISM-Train
+  - type: github
+    url: https://github.com/chanseul01/ASTERISM
+last_verified: '2026-11-29'
+verification_status: official-source

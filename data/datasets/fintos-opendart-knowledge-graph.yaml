@@ -1,0 +1,25 @@
+name: FINTOS OpenDART Knowledge Graph
+category: domain-specific
+description_ko: >-
+  서울 기반 개발자 musicjae가 공개한 한국어 금융 공시 지식그래프.
+  OpenDART의 기업·공급계약·지분 및 지배권 사건을 원문 근거와 연결하며,
+  공시 반응 학습과 OWL 유형 추론 실험의 재현에 사용한다.
+  2026년 11월 27일 v1은 LPG 노드 721,797개·관계 681,886개와
+  별도 범위의 공시 211,458건에 대한 RDF 메타데이터·추출 결과를 제공한다.
+  11월 28일 v1.1은 정기보고서 12,828건의 보유 관측에서 364,537개 트리플을 추가하는 증분이다.
+  CSV·Parquet·N-Triples·OWL과 질의 예제를 배포하며, 뷰어의 train 표기는 학습용 분할을 뜻하지 않는다.
+  포괄적인 재배포 라이선스는 명시되지 않았고 원문에는 OpenDART 약관과 자료별 권리 조건이 적용된다.
+languages:
+  - ko
+url: https://huggingface.co/datasets/davidjycheong/fintos-opendart-knowledge-graph
+sources:
+  - type: huggingface
+    url: https://huggingface.co/datasets/davidjycheong/fintos-opendart-knowledge-graph
+  - type: github
+    url: https://github.com/gugstockkg/knowledge_graph
+  - type: github
+    url: https://github.com/gugstockkg/knowledge_graph/releases/tag/fintos-opendart-20261128-v1.1
+  - type: github
+    url: https://github.com/musicjae
+last_verified: '2026-11-29'
+verification_status: official-source

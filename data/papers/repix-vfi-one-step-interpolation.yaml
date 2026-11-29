@@ -1,0 +1,16 @@
+title: "RePix-VFI: Re-rendering Observed Pixels for Video Frame Interpolation with Generative Priors from One-Step Diffusion"
+authors_org: "KAIST"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2611.33016'
+url: https://arxiv.org/abs/2611.33016
+abstract_ko: >-
+  광류 기반 초안을 단일 단계 영상 확산 모델로 보정하는 프레임 보간 방법 RePix-VFI를 제안한다. 생성 영상과 원래 키프레임의 대응 관계를 이용해 관측한 RGB 픽셀을 다시 렌더링하고 생성된 외형과 결합한다.
+related_ids: []
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2611.33016
+  - type: paper
+    url: https://arxiv.org/html/2611.33016v1
+last_verified: '2026-11-29'
+verification_status: official-source

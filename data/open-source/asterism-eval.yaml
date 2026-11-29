@@ -1,0 +1,17 @@
+name: "ASTERISM Evaluation"
+organization_id: uos-machine-intelligence-lab
+repo_type: eval-tool
+url: https://github.com/chanseul01/ASTERISM
+description_ko: >-
+  서울시립대 Machine Intelligence Lab의 다중 이미지 추론 평가 구현. ASTERISM·Lite의 추론 실행과 규칙 기반 채점, 식별자로 배포된 항목을 원출처에서 조립하는 스크립트를 제공한다. 코드는 Apache-2.0이며 데이터는 항목별 조건을 따른다. CICA 학습 코드는 검증 시점에 공개 예정으로 안내됐다.
+language: Python
+license: "Apache-2.0 (code); external models, data and assets subject to their respective terms"
+sources:
+  - type: github
+    url: https://github.com/chanseul01/ASTERISM
+  - type: github
+    url: https://raw.githubusercontent.com/chanseul01/ASTERISM/main/LICENSE
+  - type: paper
+    url: https://arxiv.org/abs/2611.32316
+last_verified: '2026-11-29'
+verification_status: verified

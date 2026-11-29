@@ -1,0 +1,16 @@
+title: "Residual Guidance for Real-Time Interactive Video Generation"
+authors_org: "KAIST · POSTECH"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2611.32820'
+url: https://arxiv.org/abs/2611.32820
+abstract_ko: >-
+  실시간 영상 생성 중 프롬프트를 바꿔도 이전 문맥을 계속 따르는 현상을 분석한다. 이전 영상 구간을 새 프롬프트로 한 번 복원하며 얻은 잔차를 다음 구간의 초기 노이즈 제거 단계에 더하는 학습 없는 Residual Guidance를 제안한다.
+related_ids: []
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2611.32820
+  - type: paper
+    url: https://arxiv.org/html/2611.32820v1
+last_verified: '2026-11-29'
+verification_status: official-source

@@ -1,0 +1,17 @@
+title: "Find the Clue, Not the Scene: Rethinking Reasoning for Entity Recognition in Vision-Language Models"
+authors_org: "Seoul National University (IPAI·ECE) · LG AI Research"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2611.34681'
+url: https://arxiv.org/abs/2611.34681
+abstract_ko: >-
+  지식 기반 시각 질의응답에서 개체 인식 오류를 분석하고 개체를 떠올리게 하는 구체적 시각 단서에 학습 신호를 주는 ClueRL을 제안한다. 추론 과정 중 단서 부분에 GRPO의 이득을 집중해 기존 지식의 활용과 시각 개체 인식을 개선한다.
+related_ids:
+  - lg-ai-research
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2611.34681
+  - type: paper
+    url: https://arxiv.org/html/2611.34681v1
+last_verified: '2026-11-29'
+verification_status: official-source

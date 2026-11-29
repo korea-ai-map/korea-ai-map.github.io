@@ -14,6 +14,8 @@ categories:
 status: active
 description_ko: 서울 강남구에 본사를 둔 Thaki Cloud Korea의 엔터프라이즈·소버린 AI 인프라 및 평가 도구 개발사.
 models:
+  - thaki-langmix-koen-0-7m-research
+  - thakiocr-koenja-g2m-v1
   - thakiocr-koen-v1-dense
   - qwen3-8-27b-human-ko-safety
   - thakiocr-koen-g2m-r3
@@ -25,5 +27,5 @@ sources:
     url: https://thakicloud.com
   - type: huggingface
     url: https://huggingface.co/ThakiCloud
-last_verified: '2026-11-23'
+last_verified: '2026-11-29'
 verification_status: official-source

@@ -1,0 +1,62 @@
+name: JECT
+organization_id: snuh
+model_family: JECT
+# HF 세 체크포인트의 Initial release는 11월 19일이며,
+# 전체 사전학습 가중치 추가는 11월 28일 23:41 UTC(한국 시간 11월 29일)이다.
+release_date: '2026-11-19'
+status: active
+modalities:
+  - image
+  - text
+tasks:
+  - medical-image-embedding
+  - image-text-retrieval
+  - zero-shot-classification
+parameter_count:
+  # 영상 인코더만 224³형 158M·320³형 161M이며, 판독문 정렬 모듈은 별도이다.
+  # 계열 전체를 하나의 파라미터 수로 합산하지 않는다.
+  value: null
+  disclosure: undisclosed
+context_length:
+  value: null
+  confidence: not-applicable
+availability:
+  api: false
+  weights: true
+  demo: false
+license:
+  name: CC-BY-NC-SA-4.0
+  commercial_use: prohibited
+deployment:
+  cloud: true
+  on_premise: true
+languages:
+  - en
+base_model: from-scratch (image encoder); chest2vec/chest2vec_0.6B (text tower)
+# 서울대·서울대병원·Teamreboott 공동 연구로, 약 173,000개 흉부 CT에서
+# 계층형 3D 인코더를 처음부터 학습하고 JEPA 예측과 판독문 구간 예측을 결합했다.
+# JECT_224·JECT_320은 영상 인코더를 고정한 채 판독문 정렬 모듈을 학습했으며,
+# JECT_320_aligned는 영상 인코더까지 함께 정렬 학습한 변형이다.
+# 외부 chest2vec 텍스트 모델에는 LoRA·projection을 학습하며 영상 인코더와 계보를 구분한다.
+# 입력 해상도·정렬 방식 변형을 별도 모델로 중복 등재하지 않는다.
+# 가중치는 비상업용이며 코드는 별도 MIT이다. 성인 흉부 CT 연구용으로 임상 사용은 검증되지 않았다.
+links:
+  model_card: https://huggingface.co/lukeingawesome/JECT_224
+  huggingface: https://huggingface.co/lukeingawesome/JECT_224
+  github: https://github.com/lukeingawesome/JECT
+  paper: https://arxiv.org/abs/2611.31849
+sources:
+  - type: model-card
+    url: https://huggingface.co/lukeingawesome/JECT_224
+  - type: model-card
+    url: https://huggingface.co/lukeingawesome/JECT_320
+  - type: model-card
+    url: https://huggingface.co/lukeingawesome/JECT_320_aligned
+  - type: official-docs
+    url: https://huggingface.co/lukeingawesome/JECT_224/blob/main/LICENSE
+  - type: huggingface
+    url: https://huggingface.co/lukeingawesome/JECT_224/commits/main
+  - type: paper
+    url: https://arxiv.org/abs/2611.31849
+last_verified: '2026-11-29'
+verification_status: official-source

@@ -1,0 +1,19 @@
+title: "Rethinking Post-Training Quantization for Large Vision-Language Models"
+authors_org: "KAIST · Hanbat National University"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2611.32096'
+url: https://arxiv.org/abs/2611.32096
+abstract_ko: >-
+  시각 언어 모델의 저비트 양자화에서 일부 이상치가 표현 범위를 지배하는 문제를 분석한다. RRQ는 국소 아다마르 변환과 그룹 양자화·실행 커널을 결합해 가중치·활성화의 저비트 표현과 추론 효율을 개선한다.
+related_ids:
+  - rrq
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2611.32096
+  - type: paper
+    url: https://arxiv.org/html/2611.32096v1
+  - type: github
+    url: https://github.com/kmc3661/RRQ
+last_verified: '2026-11-29'
+verification_status: verified

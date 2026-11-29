@@ -1,0 +1,17 @@
+name: ASCENT
+organization_id: naver
+category: domain-specific
+description_ko: >-
+  네이버와 국내 의료기관의 단계별 임상 진단 추론 평가.
+  정보를 순차적으로 제공하면서 의심 질환만 생성하거나 질환과 근거를 함께 생성하도록 하고,
+  305개 평가 문항의 중간 진단을 LLM 판정과 정밀도·재현율·F1로 측정한다.
+  실제 환자 기록이 아닌 의료시험 사례 기반 연구 평가이며, 이전 단계 오류의 전파를 별도로 분석한다.
+  학습·추론·채점 코드와 데이터가 공개됐고 외산 기반 실험 모델을 국내 기반모델로 분류하지 않는다.
+url: https://github.com/naver-ai/ascent
+sources:
+  - type: github
+    url: https://github.com/naver-ai/ascent
+  - type: paper
+    url: https://arxiv.org/abs/2611.32734
+last_verified: '2026-11-29'
+verification_status: official-source

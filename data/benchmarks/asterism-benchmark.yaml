@@ -1,0 +1,17 @@
+name: ASTERISM
+organization_id: uos-machine-intelligence-lab
+category: multimodal
+description_ko: >-
+  서울시립대 Machine Intelligence Lab의 다중 이미지 근거 결합 평가.
+  18,696문항을 비교·변화, 공간 대응, 시간·행동 등 7개 과업으로 나누고
+  규칙 기반 채점 결과를 과업별 정확도의 매크로 평균으로 집계한다.
+  어려운 400문항 Lite는 전체 평가의 부분집합이다. 평가·자료 조립 코드는 Apache-2.0이며
+  데이터는 원천별 이용 조건을 따른다. 논문의 CICA 후속학습 코드와 현재 공개된 평가 코드를 구분한다.
+url: https://github.com/chanseul01/ASTERISM
+sources:
+  - type: github
+    url: https://github.com/chanseul01/ASTERISM
+  - type: huggingface
+    url: https://huggingface.co/datasets/seul77/ASTERISM
+last_verified: '2026-11-29'
+verification_status: official-source

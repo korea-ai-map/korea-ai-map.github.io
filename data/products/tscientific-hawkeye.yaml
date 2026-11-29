@@ -1,0 +1,32 @@
+name_ko: 호크아이
+name_en: HawkEye
+organization_id: tscientific
+description_ko: >-
+  티사이언티픽이 2026년 11월 23일 정식 출시한 온프레미스 AI 인프라 운영 플랫폼.
+  서버·네트워크·GPU 상태와 로그·보안 이벤트를 연계하고, 내부 소형 언어모델로
+  장애 원인과 대응 방안을 분석해 담당자가 승인한 조치를 실행·확인한다.
+  GPU 자원 배치·전력 설정과 토큰 사용 비용을 분석하며, 폐쇄망 적용 범위는
+  고객의 보안 정책과 인프라 구성에 따라 조정한다. 기반 모델의 이름·개발 주체는 미공개이며,
+  제품 페이지의 성능 수치는 파일럿 목표치로 안내되어 일반적인 절감 성능으로 간주하지 않는다.
+categories:
+  - ai-infrastructure
+  - observability
+  - ai-operations
+target_users:
+  - enterprise
+  - datacenter
+  - public-sector
+delivery_type:
+  - on-premise
+models_used: []
+model_ownership: unknown
+pricing_public: false
+status: active
+website: https://tscorp.ai/products/hawkeye
+sources:
+  - type: official-website
+    url: https://tscorp.ai/products/hawkeye
+  - type: official-blog
+    url: https://tscorp.ai/press/hawkeye-launch
+last_verified: '2026-11-29'
+verification_status: official-source

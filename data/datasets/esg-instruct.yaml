@@ -1,0 +1,20 @@
+name: ESG-Instruct 30K
+category: domain-specific
+description_ko: >-
+  한양대 데이터사이언스·인공지능학과 연구진이 구축한 영어 ESG 지시학습 데이터 30,000건.
+  ESG 관련성·주제·약속·영향·주장 검증·질의응답과 일반 대화를 35개 세부 과업으로 통합하며,
+  일반 지시학습 항목 3,000건은 Alpaca에서 가져왔다.
+  원천의 학습 분할을 대화 형식으로 정규화·균형 표집한 공개 30K 분할만 제공하고
+  내부 원천 풀·대체 규모 부분집합은 포함하지 않는다. 번역·원천 데이터의 오류와 조건을 계승한다.
+languages: [en]
+license: CC-BY-NC-4.0; 제3자 원천 조건 적용
+url: https://huggingface.co/datasets/nowzero/ESG-Instruct
+sources:
+  - type: huggingface
+    url: https://huggingface.co/datasets/nowzero/ESG-Instruct
+  - type: github
+    url: https://github.com/nowzer0/ESGPT
+  - type: paper
+    url: https://arxiv.org/abs/2611.30052
+last_verified: '2026-11-29'
+verification_status: official-source

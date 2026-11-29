@@ -12,7 +12,8 @@ categories:
 status: active
 description_ko: AI 컴퓨팅 인프라와 머신러닝 플랫폼을 개발하고 한국어 AI 평가 자산을 공개하는 기업.
 models: []
-products: []
+products:
+  - lablup-ai-go
 open_source_links:
   - https://github.com/lablup
   - https://huggingface.co/lablup
@@ -21,5 +22,5 @@ sources:
     url: https://www.lablup.com/
   - type: huggingface
     url: https://huggingface.co/lablup
-last_verified: '2026-08-25'
+last_verified: '2026-11-29'
 verification_status: verified

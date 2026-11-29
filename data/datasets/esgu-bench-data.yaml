@@ -1,0 +1,20 @@
+name: ESGU-Bench 평가 데이터
+category: domain-specific
+description_ko: >-
+  한양대 데이터사이언스·인공지능학과 연구진의 영어 ESG 이해 평가 데이터.
+  사람 주석 또는 전문가 검증 원천을 공통 대화 형식으로 변환한 9,514건으로,
+  ESG 관련성·주제·약속·영향·주장 검증·질의응답의 6개 영역과 21개 과업을 포함한다.
+  Hugging Face에서 train으로 불러오지만 평가 전용 보류 집합이며 학습용 분할을 뜻하지 않는다.
+  공개 JSONL은 원천 기록의 형식을 재구성한 자료로 원천별 한계와 이용 조건을 유지한다.
+languages: [en]
+license: CC-BY-NC-4.0; 제3자 원천 조건 적용
+url: https://huggingface.co/datasets/nowzero/ESGU-Bench
+sources:
+  - type: huggingface
+    url: https://huggingface.co/datasets/nowzero/ESGU-Bench
+  - type: github
+    url: https://github.com/nowzer0/ESGPT
+  - type: paper
+    url: https://arxiv.org/abs/2611.30052
+last_verified: '2026-11-29'
+verification_status: official-source
