@@ -1,0 +1,17 @@
+name: "Causilo Python Library"
+organization_id: nums-ai
+repo_type: framework
+url: https://github.com/nums-ai/causilo
+description_ko: >-
+  Nums AI의 표 데이터 기반 모델을 scikit-learn 방식으로 사용하는 Python 라이브러리. 분류·회귀 추정기, 전처리와 추론 문맥, 체크포인트 다운로드 및 배치 예측을 제공한다. 라이브러리는 Apache-2.0이며 Causilo 1.5 가중치는 별도 Nums AI Model License를 따른다.
+language: Python
+license: "Apache-2.0 (code); pretrained weights: Nums AI Model License"
+sources:
+  - type: github
+    url: https://github.com/nums-ai/causilo
+  - type: github
+    url: https://raw.githubusercontent.com/nums-ai/causilo/main/LICENSE
+  - type: paper
+    url: https://arxiv.org/abs/2612.08668
+last_verified: '2026-12-08'
+verification_status: verified

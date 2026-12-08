@@ -1,0 +1,18 @@
+name: Ko-FreshQA 평가·리더보드
+organization_id: upstage
+repo_type: eval-tool
+url: https://huggingface.co/spaces/upstage/ko-freshqa-leaderboard/tree/main
+description_ko: >-
+  업스테이지의 한국어 최신성 평가용 Gradio 구현. CSV 응답 병합, Solar 기반 판정,
+  세부 지표 집계와 리더보드 표시를 제공한다. FreshQA 평가 코드를 기반으로 하며
+  완전한 운영에는 별도 API 키와 비공개 기준 정답 저장소 접근이 필요하다.
+  공개 소스만으로 숨겨진 평가 정답을 재현할 수는 없다.
+language: Python
+license: Apache-2.0 (code); CC-BY-NC-ND-4.0 (data)
+sources:
+  - type: huggingface
+    url: https://huggingface.co/spaces/upstage/ko-freshqa-leaderboard/blob/main/README.md
+  - type: huggingface
+    url: https://huggingface.co/spaces/upstage/ko-freshqa-leaderboard/tree/main
+last_verified: '2026-12-08'
+verification_status: official-source

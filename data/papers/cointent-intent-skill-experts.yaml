@@ -1,0 +1,16 @@
+title: "CoIntent: A Mixture of Intent-Skill Experts for Vision-Language Robotic Manipulation"
+authors_org: "부산대학교 · Core Robotics · 공주대학교"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.00805'
+url: https://arxiv.org/abs/2612.00805
+abstract_ko: >-
+  각 제어 목표를 담당하는 재사용 가능한 Intent Skill과 상태별 연속 가중치를 예측하는 Skill Router를 결합한다. 언어 지시와 작업 진행 상태에 따라 여러 기술을 동시에 혼합해 다양한 조작 목표와 새로운 목표 조합에 대응하는 CoIntent를 평가한다.
+related_ids: []
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.00805
+  - type: paper
+    url: https://arxiv.org/html/2612.00805v1
+last_verified: '2026-12-08'
+verification_status: official-source

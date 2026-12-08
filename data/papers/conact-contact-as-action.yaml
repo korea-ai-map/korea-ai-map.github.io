@@ -1,0 +1,17 @@
+title: "ConAct: Contact as Action for Multi-Fingered Robot Hand Policies from Human Videos"
+authors_org: "KAIST"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.09925'
+url: https://arxiv.org/abs/2612.09925
+abstract_ko: >-
+  사람 영상과 로봇 손의 공통 3D 키포인트 행동 표현에 접촉 강도를 추가하는 ConAct를 제안한다. 영상에서 자동 추정한 접촉 정보를 대규모 사전학습과 로봇 목표 키포인트 보정에 활용해 적은 원격조작 시연으로 양손·다지 조작을 학습한다.
+related_ids:
+  - kaist-alinlab
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.09925
+  - type: paper
+    url: https://arxiv.org/html/2612.09925v1
+last_verified: '2026-12-08'
+verification_status: official-source

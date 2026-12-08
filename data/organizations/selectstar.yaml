@@ -14,14 +14,21 @@ categories:
 status: active
 description_ko: >-
   2018년 KAIST 창업팀에서 시작한 AI 학습데이터·평가 솔루션 기업. 크라우드소싱 데이터 수집·라벨링 플랫폼과 데이터 큐레이션 SaaS Datumo FST, 생성형 AI 신뢰성 검증 솔루션 DATUMO
-  Eval 등을 제공한다. Datumo는 사명이 아니라 제품·솔루션 브랜드이며 법인명은 여전히 셀렉트스타다. (스노우플레이크가 인수한 미국 Select Star와는 별개 기업)
+  Eval 등을 제공한다. 한국 공식 사이트는 셀렉트스타로, 글로벌 사이트와 평가 플랫폼은 Datumo로 소개하며
+  한국어·금융 분야 AI 평가 리더보드를 운영한다. 미국의 데이터 카탈로그 기업 Select Star와는 별개 기업이다.
 models: []
-products: []
-open_source_links: []
+products:
+  - datumo-eval
+open_source_links:
+  - https://github.com/selectstar-ai/FinRED-paper
 sources:
   - type: press
     url: https://en.wowtale.net/2025/08/12/231872/
   - type: official-website
     url: https://selectstar.ai/company/
-last_verified: '2026-07-22'
+  - type: official-website
+    url: https://selectstar.ai/leaderboard/
+  - type: official-website
+    url: https://datumo.com/
+last_verified: '2026-12-08'
 verification_status: official-source

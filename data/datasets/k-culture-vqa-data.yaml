@@ -1,0 +1,18 @@
+name: K-Culture-VQA
+organization_id: sogang-isds
+category: multimodal
+description_ko: >-
+  서강대학교 NLP·ISDS 연구실이 구축한 한국 문화 맥락 이해 평가 데이터로, 합성 이미지 516장과 한국어 중심의 대화·질문·4지선다·정답을 제공한다.
+  K-Culture-Desc의 530개 시나리오 중 14개를 제외해 15개 문화 영역을 구성했으며 일부 대화에는 영어가 포함되고 5문항에는 대화가 없다.
+  원제작 저장소는 접근 승인을 요구하지만 2026년 12월 솔트룩스가 JSONL과 이미지로 재구성한 공개 패키지를 별도 승인 없이 제공한다.
+  이미지는 실제 사진이 아니며, 원천 텍스트를 학습한 모델은 데이터 노출 가능성을 고려해야 한다. 원본과 재배포본 모두 Apache 2.0을 명시한다.
+languages: [ko, en]
+license: Apache-2.0
+url: https://huggingface.co/datasets/saltlux/EthicsAI-K-Culture-VQA
+sources:
+  - type: huggingface
+    url: https://huggingface.co/datasets/SOGANG-ISDS/K-Culture-VQA
+  - type: huggingface
+    url: https://huggingface.co/datasets/saltlux/EthicsAI-K-Culture-VQA
+last_verified: '2026-12-08'
+verification_status: official-source

@@ -1,0 +1,30 @@
+name_ko: 카카오 AI 에이전트 마켓플레이스
+name_en: Kakao AI Agent Marketplace
+organization_id: kakao
+description_ko: >-
+  과학기술정보통신부·NIA 사업에서 카카오와 카카오엔터프라이즈 컨소시엄이 개발하고 2026년 12월 4일 개방한
+  AI 에이전트·MCP·스킬 등록·유통 플랫폼이다. 자연어 요청으로 적합한 서비스를 찾고 체험한 뒤 사용을 신청하거나
+  API 키로 외부 AI 도구에 연결할 수 있다. 공급자는 AI 빌더에서 에이전트를 개발·시험하고 등록·검수를 거쳐 제공하며 이용 현황을 관리한다.
+  에이전트 제작·유통 인프라로 등재하며 특정 자체 기반 모델이나 개별 등록 에이전트의 성능을 보증하는 서비스로 해석하지 않는다.
+categories:
+  - agent-platform
+  - developer-tools
+  - mcp
+target_users:
+  - developer
+  - enterprise
+  - consumer
+delivery_type:
+  - platform
+  - api
+  - agent
+models_used: []
+model_ownership: unknown
+status: active
+sources:
+  - type: gov
+    url: https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792362
+  - type: gov
+    url: https://www.korea.kr/news/policyNewsView.do?newsId=148977259
+last_verified: '2026-12-08'
+verification_status: official-source

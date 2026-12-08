@@ -1,0 +1,17 @@
+title: "DOMINO: A Cause-and-Effect-Aware Graph-based Agent and Real-World Benchmark for Physically Plausible Multi-Turn Image Editing"
+authors_org: "중앙대학교 CMLab · NAVER AI Lab"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2611.39488'
+url: https://arxiv.org/abs/2611.39488
+abstract_ko: >-
+  물리 상태와 상호작용의 장면 그래프를 이용해 다중 턴 이미지 편집의 인과적 결과를 계획·검토하는 DOMINO를 제안한다. 검토한 계획을 공간적 주의 지도로 전달하며 실제 전후 사진으로 구성한 151개 편집 시퀀스에서 물리적 결과와 상태 보존을 평가한다.
+related_ids:
+  - naver
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2611.39488
+  - type: paper
+    url: https://arxiv.org/pdf/2611.39488
+last_verified: '2026-12-08'
+verification_status: official-source

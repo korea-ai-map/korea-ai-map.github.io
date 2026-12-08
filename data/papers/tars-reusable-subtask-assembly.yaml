@@ -1,0 +1,17 @@
+title: "TARS: Transferable Assembly of Reusable Subtasks via Reinforcement Learning"
+authors_org: "서울대학교 IPAI·전기정보공학부 · Holiday Robotics"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.01269'
+url: https://arxiv.org/abs/2612.01269
+abstract_ko: >-
+  검증 가능한 출력 형식을 가진 재사용 하위 작업을 동적으로 조합하도록 비전언어 모델을 강화학습하는 TARS를 제안한다. 최종 답변과 중간 출력 형식을 함께 보상해 사람의 추론 단계 주석 없이 분할·개수 세기·공간 질의응답 간 전이를 학습한다.
+related_ids:
+  - holiday-robotics
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.01269
+  - type: paper
+    url: https://arxiv.org/html/2612.01269v1
+last_verified: '2026-12-08'
+verification_status: official-source

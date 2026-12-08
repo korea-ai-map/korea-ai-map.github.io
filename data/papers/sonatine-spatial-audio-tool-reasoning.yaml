@@ -1,0 +1,17 @@
+title: "SONATINE: Spatial Audio Understanding via Tool-Integrated Reasoning in Audio LLMs"
+authors_org: "서울대학교 전기정보공학부·IPAI·AIIS · 서울시립대학교"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.10637'
+url: https://arxiv.org/abs/2612.10637
+abstract_ko: >-
+  공간 음향 추정을 오디오 언어 모델의 외부 도구로 제공하고 모델이 분석할 시간 구간을 선택하게 하는 SONATINE을 제안한다. 약 1만 5,000개 도구 사용 궤적과 지도·강화학습으로 겹치는 소리의 공간 추론을 학습하며 채널 형식 전이와 일반 음성 이해의 보존을 평가한다.
+related_ids:
+  - snu-aiis
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.10637
+  - type: paper
+    url: https://arxiv.org/html/2612.10637v1
+last_verified: '2026-12-08'
+verification_status: official-source

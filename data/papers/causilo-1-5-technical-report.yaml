@@ -1,0 +1,21 @@
+title: "Causilo 1.5 Technical Report"
+authors_org: "Nums AI"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.08668'
+url: https://arxiv.org/abs/2612.08668
+abstract_ko: >-
+  합성 표 데이터만으로 사전학습한 Causilo 1.5 분류·회귀 모델을 소개한다. 공유 셀 처리와 행 요약 간 정보 교환으로 열 순서 불변성과 특성 수에 선형인 주의 계산을 구현하고, 일반 표·멀티모달·과학 예측의 정확도와 실행 시간 균형을 분석한다.
+related_ids:
+  - nums-ai
+  - causilo-1-5
+  - causilo
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.08668
+  - type: paper
+    url: https://arxiv.org/pdf/2612.08668
+  - type: github
+    url: https://github.com/nums-ai/causilo
+last_verified: '2026-12-08'
+verification_status: verified

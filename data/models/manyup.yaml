@@ -1,0 +1,46 @@
+name: ManyUp
+organization_id: kaist
+model_family: ManyUp
+release_date: '2026-12-04'
+status: active
+modalities:
+  - image
+  - structured-data
+tasks:
+  - visual-feature-upsampling
+  - multi-view-feature-fusion
+parameter_count:
+  value: 844820
+  disclosure: confident
+context_length:
+  value: null
+  confidence: not-applicable
+availability:
+  api: false
+  weights: true
+  demo: false
+license:
+  name: CC-BY-NC-4.0
+  commercial_use: prohibited
+deployment:
+  cloud: true
+  on_premise: true
+languages: []
+# KAIST AI 김승룡 연구팀이 다중 시점 영상·3차원 점 지도를 이용해 학습한 별도 업샘플러이다.
+# 3D 근접 패치 주의집중·3D RoPE·패치 범위 편향으로 여러 시점의 특징을 결합한다.
+# DINOv3·DINOv2·CLIP·SigLIP 2·PixelCLIP의 고정 특징으로 학습했으며 이들의 가중치 변환본이 아니다.
+# AnyUp의 일부 계층 구현을 재사용하며 외부 DINOv3와 VGGT-Omega는 배포 묶음에 포함하지 않는다.
+# 학습 자료 및 기하 모델의 조건에 따라 가중치는 비상업용이다. 추론 코드의 Apache-2.0과 구분한다.
+# README의 12월 4일 최초 공개일은 GitHub 릴리스 12월 3일 16:28 UTC의 한국 날짜와 일치한다.
+links:
+  github: https://github.com/cvlab-kaist/ManyUp
+  paper: https://arxiv.org/abs/2612.10935
+sources:
+  - type: github
+    url: https://github.com/cvlab-kaist/ManyUp
+  - type: github
+    url: https://github.com/cvlab-kaist/ManyUp/releases/tag/v1.0
+  - type: paper
+    url: https://arxiv.org/abs/2612.10935
+last_verified: '2026-12-08'
+verification_status: verified

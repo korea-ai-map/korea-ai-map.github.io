@@ -1,0 +1,27 @@
+name_ko: 서강대학교 NLP·ISDS 연구실
+name_en: Sogang University NLP & ISDS Lab
+organization_type: university-lab
+country: KR
+website: https://isds.sogang.ac.kr/
+ai_core_level: research_only
+categories:
+  - korean-nlp
+  - spoken-dialogue
+  - multimodal
+status: active
+description_ko: >-
+  서강대학교의 자연어 처리·지능형 음성대화 인터페이스 연구실이다. 음성대화, 설명 가능한 AI와 멀티모달 에이전트를 연구하며
+  한국 문화 맥락 이해를 평가하는 K-Culture-VQA 데이터셋·벤치마크를 구축했다.
+models: []
+products: []
+open_source_links:
+  - https://huggingface.co/SOGANG-ISDS
+sources:
+  - type: official-website
+    url: https://isds.sogang.ac.kr/
+  - type: huggingface
+    url: https://huggingface.co/SOGANG-ISDS
+  - type: huggingface
+    url: https://huggingface.co/datasets/SOGANG-ISDS/K-Culture-VQA
+last_verified: '2026-12-08'
+verification_status: official-source

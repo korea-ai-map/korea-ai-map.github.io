@@ -1,0 +1,21 @@
+title: "ManyUp: Multi-View Any Feature Upsampling"
+authors_org: "KAIST AI"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.10935'
+url: https://arxiv.org/abs/2612.10935
+abstract_ko: >-
+  동결된 시각 기반 모델의 여러 시점 특징을 한 번에 고해상도로 확장하고 통합하는 ManyUp을 제안한다. 3D 포인트맵으로 동일 공간의 가까운 패치를 연결해 계산량을 줄이며, 학습 때 보지 못한 특징 추출기의 공간을 유지한 채 분할·3D 이해·로봇 과제로 전이한다.
+related_ids:
+  - kaist
+  - manyup
+  - manyup-code
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.10935
+  - type: paper
+    url: https://arxiv.org/html/2612.10935v1
+  - type: github
+    url: https://github.com/cvlab-kaist/ManyUp
+last_verified: '2026-12-08'
+verification_status: verified

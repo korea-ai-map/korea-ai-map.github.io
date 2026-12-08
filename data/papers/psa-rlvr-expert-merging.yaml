@@ -1,0 +1,17 @@
+title: "Merging RLVR-Trained Experts via Policy-Shift-Guided Spectral Alignment"
+authors_org: "서울대학교 ECE·IPAI · 고려대학교 · FuriosaAI · Oracle"
+venue: "NeurIPS 2026"
+year: 2026
+arxiv_id: '2612.03299'
+url: https://arxiv.org/abs/2612.03299
+abstract_ko: >-
+  검증 가능한 보상으로 따로 강화학습한 전문가 모델을 공동 재학습 없이 합치는 PSA를 제안한다. 전문가와 기반 모델의 토큰 확률 변화로 중요한 부분공간을 선택하고 저차원 정렬·직교화·재조정을 통해 학습된 추론 행동의 손실과 전문가 간 충돌을 줄인다.
+related_ids:
+  - furiosaai
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.03299
+  - type: paper
+    url: https://arxiv.org/html/2612.03299v1
+last_verified: '2026-12-08'
+verification_status: official-source

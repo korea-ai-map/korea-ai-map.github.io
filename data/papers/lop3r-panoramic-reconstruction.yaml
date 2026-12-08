@@ -1,0 +1,17 @@
+title: "LoP3R: Long Sequence Panoramic 3D Reconstruction"
+authors_org: "KAIST AI · AIWORKX"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.04356'
+url: https://arxiv.org/abs/2612.04356
+abstract_ko: >-
+  긴 파노라마 영상의 3D 재구성에서 같은 파노라마의 투시 뷰들이 동일한 광학 중심과 고정 상대 회전을 가진다는 구조를 최적화에 반영한다. 파노라마당 하나의 노드를 갖는 자세 그래프로 여러 뷰의 움직임 추정을 함께 보정하는 LoP3R를 제안한다.
+related_ids:
+  - kaist
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.04356
+  - type: paper
+    url: https://arxiv.org/html/2612.04356v1
+last_verified: '2026-12-08'
+verification_status: official-source

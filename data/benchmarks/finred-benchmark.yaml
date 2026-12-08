@@ -1,0 +1,17 @@
+name: FinRED
+organization_id: selectstar
+category: safety
+description_ko: >-
+  셀렉트스타·금융보안원의 금융 분야 LLM 레드티밍 평가.
+  금융 규제와 보안 문서에 근거한 26개 위험 유형의 시나리오를 사용하며
+  거절·면책 문구뿐 아니라 답변 내용의 위해성을 다섯 판정 축으로 평가한다.
+  공개 리더보드는 780문항의 방어 성공률을 제시한다.
+  별도 배포된 5,805개 영어 시드와 구분하며, 해당 시드의 라이선스는 CC-BY-NC-4.0이다.
+url: https://selectstar.ai/leaderboard/
+sources:
+  - type: official-website
+    url: https://selectstar.ai/leaderboard/
+  - type: huggingface
+    url: https://huggingface.co/datasets/datumo/FinRED
+last_verified: '2026-12-08'
+verification_status: official-source

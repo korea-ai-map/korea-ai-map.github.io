@@ -30,6 +30,7 @@ models:
   - solar-pro-4
   - solar-pro-preview
   - solar-mini-4-5-preview
+  - solar-mini-4-5
 products:
   - upstage-document-parse
   - upstage-solar-llm-api
@@ -38,10 +39,13 @@ products:
   - upstage-information-extract
 open_source_links:
   - https://huggingface.co/upstage
+  - https://github.com/UpstageAI/FlashSDA
+  - https://huggingface.co/spaces/upstage/ko-freshqa-leaderboard/tree/main
+  - https://github.com/UpstageAI/Ko-RealtimeQA
 sources:
   - type: official-website
     url: https://www.upstage.ai/about
   - type: huggingface
     url: https://huggingface.co/upstage
-last_verified: '2026-11-29'
+last_verified: '2026-12-08'
 verification_status: verified

@@ -1,0 +1,53 @@
+name: PokéWorld
+organization_id: snu-vgi-lab
+model_family: PokéWorld
+# HF에서 실제 모델 파일이 처음 업로드된 11월 22일을 사용한다. 논문은 12월 4일 공개됐다.
+release_date: '2026-11-22'
+status: active
+modalities:
+  - video
+  - structured-data
+tasks:
+  - action-conditioned-video-generation
+  - world-modeling
+parameter_count:
+  value: null
+  disclosure: undisclosed
+context_length:
+  # 순환 상태에 누적한 게임 이력을 텍스트 토큰 문맥 길이로 환산하지 않는다.
+  value: null
+  confidence: not-applicable
+availability:
+  api: false
+  weights: true
+  demo: false
+license:
+  name: PokéWorld Research License
+  commercial_use: prohibited
+deployment:
+  cloud: true
+  on_premise: true
+languages: []
+base_model: Wan 2.2 VAE (latent codec); GDN-2 / Mamba-2 (backbone architectures)
+# 서울대 VGI 연구실의 자체 게임 월드 모델 연구로, 짧은 영상 사전학습 120k 단계 뒤
+# 73개 플레이 기록으로 상태 유지 학습 16k 단계와 짝지은 롤아웃 학습 2k 단계를 수행한다.
+# GDN-2·Mamba-2 최종 모델과 사전학습 비교 모델을 함께 공개한 계열이며 별도 중복 등재하지 않는다.
+# Wan VAE는 외부 잠재공간 코덱이다. 이 의존성을 자체 월드 모델 전체의 외산 가중치 파인튜닝과 구분한다.
+# 공개 코드는 로컬 상호작용 실행을 지원하지만, 공식 호스팅 API·체험 서비스는 확인되지 않았다.
+# 코드·가중치·기록은 비상업 연구·교육에 한정되며 게임 ROM과 영상 프레임을 포함하지 않는다.
+links:
+  model_card: https://huggingface.co/sisyphm/pokeworld
+  huggingface: https://huggingface.co/sisyphm/pokeworld
+  github: https://github.com/SNU-VGILab/pokeworld
+  paper: https://arxiv.org/abs/2612.07628
+sources:
+  - type: model-card
+    url: https://huggingface.co/sisyphm/pokeworld
+  - type: huggingface
+    url: https://huggingface.co/sisyphm/pokeworld/commits/main
+  - type: official-docs
+    url: https://github.com/SNU-VGILab/pokeworld/blob/main/LICENSE
+  - type: paper
+    url: https://arxiv.org/abs/2612.07628
+last_verified: '2026-12-08'
+verification_status: verified

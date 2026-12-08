@@ -1,0 +1,62 @@
+name: DPC World Models
+organization_id: postech-gsai
+model_family: DPC
+# 첫 가중치 업로드는 12월 4일 15:20 UTC, 한국 시간 12월 5일이다.
+release_date: '2026-12-05'
+status: active
+modalities:
+  - image
+  - video
+  - text
+  - structured-data
+tasks:
+  - world-modeling
+  - video-prediction
+  - action-conditioned-planning
+  - robot-manipulation
+parameter_count:
+  # 예측 353M, 행동 조건 계획 479M, DPC-WAM 1.5B와 별도 픽셀 디코더 0.65B를 공개한다.
+  # 과제별 체크포인트와 계열 전체를 한 개의 파라미터 수로 합산하지 않는다.
+  value: null
+  disclosure: undisclosed
+context_length:
+  value: null
+  confidence: not-applicable
+availability:
+  api: false
+  weights: true
+  demo: false
+license:
+  name: CC-BY-NC-4.0; DINOv3 License (image encoders)
+  commercial_use: prohibited
+deployment:
+  cloud: true
+  on_premise: true
+languages:
+  - en
+base_model: DINOv3 ViT-S/16 and ViT-B/16 (image encoders); umT5-XXL (instruction embeddings)
+# KAIST·POSTECH·NYU 공동 연구이다. POSTECH AI/CSE 손진희 교수와 소속 연구원 확인에 따라
+# POSTECH AI대학원에 연결하며, KAIST의 특정 대학원 소속은 추정하지 않는다.
+# 깨끗한 과거 문맥을 통해서만 인코더로 역전파하는 자체 예측 부호화 방식으로
+# 표현과 확률적 동역학을 함께 학습한다. DPC-WAM은 4,500시간 로봇 자료로 사전학습한다.
+# 논문의 from-scratch 표현은 전체가 무작위 초기화됐다는 뜻으로 사용하지 않는다.
+# 공개 모델의 영상 인코더는 DINOv3에서 초기화해 공동 학습했으며 별도 라이선스가 적용된다.
+# 원본 DINOv3 가중치와 umT5 언어 임베딩 캐시는 배포 묶음에 포함되지 않는다.
+links:
+  model_card: https://huggingface.co/kdwon/DPC
+  huggingface: https://huggingface.co/kdwon/DPC
+  github: https://github.com/kdwonn/DPC
+  paper: https://arxiv.org/abs/2612.07941
+sources:
+  - type: model-card
+    url: https://huggingface.co/kdwon/DPC
+  - type: huggingface
+    url: https://huggingface.co/kdwon/DPC/commits/main
+  - type: github
+    url: https://github.com/kdwonn/DPC
+  - type: paper
+    url: https://arxiv.org/abs/2612.07941
+  - type: official-website
+    url: https://jeanyson.github.io/
+last_verified: '2026-12-08'
+verification_status: verified

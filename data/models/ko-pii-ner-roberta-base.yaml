@@ -8,8 +8,12 @@ modalities:
 tasks:
   - token-classification
 parameter_count:
-  value: 110100000
+  value: 110059049
   disclosure: confident
+context_length:
+  # v2 학습·추론 예제의 입력 상한이다.
+  value: 256
+  confidence: confident
 availability:
   api: false
   weights: true
@@ -23,11 +27,20 @@ deployment:
 languages:
   - ko
 base_model: klue/roberta-base
+# 12월 8일 공개된 v2를 최신 체크포인트로 안내한다. 최초 계열 공개일은 유지한다.
+# 동일 KLUE-RoBERTa 구조·20종 PII/BIO 41개 라벨에 법률 hard-negative 2,400건을 추가해
+# 총 81,363건으로 재학습했다. 사건번호·법령 번호·법원 자리표시의 오탐 억제가 목적이다.
+# 실제 판결문은 평가에만 사용했다. 단독 동·리 지명에는 v1보다 덜 반응하며,
+# 100건 판결문 평가의 오탐 감소를 범용 정확도 개선으로 해석하지 않는다.
 links:
-  model_card: https://huggingface.co/seongyeon1/ko-pii-ner-roberta-base
-  huggingface: https://huggingface.co/seongyeon1/ko-pii-ner-roberta-base
+  model_card: https://huggingface.co/seongyeon1/ko-pii-ner-roberta-base-v2
+  huggingface: https://huggingface.co/seongyeon1/ko-pii-ner-roberta-base-v2
 sources:
   - type: huggingface
     url: https://huggingface.co/seongyeon1/ko-pii-ner-roberta-base
-last_verified: '2026-09-01'
+  - type: model-card
+    url: https://huggingface.co/seongyeon1/ko-pii-ner-roberta-base-v2
+  - type: huggingface
+    url: https://huggingface.co/seongyeon1/ko-pii-ner-roberta-base-v2/commits/main
+last_verified: '2026-12-08'
 verification_status: verified

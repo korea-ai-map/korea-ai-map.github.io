@@ -1,0 +1,16 @@
+name: "ProbFormer"
+repo_type: framework
+url: https://github.com/Hleephilip/ProbFormer_public
+description_ko: >-
+  서울대 Computer Vision Laboratory의 확률적 Transformer 추론 구현. 사전학습 생성 모델의 토큰 분산을 전파하고 불확실성이 큰 부분의 이미지·영상 보정 및 이미지 다양화를 수행한다. 추가 모델 학습 없이 사용하는 방법이며 기반 생성 모델의 가중치·이용 조건은 별도로 적용된다.
+language: Python
+license: "MIT (code); external generative models retain their own terms"
+sources:
+  - type: github
+    url: https://github.com/Hleephilip/ProbFormer_public
+  - type: github
+    url: https://raw.githubusercontent.com/Hleephilip/ProbFormer_public/main/LICENSE
+  - type: paper
+    url: https://arxiv.org/abs/2612.05810
+last_verified: '2026-12-08'
+verification_status: verified

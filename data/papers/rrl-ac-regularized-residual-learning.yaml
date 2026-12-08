@@ -1,0 +1,17 @@
+title: "Regularized Online Residual RL for High-Dimensional Action Chunks"
+authors_org: "KAIST · RLWRLD"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.01035'
+url: https://arxiv.org/abs/2612.01035
+abstract_ko: >-
+  고차원 행동 청크에서 과대평가된 가치 함수를 악용하는 문제를 줄이기 위한 정규화 잔차 강화학습 RRL-AC를 제안한다. 보수적 가치 추정과 적응형 기준점 제어를 비동기 경험 수집·VLA 출력 캐싱에 결합하고 시뮬레이션 및 실제 양팔 조립에서 검증한다.
+related_ids:
+  - rlwrld
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.01035
+  - type: paper
+    url: https://arxiv.org/html/2612.01035v1
+last_verified: '2026-12-08'
+verification_status: official-source

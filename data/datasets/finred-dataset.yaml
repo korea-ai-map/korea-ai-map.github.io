@@ -1,0 +1,19 @@
+name: FinRED 공개 위험 시나리오
+organization_id: selectstar
+category: safety
+description_ko: >-
+  셀렉트스타와 금융보안원이 금융 LLM의 안전성을 평가하도록 구축한 영어 시드 프롬프트 5,805개.
+  5개 상위 위험 영역·26개 하위 유형별 CSV를 배포하며 규제·감독·보안 문서에 근거해 시나리오를 생성한다.
+  금융보안원 전문가 12명이 위험 분류 체계를 검토한 연구로,
+  시드 전체를 사람이 개별 검증했다는 의미와 구분한다.
+  공개 리더보드의 780문항 평가 구성과 이 원천 시드 자료는 동일한 크기의 집합이 아니다.
+languages: [en]
+license: CC-BY-NC-4.0
+url: https://huggingface.co/datasets/datumo/FinRED
+sources:
+  - type: huggingface
+    url: https://huggingface.co/datasets/datumo/FinRED
+  - type: official-website
+    url: https://selectstar.ai/leaderboard/
+last_verified: '2026-12-08'
+verification_status: official-source

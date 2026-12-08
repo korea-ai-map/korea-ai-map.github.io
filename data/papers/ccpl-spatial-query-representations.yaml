@@ -1,0 +1,18 @@
+title: "CCPL: Continuous Causal Predictive Learning for Spatially Queryable Visual Representations"
+authors_org: "고려대학교 · 서울대학교 · Maum.ai · MIT"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.03985'
+url: https://arxiv.org/abs/2612.03985
+abstract_ko: >-
+  연속적인 국소 관측을 누적하는 관측기와 상대적 이동·확대 질의에 따른 다음 특징을 예측하는 흐름 정합 모델을 함께 학습한다. 같은 기억 표현에 여러 공간 질의를 적용하고 예측 오차를 탐색 보상으로 활용하며, 공간 예측과 인식에 유리한 관측 경로가 다를 수 있음을 분석한다.
+related_ids:
+  - maum-ai
+  - snu-pi-lab
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.03985
+  - type: paper
+    url: https://arxiv.org/html/2612.03985v1
+last_verified: '2026-12-08'
+verification_status: official-source

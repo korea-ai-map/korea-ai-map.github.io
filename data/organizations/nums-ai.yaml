@@ -1,0 +1,28 @@
+name_ko: Nums AI
+name_en: Nums AI Inc.
+organization_type: startup
+country: KR
+headquarters: Seoul
+website: https://nums.world/
+ai_core_level: foundation_model
+categories:
+  - tabular-foundation-model
+  - predictive-ai
+status: active
+description_ko: >-
+  서울 강남구 MARU360에 소재한 구조화 데이터 AI 기업. 합성 표로 사전학습한 Causilo 계열을 개발하며, 분류·회귀 가중치와 scikit-learn 방식의 추론 코드를 공개한다. 공개 가중치의 비상업 연구용 조건과 별도 상업 라이선스를 구분한다.
+models:
+  - causilo-1-5
+products: []
+open_source_links:
+  - https://github.com/nums-ai/causilo
+  - https://huggingface.co/nums-ai
+sources:
+  - type: official-website
+    url: https://nums.world/
+  - type: model-card
+    url: https://huggingface.co/nums-ai/causilo-1.5
+  - type: paper
+    url: https://arxiv.org/abs/2612.08668
+last_verified: '2026-12-08'
+verification_status: official-source

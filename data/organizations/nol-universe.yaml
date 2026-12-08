@@ -1,0 +1,24 @@
+name_ko: 놀유니버스
+name_en: NOL Universe
+organization_type: corporate
+country: KR
+website: https://nol-universe.com/ko/about
+ai_core_level: ai_enabled
+categories:
+  - travel-tech
+  - ai-agent
+status: active
+description_ko: >-
+  야놀자플랫폼과 인터파크트리플의 통합으로 출범한 국내 여행·여가 플랫폼 기업으로 NOL을 운영한다.
+  자체 여행 상품·예약·구매 데이터와 여행 콘텐츠를 연계한 AI 컨시어지 AI노리를 개발해 여행 일정 생성과 상품 탐색·예약 연계를 제공한다.
+models: []
+products:
+  - nol-ai-nori
+open_source_links: []
+sources:
+  - type: official-website
+    url: https://nol-universe.com/ko/about
+  - type: official-website
+    url: https://nol-universe.com/ko/newsroom/pressRelease/detail?prNo=2568
+last_verified: '2026-12-08'
+verification_status: official-source

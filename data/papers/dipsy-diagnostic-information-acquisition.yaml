@@ -1,0 +1,17 @@
+title: "DIPSY: Evaluating Diagnostic Information Acquisition in LLM-Based Psychiatric Interviews"
+authors_org: "KAIST · 성균관대학교 · 삼성서울병원 · 단국대학교"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2611.38986'
+url: https://arxiv.org/abs/2611.38986
+abstract_ko: >-
+  정신건강 면담에서 진단 정보가 부족한 지점을 찾고 적절한 질문으로 증거를 얻는 능력을 평가하는 DIPSY를 제안한다. 환자 프로필에 근거한 시뮬레이터와 가설·질문·효율·판단의 네 평가 축으로 최종 진단 정확도에 드러나지 않는 면담 과정의 차이를 분석한다.
+related_ids:
+  - kaist-mlp-lab
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2611.38986
+  - type: paper
+    url: https://arxiv.org/html/2611.38986v1
+last_verified: '2026-12-08'
+verification_status: official-source

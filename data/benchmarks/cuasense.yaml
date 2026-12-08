@@ -1,0 +1,18 @@
+name: CUASense
+organization_id: kaist-alinlab
+category: multimodal
+description_ko: >-
+  KAIST·서울대 연구진의 컴퓨터 사용 에이전트 평가. 지시와 행동 이력을 고정하고
+  현재 화면만 바꿨을 때 행동 분포가 얼마나 달라지는지 Screen Sensitivity Index로 측정한다.
+  200개 입력에 대해 원본·교체 화면별 행동을 각각 8회 샘플링하며 화면 전체 교체와 요소 교체를 구분한다.
+  화면에 대한 반응성을 측정하는 지표로, 과업 성공률이나 교체 화면에서의 행동 정확도와는 다르다.
+url: https://huggingface.co/datasets/yanghs1018/CUASense
+sources:
+  - type: huggingface
+    url: https://huggingface.co/datasets/yanghs1018/CUASense
+  - type: github
+    url: https://github.com/yanghyeonseo/GPL
+  - type: paper
+    url: https://arxiv.org/abs/2612.04357
+last_verified: '2026-12-08'
+verification_status: official-source

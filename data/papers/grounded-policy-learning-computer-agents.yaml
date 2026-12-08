@@ -1,0 +1,23 @@
+title: "Grounded Policy Learning for Computer Use Agents"
+authors_org: "KAIST · 서울대학교"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.04357'
+url: https://arxiv.org/abs/2612.04357
+abstract_ko: >-
+  컴퓨터 사용 에이전트가 지시와 이전 행동만으로 다음 행동을 추정하는 문제를 줄이기 위해 화면에 근거한 행동을 보상하는 GPL을 제안한다. 화면·설명의 반사실 상태 쌍으로 학습하며, 스크린샷만 바꿨을 때 행동이 얼마나 달라지는지 CUASense로 평가한다.
+related_ids:
+  - kaist-alinlab
+  - grounded-policy-learning
+  - cuasense
+  - cuasense-data
+  - gpl-data
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.04357
+  - type: paper
+    url: https://arxiv.org/html/2612.04357v1
+  - type: github
+    url: https://github.com/yanghyeonseo/GPL
+last_verified: '2026-12-08'
+verification_status: verified

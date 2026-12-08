@@ -1,0 +1,16 @@
+title: "Noise-Space Safety Corrector for Vision-Language-Action Models"
+authors_org: "KAIST · MongooseAI · Omelet"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.03665'
+url: https://arxiv.org/abs/2612.03665
+abstract_ko: >-
+  사전학습 VLA의 행동 청크를 직접 수정하는 대신 입력 잡음을 최적화하는 Noise Safe Corrector를 제안한다. 잡음 공간의 제어 장벽 함수와 반복적 이차계획을 이용해 행동 간 의존성을 고려하며, 가정하의 수렴 분석과 시뮬레이션·실제 로봇 실험을 제공한다.
+related_ids: []
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.03665
+  - type: paper
+    url: https://arxiv.org/html/2612.03665v1
+last_verified: '2026-12-08'
+verification_status: official-source

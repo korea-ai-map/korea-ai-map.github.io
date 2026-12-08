@@ -1,0 +1,17 @@
+name: "PokéWorld / PokéLogic"
+organization_id: snu-vgi-lab
+repo_type: framework
+url: https://github.com/SNU-VGILab/pokeworld
+description_ko: >-
+  서울대 VGI Lab의 장시간 게임 영상 세계 모델과 PokéLogic 평가 구현. 상태 유지 및 짝지어진 롤아웃 학습, 기록 재생·복원과 이력 의존 사건 평가를 제공한다. 코드·가중치·기록은 비상업 연구·교육 전용이며 게임 ROM이나 게임 저작물에 대한 권리를 제공하지 않는다.
+language: Python
+license: "PokéWorld Research License (non-commercial research and education only); third-party components retain separate terms"
+sources:
+  - type: github
+    url: https://github.com/SNU-VGILab/pokeworld
+  - type: github
+    url: https://raw.githubusercontent.com/SNU-VGILab/pokeworld/main/LICENSE
+  - type: paper
+    url: https://arxiv.org/abs/2612.07628
+last_verified: '2026-12-08'
+verification_status: verified

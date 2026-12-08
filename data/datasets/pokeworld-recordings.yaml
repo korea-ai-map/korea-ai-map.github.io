@@ -1,0 +1,19 @@
+name: PokéWorld Recordings
+organization_id: snu-vgi-lab
+category: domain-specific
+description_ko: >-
+  서울대 VGI 연구팀이 공개한 Pokémon Emerald 플레이 82회의 버튼 입력·프로그램 상태 기록. 학습용 스크립트 플레이 61회와 사람 플레이 12회, PokéLogic 평가용 미사용 플레이 9회로 구성되며 88개 상태 필드와 이력 비교 입력을 제공한다. 게임 ROM·영상 프레임은 포함하지 않으며, 사용자가 보유한 게임과 공개 재생 코드로 영상을 재구성한다. 비상업 연구·교육만 허용한다.
+languages: []
+license: PokéWorld Research License (non-commercial research and education only)
+url: https://huggingface.co/datasets/sisyphm/pokeworld-recordings
+sources:
+  - type: huggingface
+    url: https://huggingface.co/datasets/sisyphm/pokeworld-recordings
+  - type: official-docs
+    url: https://github.com/SNU-VGILab/pokeworld/blob/main/LICENSE
+  - type: github
+    url: https://github.com/SNU-VGILab/pokeworld
+  - type: paper
+    url: https://arxiv.org/abs/2612.07628
+last_verified: '2026-12-08'
+verification_status: verified

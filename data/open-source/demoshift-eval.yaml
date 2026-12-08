@@ -1,0 +1,16 @@
+name: "DemoShift-Bench Evaluation"
+repo_type: eval-tool
+url: https://github.com/MYMY-young/DemoShift-Bench
+description_ko: >-
+  서강대와 Johns Hopkins 등 공동연구의 로봇 시연 조건 변화 평가 구현. RoboTwin 과제·고정 시드·사람 시연·장면·평가 실행기를 제공해 시점·속도·방해·제약·교차 모달 충돌을 비교한다. README는 코드와 자체 자료를 CC BY 4.0으로 명시하며 외부 코드에는 원래 라이선스가 적용된다.
+language: Python
+license: "CC BY 4.0 (declared in README; standalone LICENSE file not present); upstream code retains MIT/Apache-2.0 terms"
+sources:
+  - type: github
+    url: https://github.com/MYMY-young/DemoShift-Bench
+  - type: github
+    url: https://raw.githubusercontent.com/MYMY-young/DemoShift-Bench/main/README.md
+  - type: paper
+    url: https://arxiv.org/abs/2612.08887
+last_verified: '2026-12-08'
+verification_status: verified

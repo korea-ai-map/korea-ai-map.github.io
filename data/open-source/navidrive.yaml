@@ -1,0 +1,16 @@
+name: "NaviDrive"
+repo_type: framework
+url: https://github.com/IamJiyong/NaviDrive
+description_ko: >-
+  서울대·한양대 연구진의 내비게이션 의도 기반 종단간 주행 구현. 의도 예측·전문가 궤적 계획·안전 점수와 NAVSIM·Odyssey 학습·평가 절차를 제공한다. 원저작 코드는 MIT이며 외부 코드, DINOv3 기반 가중치와 nuPlan·OpenScene·OpenStreetMap 파생 자료의 조건은 구분된다.
+language: Python
+license: "MIT (original code); third-party code, DINOv3 weights and nuPlan/OpenScene/OSM data have separate terms"
+sources:
+  - type: github
+    url: https://github.com/IamJiyong/NaviDrive
+  - type: github
+    url: https://raw.githubusercontent.com/IamJiyong/NaviDrive/main/LICENSE
+  - type: paper
+    url: https://arxiv.org/abs/2612.07032
+last_verified: '2026-12-08'
+verification_status: verified

@@ -1,0 +1,22 @@
+title: "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game"
+authors_org: "서울대학교"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.07628'
+url: https://arxiv.org/abs/2612.07628
+abstract_ko: >-
+  장시간 게임 진행에서 먼 과거의 선택과 사건을 기억해야 하는 영상 세계 모델을 연구한다. 짧은 클립 사전학습, 전체 진행의 상태 유지 학습, 서로 다른 이력의 짝지어진 롤아웃 학습을 결합하고 PokéLogic으로 입력 효과·기억 지속·이력 의존 사건을 평가한다.
+related_ids:
+  - pokeworld
+  - pokeworld-code
+  - snu-vgi-lab
+  - pokeworld-recordings
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.07628
+  - type: paper
+    url: https://arxiv.org/html/2612.07628v1
+  - type: github
+    url: https://github.com/SNU-VGILab/pokeworld
+last_verified: '2026-12-08'
+verification_status: verified

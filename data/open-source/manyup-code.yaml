@@ -1,0 +1,17 @@
+name: "ManyUp"
+organization_id: kaist
+repo_type: framework
+url: https://github.com/cvlab-kaist/ManyUp
+description_ko: >-
+  KAIST AI 연구진의 여러 시점 시각 특징 업샘플링 구현. 고정된 특징 추출기와 3D 포인트맵에서 가까운 패치를 결합하며 추론 데모와 PyTorch Hub 인터페이스를 제공한다. 코드는 Apache-2.0, 학습 가중치는 CC BY-NC 4.0이며 외부 시각·기하 모델의 조건은 유지된다.
+language: Python
+license: "Apache-2.0 (code); pretrained weights: CC BY-NC 4.0; external VFMs and geometry models have separate terms"
+sources:
+  - type: github
+    url: https://github.com/cvlab-kaist/ManyUp
+  - type: github
+    url: https://raw.githubusercontent.com/cvlab-kaist/ManyUp/main/LICENSE
+  - type: paper
+    url: https://arxiv.org/abs/2612.10935
+last_verified: '2026-12-08'
+verification_status: verified

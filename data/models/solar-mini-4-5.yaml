@@ -1,0 +1,48 @@
+name: Solar Mini 4.5
+organization_id: upstage
+model_family: solar
+release_date: '2026-12-03'
+status: active
+modalities:
+  - text
+tasks:
+  - chat
+  - reasoning
+  - structured-output
+  - tool-use
+  - agentic
+parameter_count:
+  value: 34000000000
+  disclosure: confident
+context_length:
+  # 공식 문서는 512K로 표기하며 정확한 정수 토큰 수는 별도로 밝히지 않는다.
+  value: null
+  confidence: undisclosed
+availability:
+  api: true
+  weights: false
+  demo: true
+license:
+  name: proprietary
+  commercial_use: allowed
+deployment:
+  cloud: true
+  on_premise: true
+languages:
+  - ko
+  - en
+  - ja
+# 업스테이지 Solar 계열 정식 모델로, 전체 34B 중 토큰당 3B가 활성화되는 MoE이다.
+# 프리뷰 당시 공개된 35B와 정식판 문서의 34B를 구분한다.
+# 버전은 solar-mini-4-5-261203이며 solar-mini-4-5 별칭으로 제공한다.
+# solar-mini-4-5-preview와 solar-mini-4 별칭 요청도 정식판으로 자동 전달된다.
+# 공개 tokenizer 저장소는 모델 가중치 공개로 간주하지 않는다.
+links:
+  official: https://console.upstage.ai/docs/models/solar-mini-4-5
+sources:
+  - type: official-docs
+    url: https://console.upstage.ai/docs/models/solar-mini-4-5
+  - type: official-docs
+    url: https://console.upstage.ai/docs/resources/changelog
+last_verified: '2026-12-08'
+verification_status: official-source

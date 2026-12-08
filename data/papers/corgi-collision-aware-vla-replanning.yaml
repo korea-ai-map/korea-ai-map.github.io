@@ -1,0 +1,16 @@
+title: "CoRGI: Collision-Aware VLA Replanning via Adaptive Guidance and Tail-to-Latent Initialization"
+authors_org: "KAIST"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.06850'
+url: https://arxiv.org/abs/2612.06850
+abstract_ko: >-
+  흐름 기반 VLA에서 장애물과의 예상 거리에 따라 행동 생성의 충돌 보정 강도를 조절하는 CoRGI를 제안한다. 이전 행동 청크의 미실행 부분과 현재 관측으로 다음 잡음 초기값을 예측해 안전 보정과 작업 연속성을 연결한다.
+related_ids: []
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.06850
+  - type: paper
+    url: https://arxiv.org/html/2612.06850v1
+last_verified: '2026-12-08'
+verification_status: official-source

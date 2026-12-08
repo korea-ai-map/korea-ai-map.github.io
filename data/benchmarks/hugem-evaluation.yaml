@@ -1,0 +1,20 @@
+name: HuGEM 실물 로봇 평가
+organization_id: etri
+category: domain-specific
+description_ko: >-
+  ETRI·UST의 휴머노이드 조작 평가 절차. 4개 작업군의 40개 장면과
+  물체 배치는 같고 전달·직접 놓기 지시만 다른 12쌍·24개 장면을 제공한다.
+  Unitree G1과 Revo 2 손을 사용하며 장면별 최대 3회 시도 내 과업 성공률과
+  첫 성공 시도의 실행 방식이 지시를 따랐는지를 구분해 채점한다.
+  장면 설정·채점 규칙·시도별 결과·집계 코드가 공개돼 있다.
+  논문의 GR00T 기반 정책 가중치는 배포하지 않으며 원천 학습 시연은 별도 허브에서 안내한다.
+url: https://github.com/scholarchoi-yjchoi/HuGEM/tree/main/protocol
+sources:
+  - type: github
+    url: https://github.com/scholarchoi-yjchoi/HuGEM/tree/main/protocol
+  - type: github
+    url: https://github.com/scholarchoi-yjchoi/HuGEM
+  - type: paper
+    url: https://arxiv.org/abs/2612.05026
+last_verified: '2026-12-08'
+verification_status: official-source

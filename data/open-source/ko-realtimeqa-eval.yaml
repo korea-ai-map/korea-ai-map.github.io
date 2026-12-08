@@ -1,0 +1,17 @@
+name: Ko-RealtimeQA 평가 도구
+organization_id: upstage
+repo_type: eval-tool
+url: https://github.com/UpstageAI/Ko-RealtimeQA
+description_ko: >-
+  업스테이지의 월별 최신성 QA 평가 스크립트. OpenAI 호환 모델 API로
+  세 가지 정보 제공 조건의 답변을 만들고, 정답 공개 회차는 Upstage 판정 API로 채점한다.
+  최신 회차는 답변 제출 파일만 생성하며 문항 생성·검증 파이프라인은 포함하지 않는다.
+language: Python
+license: Apache-2.0 (code); 데이터 구성요소별 별도 조건
+sources:
+  - type: github
+    url: https://github.com/UpstageAI/Ko-RealtimeQA
+  - type: github
+    url: https://github.com/UpstageAI/Ko-RealtimeQA/blob/main/LICENSE
+last_verified: '2026-12-08'
+verification_status: official-source

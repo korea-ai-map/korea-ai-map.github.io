@@ -1,0 +1,18 @@
+name: CERA-Bench
+organization_id: snuh
+category: domain-specific
+description_ko: >-
+  서울대병원 연구진의 자동 생성 흉부 CT 보고서 평가 벤치마크.
+  영상의학과 의사가 조정한 오류 기준과 평가 지표의 일치도를 비교하며
+  오류 개수·유형·임상적 중요도 및 참조 보고서 문체에 따른 차이를 측정한다.
+  후보 보고서 200개에는 오류가 없는 44개도 포함된다.
+  원천 주석의 중요도 일치도는 유형 일치도보다 낮으므로 중요도별 결과 해석에 주의가 필요하다.
+  자료는 CC-BY-NC-SA-4.0 조건으로 접근 신청 후 이용한다.
+url: https://huggingface.co/datasets/lukeingawesome/CERA-Bench
+sources:
+  - type: huggingface
+    url: https://huggingface.co/datasets/lukeingawesome/CERA-Bench
+  - type: paper
+    url: https://arxiv.org/abs/2612.10377
+last_verified: '2026-12-08'
+verification_status: official-source

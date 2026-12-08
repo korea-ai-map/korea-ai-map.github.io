@@ -1,0 +1,21 @@
+name: GPL-Data
+organization_id: kaist-alinlab
+category: multimodal
+description_ko: >-
+  KAIST·서울대학교 연구진이 컴퓨터 사용 에이전트의 화면 근거 학습을 위해 공개한 반사실 상태 쌍 데이터다.
+  AgentNet에서 추출한 원천 1,000개 궤적 중 반사실 상태를 만든 868개 궤적을 배포하며, 대상 단계 3,037개에 텍스트 변경 2,074개와
+  이미지 변경 2,074개를 대응시킨 총 4,148개 쌍을 제공한다. 원본 스크린샷 10,241장·편집 이미지 2,074장 및 영어 설명·행동 주석을 포함한다.
+  같은 단계에 두 변경 유형이 함께 있을 수 있어 쌍 수는 독립 단계 수와 다르다. 공개 카드는 원천 AgentNet과 데이터의 MIT 조건을 명시하며,
+  학습용 자료이므로 별도로 배포된 CUASense 평가 데이터와 구분한다.
+languages: [en]
+license: MIT
+url: https://huggingface.co/datasets/yanghs1018/GPL-Data
+sources:
+  - type: huggingface
+    url: https://huggingface.co/datasets/yanghs1018/GPL-Data
+  - type: github
+    url: https://github.com/yanghyeonseo/GPL
+  - type: paper
+    url: https://arxiv.org/abs/2612.04357
+last_verified: '2026-12-08'
+verification_status: official-source

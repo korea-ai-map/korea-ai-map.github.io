@@ -1,0 +1,22 @@
+name: SitCom-Bench Data
+organization_id: snu-vision-learning-lab
+category: speech
+description_ko: >-
+  서울대학교·KAIST·KRAFTON 등이 참여한 SitCom 연구의 다자 음성 대화 평가 자료로, 사람이 검증한 영어 질의응답 4,173개를 공개한다.
+  전체 대화 이해 GCC 2,085개와 대화 도중 질의 ITM 2,088개로 구분되며 질문·보기·참조 답과 평가 음향을 제공한다.
+  합성 SitCom 및 AMI·EasyCom·EgoCom 음향을 포함하고, EgoCom 431문항은 서로 다른 음향 클립 229개를 참조하므로 문항 수와 클립 수는 다르다.
+  저자의 기여분은 연구 목적 이용 조건이며 원천 녹음의 조건을 변경하지 않는다. EasyCom의 CC BY-NC 4.0 등 원천별 이용 조건도 확인해야 한다.
+languages: [en]
+license: SitCom Research Use Terms; upstream terms apply
+url: https://huggingface.co/datasets/yhytoto12/SitCom-Bench
+sources:
+  - type: huggingface
+    url: https://huggingface.co/datasets/yhytoto12/SitCom-Bench
+  - type: huggingface
+    url: https://huggingface.co/datasets/yhytoto12/SitCom-Bench/raw/main/LICENSE.md
+  - type: huggingface
+    url: https://huggingface.co/datasets/yhytoto12/SitCom-Bench/raw/main/SOURCE_CREDITS.md
+  - type: official-website
+    url: https://hs-yn.github.io/SitCom/
+last_verified: '2026-12-08'
+verification_status: official-source

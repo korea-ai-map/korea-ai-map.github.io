@@ -1,0 +1,19 @@
+name: "Denoising Predictive Coding"
+organization_id: postech-gsai
+repo_type: framework
+url: https://github.com/kdwonn/DPC
+description_ko: >-
+  KAIST·POSTECH·NYU 공동연구의 DPC 공식 구현. 표현과 동역학을 함께 학습하는 잡음 제거 예측 부호화, 주행·내비게이션 평가, 세계·행동 모델 학습과 서비스 도구를 제공한다. 코드는 CC BY-NC 4.0이며 외부 구성 요소와 DINOv3 기반 인코더에는 별도 조건이 적용된다.
+language: Python
+license: "CC BY-NC 4.0 (code); third-party components and DINOv3 encoders retain separate terms"
+sources:
+  - type: github
+    url: https://github.com/kdwonn/DPC
+  - type: github
+    url: https://raw.githubusercontent.com/kdwonn/DPC/main/LICENSE
+  - type: paper
+    url: https://arxiv.org/abs/2612.07941
+  - type: official-website
+    url: https://jeanyson.github.io/
+last_verified: '2026-12-08'
+verification_status: verified

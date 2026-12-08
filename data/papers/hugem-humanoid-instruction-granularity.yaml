@@ -1,0 +1,21 @@
+title: "HuGEM: A Humanoid Manipulation Dataset with Paired Goal- and Execution-Level Instructions"
+authors_org: "ETRI · 과학기술연합대학원대학교(UST)"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.05026'
+url: https://arxiv.org/abs/2612.05026
+abstract_ko: >-
+  같은 휴머노이드 조작 시연에 목표 수준과 실행 세부 수준의 지시를 함께 부여한 HuGEM을 제안한다. 4개 작업군의 33,365개 시연으로 학습·평가 간 지시 구체성의 전이를 비교하고, 작업 성공과 손 선택·전달 방식 등 세부 지시 준수를 별도로 평가한다.
+related_ids:
+  - etri
+  - hugem-tools
+  - hugem-evaluation
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.05026
+  - type: paper
+    url: https://arxiv.org/html/2612.05026v1
+  - type: github
+    url: https://github.com/scholarchoi-yjchoi/HuGEM
+last_verified: '2026-12-08'
+verification_status: verified

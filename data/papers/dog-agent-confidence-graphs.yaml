@@ -1,0 +1,17 @@
+title: "DoG: Sniffing Out Overconfidence in LLM Agents via Post-hoc Trajectory Restructuring"
+authors_org: "KAIST"
+venue: "NeurIPS 2026"
+year: 2026
+arxiv_id: '2612.03206'
+url: https://arxiv.org/abs/2612.03206
+abstract_ko: >-
+  LLM 에이전트의 선형 실행 기록을 중간 추론과 도구 출력의 의존 관계를 나타내는 유향 비순환 그래프로 재구성한다. 최종 답변의 근거 구조를 이용해 신뢰도를 추정하는 DoG를 GAIA·GPQA·HLE에서 평가하고 과신과 실패 경로를 분석한다.
+related_ids:
+  - kaist-alinlab
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.03206
+  - type: paper
+    url: https://arxiv.org/html/2612.03206v1
+last_verified: '2026-12-08'
+verification_status: official-source

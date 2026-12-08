@@ -1,0 +1,17 @@
+title: "Hindsight Unlocks Robot Test-Time Compute"
+authors_org: "KAIST AI · LG Electronics Toronto AI Lab"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2611.39882'
+url: https://arxiv.org/abs/2611.39882
+abstract_ko: >-
+  실행 뒤의 영상에서 성공 여부를 판독하는 모델로 추가 실행 기록을 점수화하고, 이를 행동 실행 전 검증기에 학습시키는 Read-to-Verify를 제안한다. 로봇의 후보 행동 생성기는 고정한 채 제한된 성공 라벨을 활용해 후보 선택을 개선하는 방법을 분석한다.
+related_ids:
+  - kaist
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2611.39882
+  - type: paper
+    url: https://arxiv.org/html/2611.39882v1
+last_verified: '2026-12-08'
+verification_status: official-source

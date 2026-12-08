@@ -1,0 +1,52 @@
+name: LEAN-large
+organization_id: korea-university-nlpai-lab
+model_family: LEAN
+release_date: '2026-12-02'
+status: active
+modalities:
+  - text
+tasks:
+  - context-compression
+  - evidence-extraction
+  - sentence-classification
+parameter_count:
+  # 공식 카드는 약 395M으로 안내한다. 별도 분류·풀링 헤드 파일까지 포함한 정확한 합계는 미공개다.
+  value: null
+  disclosure: undisclosed
+context_length:
+  # 질의·문단 쌍별 입력 상한이며 검색 문서 전체에 적용되는 길이가 아니다.
+  value: 512
+  confidence: confident
+availability:
+  api: false
+  weights: true
+  demo: false
+license:
+  name: MIT
+  commercial_use: allowed
+deployment:
+  cloud: true
+  on_premise: true
+languages:
+  - en
+base_model: answerdotai/ModernBERT-large
+# 고려대·숭실대 연구진이 외산 ModernBERT에 8-head attention pooling과 문장 선택 head를 추가했다.
+# HotpotQA 근거 문장으로 준비 학습한 뒤, 고정된 Llama-3.1-8B-Instruct reader의
+# 답변 품질과 문장 보존 비율을 결합한 보상으로 RLOO 학습한 독자적 문맥 압축 모델이다.
+# 생성 모델을 다시 학습하는 방식이 아니라 문서별 한 번의 추론으로 남길 문장을 선택한다.
+links:
+  model_card: https://huggingface.co/nlpai-lab/LEAN-large
+  huggingface: https://huggingface.co/nlpai-lab/LEAN-large
+  github: https://github.com/dltmddbs100/LEAN
+  paper: https://arxiv.org/abs/2612.03679
+sources:
+  - type: model-card
+    url: https://huggingface.co/nlpai-lab/LEAN-large
+  - type: paper
+    url: https://arxiv.org/abs/2612.03679
+  - type: huggingface
+    url: https://huggingface.co/nlpai-lab/LEAN-large/commits/main
+  - type: github
+    url: https://github.com/dltmddbs100/LEAN/blob/main/LICENSE
+last_verified: '2026-12-08'
+verification_status: official-source

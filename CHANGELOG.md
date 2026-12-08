@@ -5,6 +5,26 @@
 
 형식은 [Keep a Changelog](https://keepachangelog.com/), 버전은 데이터 스냅샷 기준 `YYYY.MM`을 사용합니다.
 
+## [2026.12]
+
+### Added
+- **12월 8일 모델 보강 13건**: Solar Mini 4.5 정식판, Kanana-2 오디오 인코더 2종, LEAN 2종, ETRI SafeQwen·Trinity Vero600K 각 2종, Causilo 1.5·DPC·PokéWorld·ManyUp을 추가. 외부 기반 모델·코덱·특징 추출기와 국내 연구진의 학습 기여를 구분하고, 같은 계열의 추론 설정·배포 형식은 중복 집계하지 않음.
+- **기업·여행 AI 제품 4건**: 한컴 Agentic OS 베타, Datumo Eval, 카카오 AI 에이전트 마켓플레이스, NOL AI노리를 실제 서비스 개시 근거로 추가. 한컴·놀유니버스·Nums AI·서울대 VGI Lab·서강대 NLP·ISDS Lab 등 조직 5곳을 연결.
+- **데이터셋 12건·벤치마크 12건**: 한국어 최신성·지식 적용·안전성·금융 평가, 한국 문화 VQA, CUASense·GPL, CERA-Bench, BlenderObj, SitCom, PokéWorld 기록 및 HuGEM 실물 평가를 보강. 비공개 정답과 공개 파일, 접근 승인, 원천·재배포본, 학습용·평가용 자료 및 부분집합의 중복을 구분.
+- **공개 구현 17건**: Ko-FreshQA·Ko-RealtimeQA 평가 도구, KoTag Guard, LEAN·GPL·HuGEM·Causilo·FlashSDA·DPC·PokéWorld·ManyUp·CERA·DemoShift·FinRED·NaviDrive·ProbFormer·SpikeBill을 추가. 코드와 가중치·원천 데이터의 이용 조건, 미배포 기능과 라이선스 미명시를 기록.
+- **연구 논문 56건 보강**: 최근 arXiv 공개 연구 54편과 기존 자산에 연결되는 FinRED(2026년 6월)·HoliSafe(2025년) 누락분 2편을 추가. 국내 주도·공동연구 소속과 학회 표기 근거를 확인하고, 공개 예정 코드·가중치는 별도 자산으로 등재하지 않음.
+- **데이터 확충**: 조직 177 · 모델 251 · 제품 97 · 오픈소스 114 · 데이터셋 163 · 벤치마크 57 · 논문 459 (합계 1318). 이번 갱신은 신규 119건·기존 20건 수정.
+
+### Changed
+- Solar Mini 4.5 Preview를 정식판 자동 연결 근거로 `deprecated` 처리. Solar Mini 4는 고정 버전의 12월 30일 종료 전까지 활성 상태를 유지하며 별칭의 연결 변경을 기록.
+- 한국어 PII 탐지 모델의 v2를 기존 계열에서 갱신하고 법률 오탐 억제용 재학습·평가 범위를 명시. Upstage Document Parse의 머리말·꼬리말 제외 옵션과 Solar API의 정식 모델·가격 공개 상태를 갱신.
+- KMME r8의 참조 답·검수 구성을 반영하고 KoEVD-Compact의 솔트룩스 재배포를 기존 항목에 연결. Datumo·셀렉트스타 명칭 설명, KLEAR·Trinity 논문 및 관련 조직의 자산 연결을 갱신.
+- README와 PLAN의 집계 기준일·수록 규모를 실제 YAML 파일 수에 맞추고 11월 스냅샷 집계는 보존.
+
+### Not included
+- 외산 기반의 단순 미세조정·양자화·변환본, 국내 개발 주체가 불명확한 K-CUA, 독자 학습 근거가 부족한 KoTag Guard 모델은 보류. KoTag Guard의 공개 구현은 별도 수록.
+- 출시 예정 제품과 배포 예정 연구 가중치는 제외. HuGEM 원천 학습 시연은 허브 인증 없이 실제 파일을 확인하지 못해 데이터셋 추가를 보류하고 공개 평가 절차·결과·코드만 수록.
+
 ## [2026.11]
 
 ### Added

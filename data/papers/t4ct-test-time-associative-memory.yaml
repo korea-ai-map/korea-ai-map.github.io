@@ -1,0 +1,16 @@
+title: "T4CT: Learning to Act from Test-Time Associative Memory"
+authors_org: "KAIST"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2611.40505'
+url: https://arxiv.org/abs/2611.40505
+abstract_ko: >-
+  흐름 정합 학습 중 잡음이 섞인 정답 행동이 기억 사용을 우회하게 만드는 문제를 분석한다. 현재 관측과 연상 기억만으로 행동 청크를 읽어내도록 학습하고 그 예측으로 흐름 생성을 초기화해, 과거 단서가 필요한 로봇 조작의 행동 선택과 연속적 보정을 결합한다.
+related_ids: []
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2611.40505
+  - type: paper
+    url: https://arxiv.org/html/2611.40505v1
+last_verified: '2026-12-08'
+verification_status: official-source

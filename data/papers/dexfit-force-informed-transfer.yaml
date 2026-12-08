@@ -1,0 +1,16 @@
+title: "DexFIT: Force Informed Transfer for Dexterous Manipulation using Kinematically Isomorphic Tactile Glove"
+authors_org: "한국과학기술연구원(KIST) 휴머노이드연구센터 · 고려대학교"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.10136'
+url: https://arxiv.org/abs/2612.10136
+abstract_ko: >-
+  로봇 손과 기구학적으로 같은 16자유도 촉각 장갑으로 사람의 움직임과 접촉 힘을 전달하는 DexFIT을 제안한다. 힘을 관절 목표값에 반영하는 수집 모듈과 실행 중 적응형 힘 제어를 결합하고 시각 입력 없는 확산 정책으로 전구 체결 작업을 평가한다.
+related_ids: []
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.10136
+  - type: paper
+    url: https://arxiv.org/html/2612.10136v1
+last_verified: '2026-12-08'
+verification_status: official-source

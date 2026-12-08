@@ -18,10 +18,11 @@ models:
 products: []
 open_source_links:
   - https://github.com/lukeingawesome/JECT
+  - https://github.com/lukeingawesome/CERA
 sources:
   - type: official-website
     url: https://www.snuh.org
   - type: official-docs
     url: https://www.snuh.org/upload/about/period/magazine/6c8330c176424ab9a582062411fc0058.pdf
-last_verified: '2026-11-29'
+last_verified: '2026-12-08'
 verification_status: official-source

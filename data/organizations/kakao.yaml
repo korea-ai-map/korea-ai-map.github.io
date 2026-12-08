@@ -35,8 +35,11 @@ models:
   - kanana-nano-21b-embedding
   - karlo-v1-alpha
   - kogpt-6b
+  - kanana-2-audio-encoder-mediumplus
+  - kanana-2-audio-encoder-tiny
 products:
   - kakao-kanana
+  - kakao-ai-agent-marketplace
 open_source_links:
   - https://huggingface.co/kakaocorp
   - https://github.com/kakao/kanana
@@ -45,5 +48,5 @@ sources:
     url: https://huggingface.co/kakaocorp
   - type: model-card
     url: https://huggingface.co/kakaocorp/kanana-1.5-8b-instruct-2505
-last_verified: '2026-11-06'
+last_verified: '2026-12-08'
 verification_status: verified

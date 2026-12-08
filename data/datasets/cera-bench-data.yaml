@@ -1,0 +1,19 @@
+name: CERA-Bench 주석 데이터
+organization_id: snuh
+category: domain-specific
+description_ko: >-
+  서울대병원 연구진의 흉부 CT 보고서 오류 평가 자료. CT-RATE의 50개 사례에서
+  후보 보고서 200개를 구성하고 두 참조 문체를 적용한 평가 행 400개와 의미 동등성 평가 행 100개를 제공한다.
+  영상의학과 의사와 LLM의 독립 주석을 다른 의사가 조정해 확정한 오류 489개를 포함한다.
+  두 의사의 독립 판독 자료는 아니며 오류별 증거 구간과 조정 전 개별 주석은 배포하지 않는다.
+  CT-RATE 이용 조건 동의와 비상업 연구 목적 확인 후 접근하는 자료다.
+languages: [en]
+license: CC-BY-NC-SA-4.0; CT-RATE 이용 조건 동의 및 접근 신청 필요
+url: https://huggingface.co/datasets/lukeingawesome/CERA-Bench
+sources:
+  - type: huggingface
+    url: https://huggingface.co/datasets/lukeingawesome/CERA-Bench
+  - type: paper
+    url: https://arxiv.org/abs/2612.10377
+last_verified: '2026-12-08'
+verification_status: official-source

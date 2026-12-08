@@ -2,7 +2,7 @@ name: Solar Mini 4.5 Preview
 organization_id: upstage
 model_family: solar
 release_date: '2026-11-23'
-status: active
+status: deprecated
 modalities:
   - text
 tasks:
@@ -19,22 +19,23 @@ context_length:
   value: null
   confidence: undisclosed
 availability:
-  api: true
+  # 프리뷰 별칭은 받아들이지만 실제 응답은 정식 Solar Mini 4.5가 생성한다.
+  api: false
   weights: false
-  demo: true
+  demo: false
 license:
   name: proprietary
   commercial_use: allowed
 deployment:
-  cloud: true
-  on_premise: true
+  cloud: false
+  on_premise: false
 languages:
   - ko
   - en
   - ja
 # 자체 학습 방법을 적용한 35B MoE 모델이며 토큰당 활성 파라미터는 3B이다.
-# 정식 4.5 출시 예정일이 12월 3일로 변경되었다. 그날부터 preview 요청은
-# solar-mini-4-5로 자동 전달될 예정이며 11월 29일 현재 preview는 활성 상태이다.
+# 12월 3일 정식 Solar Mini 4.5 출시와 함께 프리뷰가 deprecated 되었다.
+# preview 요청은 solar-mini-4-5-261203으로 자동 전달된다.
 # 공개 tokenizer 저장소는 모델 가중치 공개로 간주하지 않는다.
 links:
   official: https://console.upstage.ai/docs/models/solar-mini-4-5-preview
@@ -45,5 +46,5 @@ sources:
     url: https://console.upstage.ai/docs/models/history
   - type: official-docs
     url: https://console.upstage.ai/docs/resources/changelog
-last_verified: '2026-11-29'
+last_verified: '2026-12-08'
 verification_status: official-source

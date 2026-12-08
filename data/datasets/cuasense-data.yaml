@@ -1,0 +1,21 @@
+name: CUASense 평가 데이터
+organization_id: kaist-alinlab
+category: multimodal
+description_ko: >-
+  KAIST·서울대 연구진이 컴퓨터 사용 에이전트의 화면 의존성을 평가하도록 만든 데이터.
+  OpenCUA의 AgentNetBench 100개 시연·191개 단계에서 200개 화면 교체 입력을 구성했다.
+  원본 프레임 1,208장과 교체 화면 200장, 시연·행동 이력을 배포하며 교체 화면은 사람이 검토했다.
+  원본 화면의 정답 행동은 있지만 교체 화면의 단일 정답은 제공하지 않는다.
+  학습용 GPL-Data와 구분되는 평가 자료다.
+languages: [en]
+license: MIT
+url: https://huggingface.co/datasets/yanghs1018/CUASense
+sources:
+  - type: huggingface
+    url: https://huggingface.co/datasets/yanghs1018/CUASense
+  - type: github
+    url: https://github.com/yanghyeonseo/GPL
+  - type: paper
+    url: https://arxiv.org/abs/2612.04357
+last_verified: '2026-12-08'
+verification_status: official-source

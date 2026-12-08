@@ -12,10 +12,12 @@ abstract_ko: >-
 related_ids:
   - etri
   - trinity-qwen3-vl-8b-omniscience
+  - trinity-qwen2-5-vl-7b-vero600k
+  - trinity-qwen3-vl-8b-vero600k
 sources:
   - type: paper
     url: https://arxiv.org/abs/2610.04469
   - type: paper
     url: https://arxiv.org/html/2610.04469v1
-last_verified: '2026-11-23'
+last_verified: '2026-12-08'
 verification_status: official-source

@@ -1,0 +1,19 @@
+title: "SpikeBill: An Open Cost Simulator for Large Spiking Neural Networks on Multi-Chip Neuromorphic Systems"
+authors_org: "서울대학교"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2611.39354'
+url: https://arxiv.org/abs/2611.39354
+abstract_ko: >-
+  다중 칩 뉴로모픽 시스템에서 스파이킹 신경망의 에너지·지연·필요 칩 수를 추정하는 SpikeBill을 제안한다. 가중치 메모리 읽기, 스파이크 통신, 동기화와 정적 전력을 포함하고 불확실한 칩 매개변수의 범위를 보고하며, 결과는 실리콘 실측이 아닌 시뮬레이션 추정치다.
+related_ids:
+  - spikebill
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2611.39354
+  - type: paper
+    url: https://arxiv.org/html/2611.39354v1
+  - type: github
+    url: https://github.com/snuhcs/spikebill
+last_verified: '2026-12-08'
+verification_status: verified

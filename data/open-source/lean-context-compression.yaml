@@ -1,0 +1,17 @@
+name: "LEAN Context Compression"
+organization_id: korea-university-nlpai-lab
+repo_type: framework
+url: https://github.com/dltmddbs100/LEAN
+description_ko: >-
+  고려대 NLP & AI Lab과 숭실대 연구진의 RAG 문맥 압축 구현. ModernBERT 기반 문장 선택, 지도학습 준비 단계, 답변 품질·압축률 보상 강화학습과 문서 수준 추론을 제공한다. 코드는 MIT이며 별도로 사용하는 기반 모델과 데이터의 조건은 유지된다.
+language: Python
+license: "MIT"
+sources:
+  - type: github
+    url: https://github.com/dltmddbs100/LEAN
+  - type: github
+    url: https://raw.githubusercontent.com/dltmddbs100/LEAN/main/LICENSE
+  - type: paper
+    url: https://arxiv.org/abs/2612.03679
+last_verified: '2026-12-08'
+verification_status: verified

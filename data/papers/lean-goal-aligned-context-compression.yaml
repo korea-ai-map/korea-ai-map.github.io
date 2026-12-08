@@ -1,0 +1,22 @@
+title: "LEAN: Lightweight Evidence Extraction for Advanced Context Compression through Goal-aligned Training"
+authors_org: "고려대학교 NLP & AI Lab · 숭실대학교"
+venue: "AAAI 2027 Main Technical Track (저자 표기; arXiv 2026)"
+year: 2026
+arxiv_id: '2612.03679'
+url: https://arxiv.org/abs/2612.03679
+abstract_ko: >-
+  RAG 문맥에서 문장을 유지하거나 제거하는 경량 추출형 압축기 LEAN을 제안한다. 지도학습 준비 단계 뒤 답변 품질과 압축률을 함께 보상하는 강화학습으로 필요한 근거를 보존하면서 문맥 길이와 추가 지연을 줄인다. 2026년 arXiv 공개 논문이며 저자 자료에는 AAAI 2027 Main Technical Track으로 표기된다.
+related_ids:
+  - korea-university-nlpai-lab
+  - lean-base
+  - lean-large
+  - lean-context-compression
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.03679
+  - type: paper
+    url: https://arxiv.org/html/2612.03679v1
+  - type: github
+    url: https://github.com/dltmddbs100/LEAN
+last_verified: '2026-12-08'
+verification_status: verified

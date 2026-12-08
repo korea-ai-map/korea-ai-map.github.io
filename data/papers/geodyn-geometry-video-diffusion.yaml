@@ -1,0 +1,18 @@
+title: "GeoDYN: 4D Geometry-Grounded Video Diffusion for Dynamic View Synthesis"
+authors_org: "KAIST · Luma AI · 한양대학교"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.03356'
+url: https://arxiv.org/abs/2612.03356
+abstract_ko: >-
+  동적 새 시점 합성을 위해 4D 가우시안 기하 사전정보로 원본 영상의 특징을 목표 카메라와 시간으로 전달하는 GeoDYN을 제안한다. 불완전한 렌더링 영상을 조건으로 쓰는 대신 여러 확산 Transformer 블록에서 특징을 보정·융합하고 기하 정보가 부족한 영역의 안내를 조절한다.
+related_ids:
+  - blenderobj-data
+  - blenderobj
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.03356
+  - type: paper
+    url: https://arxiv.org/html/2612.03356v1
+last_verified: '2026-12-08'
+verification_status: official-source

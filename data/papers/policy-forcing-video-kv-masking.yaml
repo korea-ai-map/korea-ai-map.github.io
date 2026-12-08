@@ -1,0 +1,17 @@
+title: "Policy Forcing: Learning KV Cache Masking Policy for AR Video Generation"
+authors_org: "KAIST 김재철AI대학원"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.03240'
+url: https://arxiv.org/abs/2612.03240
+abstract_ko: >-
+  자기회귀 영상 생성기의 과거 KV 캐시에서 프레임을 선택적으로 가리는 경량 정책을 학습한다. 공통 조건의 반사실 비교로 개별 제거 결정을 평가해 유용한 이력과 충돌하는 이력을 구분하고, 긴 영상과 프롬프트 변경 시 시간적 일관성을 분석한다.
+related_ids:
+  - kaist
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.03240
+  - type: paper
+    url: https://arxiv.org/html/2612.03240v1
+last_verified: '2026-12-08'
+verification_status: official-source

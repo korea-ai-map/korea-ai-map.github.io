@@ -1,0 +1,49 @@
+name: Kanana-2-audio-encoder-mediumplus
+organization_id: kakao
+model_family: Kanana
+release_date: '2026-12-04'
+status: active
+modalities:
+  - audio
+tasks:
+  - audio-feature-extraction
+  - speech-encoding
+parameter_count:
+  value: 598700000
+  disclosure: confident
+context_length:
+  value: null
+  confidence: not-applicable
+availability:
+  api: false
+  weights: true
+  demo: false
+license:
+  name: Kanana Open License Agreement
+  commercial_use: restricted
+deployment:
+  cloud: true
+  on_premise: true
+languages:
+  - ko
+  - en
+base_model: Kanana-2-0.9B
+# 카카오 자체 언어모델을 음향 합성곱 전단과 결합하고 구조적 프루닝·지식 증류로 학습했다.
+# 외부 오디오 인코더의 사전학습 가중치에 의존하지 않는 국내 개발 계열이다.
+# 16kHz 단일 채널 음성에서 960차원 특징을 추출하며 텍스트·음성 생성 모듈은 포함하지 않는다.
+# 청크 크기로 스트리밍·논스트리밍 추론을 조절한다. 80ms·30초는 토큰 문맥 길이가 아니다.
+# 원천 Kanana-2-0.9B LLM 자체는 미공개이며 이 항목은 공개 오디오 인코더만을 다룬다.
+# 제3자 대상 API·SI/온프레미스·온디바이스 제공에는 별도 상업 라이선스가 필요하다.
+links:
+  official: https://tech.kakao.com/posts/851
+  model_card: https://huggingface.co/kakaocorp/kanana-2-audio-encoder-mediumplus
+  huggingface: https://huggingface.co/kakaocorp/kanana-2-audio-encoder-mediumplus
+sources:
+  - type: model-card
+    url: https://huggingface.co/kakaocorp/kanana-2-audio-encoder-mediumplus
+  - type: official-blog
+    url: https://tech.kakao.com/posts/851
+  - type: official-docs
+    url: https://huggingface.co/kakaocorp/kanana-2-audio-encoder-mediumplus/blob/main/LICENSE
+last_verified: '2026-12-08'
+verification_status: verified

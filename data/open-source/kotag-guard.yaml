@@ -1,0 +1,21 @@
+name: KoTag Guard
+organization_id: gogamza
+repo_type: inference-tool
+url: https://github.com/haven-jeon/kotag-guard
+description_ko: >-
+  서울 기반 국내 개발자 Heewon Jeon(gogamza)이 2026년 11월 공개한 한국어 개인정보 보호용 로컬 LLM 프록시다.
+  정규식·체크섬과 별도 공개 태거 kotag-guard-0.8B를 결합해 입력의 개인정보를 탐지하고 가명화·마스킹·차단하며,
+  가명화된 응답을 스트리밍 중 원래 값으로 복원하는 세션 매핑을 제공한다. 공인·역사 인물과 개인 정보의 문맥 구분,
+  OpenAI 호환·Presidio 호환 API, CLI·웹 인터페이스와 Docker 실행 구성이 포함된다.
+  코드와 모델은 별도로 배포되며 탐지 정확도나 개인정보 완전 제거를 보증하는 것으로 해석하지 않는다.
+language: Python
+license: Apache-2.0
+sources:
+  - type: github
+    url: https://github.com/haven-jeon/kotag-guard
+  - type: github
+    url: https://github.com/haven-jeon/kotag-guard/blob/main/LICENSE
+  - type: github
+    url: https://github.com/haven-jeon
+last_verified: '2026-12-08'
+verification_status: official-source

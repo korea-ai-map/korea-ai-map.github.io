@@ -1,0 +1,16 @@
+title: "Worlds at Anchor: Consistent Multi-Agent World Generation with 3D Anchors"
+authors_org: "연세대학교"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.09618'
+url: https://arxiv.org/abs/2612.09618
+abstract_ko: >-
+  공유 3D 앵커를 통해 여러 에이전트의 영상 토큰 사이 정보를 교환하는 세계 모델을 제안한다. 카메라 광선상의 앵커 깊이를 보정해 같은 장면 위치를 연결하고, 정적·동적 장면에서 서로 다른 관점의 공간 일관성을 평가한다.
+related_ids: []
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.09618
+  - type: paper
+    url: https://arxiv.org/html/2612.09618v1
+last_verified: '2026-12-08'
+verification_status: official-source

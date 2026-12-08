@@ -1,0 +1,19 @@
+title: "NaviDrive: Navigation Reasoning with Intent-Specific Experts for End-to-End Autonomous Driving"
+authors_org: "서울대학교 · 한양대학교"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.07032'
+url: https://arxiv.org/abs/2612.07032
+abstract_ko: >-
+  주어진 경로를 따르기 위한 내비게이션 의도를 먼저 결정하고 해당 전문가가 안전 조건을 고려해 궤적을 계획하는 NaviDrive를 제안한다. 드문 차선 변경·회전을 반사실 경로와 차선의 합성 시연으로 보강하고 폐루프 및 개루프 주행에서 평가한다.
+related_ids:
+  - navidrive
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.07032
+  - type: paper
+    url: https://arxiv.org/html/2612.07032v1
+  - type: github
+    url: https://github.com/IamJiyong/NaviDrive
+last_verified: '2026-12-08'
+verification_status: verified

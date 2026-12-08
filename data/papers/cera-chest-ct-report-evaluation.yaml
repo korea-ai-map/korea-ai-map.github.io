@@ -1,0 +1,22 @@
+title: "Agreement of chest CT report metrics with radiologist-adjudicated errors"
+authors_org: "서울대학교 · 서울대학교병원 · Zhejiang University School of Medicine"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.10377'
+url: https://arxiv.org/abs/2612.10377
+abstract_ko: >-
+  흉부 CT 보고서 자동 평가 지표가 영상의학과 전문의가 판정한 오류를 얼마나 반영하는지 연구한다. 200개 보고서 쌍의 489개 오류에 유형·해부학적 위치·중요도를 부여한 CERA-Bench로 기존 지표의 임상 오류 정합성과 문서 형식 민감도를 평가하고 미세조정 기준 모델을 제공한다.
+related_ids:
+  - snuh
+  - cera-eval
+  - cera-bench
+  - cera-bench-data
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.10377
+  - type: paper
+    url: https://arxiv.org/html/2612.10377v1
+  - type: github
+    url: https://github.com/lukeingawesome/CERA
+last_verified: '2026-12-08'
+verification_status: verified

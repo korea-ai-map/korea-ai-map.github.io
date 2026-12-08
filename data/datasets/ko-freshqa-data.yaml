@@ -1,0 +1,19 @@
+name: Ko-FreshQA 공개 문항
+organization_id: upstage
+category: qa
+description_ko: >-
+  업스테이지의 한국어 정보 최신성 평가용 2026년판 CSV.
+  개발용 550문항은 정답·출처·변동 유형 등 메타데이터를 제공하고,
+  평가용 3,000문항은 질문과 응답 입력란만 공개해 정답을 보류한다.
+  정치·경제 등 10개 영역에서 시간에 따라 바뀌는 사실과 잘못된 전제를 다루며
+  기준 연도와 재검수 시점을 함께 기록한다. 전체 3,550문항의 정답이 공개된 자료는 아니다.
+languages: [ko]
+license: CC-BY-NC-ND-4.0
+url: https://huggingface.co/spaces/upstage/ko-freshqa-leaderboard/tree/main/data/public
+sources:
+  - type: huggingface
+    url: https://huggingface.co/spaces/upstage/ko-freshqa-leaderboard/blob/main/README.md
+  - type: huggingface
+    url: https://huggingface.co/spaces/upstage/ko-freshqa-leaderboard/tree/main/data/public
+last_verified: '2026-12-08'
+verification_status: official-source

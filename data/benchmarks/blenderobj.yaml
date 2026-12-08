@@ -1,0 +1,16 @@
+name: BlenderObj
+category: multimodal
+description_ko: >-
+  KAIST 주도 GeoDYN 연구의 동적 새 시점 합성 벤치마크.
+  카메라 이동과 역재생·속도 변경·정지 시간 제어를 함께 적용한 영상 600개를
+  정확한 합성 참조 영상과 PSNR·SSIM·LPIPS로 비교한다.
+  시점만 변경하는 100개는 별도 평가 구성이다. 원본 영상의 참조 깊이를 제공하는 조건과
+  제공하지 않는 조건을 구분하고, 압축 미리보기 대신 무손실 참조 영상을 채점에 사용한다.
+url: https://huggingface.co/datasets/HugMinjun/BlenderObj
+sources:
+  - type: huggingface
+    url: https://huggingface.co/datasets/HugMinjun/BlenderObj
+  - type: paper
+    url: https://arxiv.org/abs/2612.03356
+last_verified: '2026-12-08'
+verification_status: official-source

@@ -1,0 +1,20 @@
+name: SitCom-Bench
+organization_id: snu-vision-learning-lab
+category: multimodal
+description_ko: >-
+  서울대학교·KAIST·KRAFTON 등이 참여한 상황 기반 다자 음성 의사소통 평가 벤치마크다. 양이 음향을 듣고 전체 대화를 이해하거나
+  대화 도중 특정 시점의 질문에 답하는 능력을 평가한다. 사람이 검증한 4,173문항은 GCC 2,085개·ITM 2,088개이며,
+  전체 대화 이해의 7개 유형과 진행 중 질의의 4개 유형을 구분한다. 문항·정답·평가 음향이 공개되어 있다.
+  저자 기여분의 연구 목적 이용 조건과 원천 음향별 조건이 함께 적용되며, 영어 상황의 평가 결과를 한국어 성능으로 해석하지 않는다.
+url: https://huggingface.co/datasets/yhytoto12/SitCom-Bench
+sources:
+  - type: huggingface
+    url: https://huggingface.co/datasets/yhytoto12/SitCom-Bench
+  - type: official-website
+    url: https://hs-yn.github.io/SitCom/
+  - type: paper
+    url: https://arxiv.org/abs/2612.11378
+  - type: huggingface
+    url: https://huggingface.co/datasets/yhytoto12/SitCom-Bench/raw/main/LICENSE.md
+last_verified: '2026-12-08'
+verification_status: official-source

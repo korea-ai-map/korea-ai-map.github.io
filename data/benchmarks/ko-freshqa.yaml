@@ -1,0 +1,16 @@
+name: Ko-FreshQA
+organization_id: upstage
+category: korean-understanding
+description_ko: >-
+  업스테이지의 한국어 사실 최신성 평가. 개발 550개·평가 3,000개 문항에서
+  사실의 변동 속도, 전제의 유효성, 추론 단계와 분야별 정확도를 측정한다.
+  FreshQA의 평가 방법을 바탕으로 Solar 판정 모델의 Relaxed·Strict 기준을 적용하며
+  평가 정답은 비공개로 유지한다. 코드의 Apache-2.0과 데이터의 CC-BY-NC-ND-4.0을 구분한다.
+url: https://huggingface.co/spaces/upstage/ko-freshqa-leaderboard
+sources:
+  - type: huggingface
+    url: https://huggingface.co/spaces/upstage/ko-freshqa-leaderboard
+  - type: huggingface
+    url: https://huggingface.co/spaces/upstage/ko-freshqa-leaderboard/blob/main/README.md
+last_verified: '2026-12-08'
+verification_status: official-source

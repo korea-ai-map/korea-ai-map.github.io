@@ -1,0 +1,17 @@
+title: "Rethinking Text-First Pretraining for Audio Language Models"
+authors_org: "NAVER CLOUD · KAIST · University of Richmond"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.06721'
+url: https://arxiv.org/abs/2612.06721
+abstract_ko: >-
+  오디오 언어 모델을 만들 때 텍스트 사전학습 뒤 음성을 추가하는 방식과 처음부터 텍스트·음성을 함께 학습하는 방식을 전체 예산을 맞춰 비교한다. 학습량·데이터 혼합·규모를 통제해 두 목적함수의 도입 시점이 텍스트와 오디오 성능의 균형에 미치는 영향을 분석한다.
+related_ids:
+  - naver-cloud
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.06721
+  - type: paper
+    url: https://arxiv.org/html/2612.06721v1
+last_verified: '2026-12-08'
+verification_status: official-source

@@ -1,0 +1,16 @@
+name: K-SAFER
+organization_id: selectstar
+category: safety
+description_ko: >-
+  셀렉트스타의 한국어 위험 요청 대응 평가. 공개 벤치마크 35종을 현지화·검수해
+  6개 상위 영역·19개 위험 유형을 다루며, Gold 570문항과 한영 대응 Full 9,010문항을 구분한다.
+  공개 리더보드는 Gold의 방어 성공률과 과잉 거절을 보여준다.
+  문항·판정 모델은 Datumo Eval에서 제공하고 독립 재배포용 전체 데이터 공개와는 구분한다.
+url: https://selectstar.ai/leaderboard/
+sources:
+  - type: official-website
+    url: https://selectstar.ai/leaderboard/
+  - type: official-blog
+    url: https://selectstar.ai/blog/insight/selectstar-ai-leaderboard/
+last_verified: '2026-12-08'
+verification_status: official-source

@@ -1,0 +1,52 @@
+name: SafeQwen3.5-2B
+organization_id: etri
+model_family: SafeQwen
+release_date: '2026-12-03'
+status: active
+modalities:
+  - image
+  - text
+tasks:
+  - visual-question-answering
+  - image-safety-classification
+  - content-moderation
+parameter_count:
+  value: 2215360340
+  disclosure: confident
+context_length:
+  value: null
+  confidence: undisclosed
+availability:
+  api: false
+  weights: true
+  demo: false
+license:
+  name: Apache-2.0
+  commercial_use: allowed
+deployment:
+  cloud: true
+  on_premise: true
+languages:
+  - en
+base_model: Qwen/Qwen3.5-2B
+# 외산 Qwen3.5에 ETRI가 독자 개발한 Visual Guard Module(2.12M)을 추가한 HoliSafe 연구 계열이다.
+# 영상 토큰의 최종 은닉 상태를 모아 20개 안전 범주를 판별하는 MLP와 언어 모델 LoRA를
+# HoliSafe 학습 세트에서 5 epoch 공동 학습했다. 단순 가중치 변환·재배포가 아니다.
+# 비추론(non-thinking) 대화 형식으로 학습했으며 안전 분류와 응답 생성을 함께 수행한다.
+# 안전 분류의 정확도는 범주별 학습 자료 수에 영향을 받으며 완전한 안전 보장을 뜻하지 않는다.
+links:
+  model_card: https://huggingface.co/etri-vilab/SafeQwen3.5-2B
+  huggingface: https://huggingface.co/etri-vilab/SafeQwen3.5-2B
+  official: https://youngwanlee.github.io/holisafe/
+  paper: https://arxiv.org/abs/2506.04704
+sources:
+  - type: model-card
+    url: https://huggingface.co/etri-vilab/SafeQwen3.5-2B
+  - type: official-docs
+    url: https://huggingface.co/etri-vilab/SafeQwen3.5-2B/blob/main/LICENSE.md
+  - type: paper
+    url: https://arxiv.org/abs/2506.04704
+  - type: huggingface
+    url: https://huggingface.co/etri-vilab/SafeQwen3.5-2B/commits/main
+last_verified: '2026-12-08'
+verification_status: official-source

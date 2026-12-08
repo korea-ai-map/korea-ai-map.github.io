@@ -1,0 +1,16 @@
+title: "Unified Continuous Diffusion for Multimodal Modeling"
+authors_org: "KAIST · New York University · 한양대학교 · University of Pennsylvania · Carnegie Mellon University"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.06732'
+url: https://arxiv.org/abs/2612.06732
+abstract_ko: >-
+  텍스트와 이미지를 모두 연속 확산으로 생성하는 통합 멀티모달 모델을 연구한다. 통제된 초기 학습 비교에서 언어·시각 목적의 기울기 정렬, 시각 질의응답, 생성 품질과 긴 캡션의 구체성을 분석하고 자기회귀 언어 모델링과의 과제별 차이를 보고한다.
+related_ids: []
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.06732
+  - type: paper
+    url: https://arxiv.org/html/2612.06732v1
+last_verified: '2026-12-08'
+verification_status: official-source

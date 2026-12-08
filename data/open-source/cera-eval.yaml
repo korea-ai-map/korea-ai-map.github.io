@@ -1,0 +1,17 @@
+name: "CERA Chest CT Report Evaluation"
+organization_id: snuh
+repo_type: eval-tool
+url: https://github.com/lukeingawesome/CERA
+description_ko: >-
+  서울대·서울대병원 연구진의 흉부 CT 보고서 오류 평가 구현. 기준 모델의 LoRA 학습·오류 파싱, 기존 평가 지표 비교, 임상적 중요도별 통계와 앵커 단위 부트스트랩을 제공한다. README는 코드를 MIT로 명시하며 CT-RATE 파생 데이터와 가중치의 조건은 별도다.
+language: Python
+license: "MIT (code, declared in README); CT-RATE-derived data and adapter weights have separate terms"
+sources:
+  - type: github
+    url: https://github.com/lukeingawesome/CERA
+  - type: github
+    url: https://raw.githubusercontent.com/lukeingawesome/CERA/main/README.md
+  - type: paper
+    url: https://arxiv.org/abs/2612.10377
+last_verified: '2026-12-08'
+verification_status: verified

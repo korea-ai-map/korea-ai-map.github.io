@@ -1,0 +1,17 @@
+title: "ToaSt: Touch as a State for Agentic Robot Manipulation"
+authors_org: "KAIST · Physics Sim Lab"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.10533'
+url: https://arxiv.org/abs/2612.10533
+abstract_ko: >-
+  촉각 이미지를 언어 모델이 읽고 생성 코드가 조건 분기에 활용할 수 있는 간결한 물리 상태로 변환하는 ToaSt를 제안한다. 직접 행동 및 코드 생성 로봇 에이전트에 결합해 접촉 중심 조작과 실행 중 반응 과제의 성공률·호출 비용을 평가한다.
+related_ids:
+  - kaist-alinlab
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.10533
+  - type: paper
+    url: https://arxiv.org/html/2612.10533v1
+last_verified: '2026-12-08'
+verification_status: official-source

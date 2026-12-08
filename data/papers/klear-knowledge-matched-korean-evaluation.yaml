@@ -9,11 +9,15 @@ abstract_ko: >-
   위한 평가 구성 방법 KLEAR를 제안한다. 기존 문제의 필수 지식을 고정한 채 적용
   요구 수준을 바꾼 문항을 생성하고 자동·사람 검증으로 수정한다. 287개 구성 문항에서
   지식이 주어져도 남는 적용 오류를 분석한다.
-related_ids: []
+related_ids:
+  - selectstar
+  - klear-benchmark
 sources:
   - type: paper
     url: https://arxiv.org/abs/2611.09223
   - type: paper
     url: https://arxiv.org/html/2611.09223v1
-last_verified: '2026-11-12'
+  - type: official-website
+    url: https://selectstar.ai/leaderboard/
+last_verified: '2026-12-08'
 verification_status: official-source

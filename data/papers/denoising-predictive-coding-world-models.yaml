@@ -1,0 +1,23 @@
+title: "Denoising Predictive Coding: End-to-End Generative World Models"
+authors_org: "KAIST · POSTECH · New York University"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.07941'
+url: https://arxiv.org/abs/2612.07941
+abstract_ko: >-
+  미래 잠재표현의 잡음을 제거하는 손실로 표현과 동역학을 함께 학습하는 Denoising Predictive Coding을 제안한다. 고정된 재구성 표현 대신 예측에 필요한 고수준 특징을 학습하며, 주행·내비게이션과 4,500시간 로봇 데이터로 학습한 세계·행동 모델에서 평가한다.
+related_ids:
+  - dpc-world-models
+  - dpc
+  - postech-gsai
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.07941
+  - type: paper
+    url: https://arxiv.org/html/2612.07941v1
+  - type: github
+    url: https://github.com/kdwonn/DPC
+  - type: official-website
+    url: https://jeanyson.github.io/
+last_verified: '2026-12-08'
+verification_status: verified

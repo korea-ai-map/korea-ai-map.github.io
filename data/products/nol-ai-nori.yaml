@@ -1,0 +1,30 @@
+name_ko: AI노리
+name_en: AI Nori
+organization_id: nol-universe
+description_ko: >-
+  놀유니버스가 NOL에서 2026년 12월 4일 정식 출시한 여행 AI 컨시어지다. 여행 상품 목록·예약 및 구매 데이터·여행 콘텐츠를
+  대화형 서비스에 연결해 목적지 탐색과 동행인·여행 취향을 반영한 일정 생성·수정·저장을 지원한다.
+  일정에 맞는 해외 항공·숙소·투어 상품을 추천하고 사용자가 선택한 상품의 예약·결제 화면으로 연결한다.
+  사용자 대신 결제를 자동 실행하는 것으로 설명하지 않으며, 사용한 기반 모델의 구성·소유 관계는 공개하지 않았다.
+categories:
+  - travel-ai
+  - ai-agent
+  - recommendation
+target_users:
+  - consumer
+delivery_type:
+  - app
+  - agent
+models_used: []
+model_ownership: unknown
+status: active
+website: https://nol.yanolja.com/
+sources:
+  - type: official-website
+    url: https://nol-universe.com/ko/newsroom/pressRelease/detail?prNo=2568
+  - type: gov
+    url: https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792362
+  - type: official-website
+    url: https://nol.yanolja.com/
+last_verified: '2026-12-08'
+verification_status: official-source

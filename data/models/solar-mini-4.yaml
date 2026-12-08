@@ -35,6 +35,9 @@ languages:
   - en
   - ja
 base_model: from-scratch
+# 12월 3일부터 solar-mini-4·solar-mini4 별칭은 정식 Solar Mini 4.5로 연결된다.
+# 기존 모델은 solar-mini-4-260922를 직접 지정하면 12월 30일(KST)까지 사용할 수 있다.
+# 12월 8일 현재 고정 버전은 제공 중이므로 active를 유지한다.
 links:
   official: https://console.upstage.ai/docs/models/solar-mini-4
 sources:
@@ -42,5 +45,7 @@ sources:
     url: https://console.upstage.ai/docs/models/solar-mini-4
   - type: official-blog
     url: https://www.upstage.ai/blog/ko/solar-mini-4
-last_verified: '2026-10-14'
+  - type: official-docs
+    url: https://console.upstage.ai/docs/resources/changelog
+last_verified: '2026-12-08'
 verification_status: official-source

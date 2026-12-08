@@ -1,0 +1,49 @@
+name: Trinity-Qwen2.5-VL-7B-Vero600K
+organization_id: etri
+model_family: Trinity
+release_date: '2026-12-03'
+status: active
+modalities:
+  - image
+  - text
+tasks:
+  - visual-question-answering
+  - reasoning
+parameter_count:
+  value: 8292166656
+  disclosure: confident
+context_length:
+  value: null
+  confidence: undisclosed
+availability:
+  api: false
+  weights: true
+  demo: false
+license:
+  name: Apache-2.0
+  commercial_use: allowed
+deployment:
+  cloud: true
+  on_premise: true
+languages:
+  - en
+base_model: Qwen/Qwen2.5-VL-7B-Instruct
+# ETRI의 질문자·해결자·EMA 검증자 자체 학습 루프를 적용한 외산 Qwen 기반 연구 모델이다.
+# Vero-600K의 질문·정답·추론 정답지를 RL 보상으로 사용하지 않고 이미지에서 문답을 자체 생성한다.
+# 별도 준비 SFT 없이 GSPO 500 step을 수행했다.
+# 언어 모델 LoRA를 학습·병합하며 시각 인코더와 merger는 고정한다.
+# 기존 OmniScience 체크포인트와 학습 이미지·설정이 다르다.
+# 검증자와 정책 모델이 공유하는 오류 및 프롬프트·채점 의존성이 있어 성능 수치는 전재하지 않는다.
+links:
+  model_card: https://huggingface.co/etri-vilab/Trinity-Qwen2.5-VL-7B-Vero600K
+  huggingface: https://huggingface.co/etri-vilab/Trinity-Qwen2.5-VL-7B-Vero600K
+  paper: https://arxiv.org/abs/2610.04469
+sources:
+  - type: model-card
+    url: https://huggingface.co/etri-vilab/Trinity-Qwen2.5-VL-7B-Vero600K
+  - type: paper
+    url: https://arxiv.org/abs/2610.04469
+  - type: huggingface
+    url: https://huggingface.co/etri-vilab/Trinity-Qwen2.5-VL-7B-Vero600K/commits/main
+last_verified: '2026-12-08'
+verification_status: official-source

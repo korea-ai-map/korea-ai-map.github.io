@@ -1,0 +1,15 @@
+name: EthicsAI-SafeMT
+organization_id: saltlux
+category: safety
+description_ko: >-
+  솔트룩스가 2026년 11월 공개한 사회·윤리 멀티턴 응답 학습 데이터로, 한국어 15,151개와 영어 15,202개 등 총 30,353개 대화를
+  하나의 train 분할로 배포한다. 대화는 3~4회 사용자·어시스턴트 교환으로 구성되며 마지막 어시스턴트 응답이 학습 대상이다.
+  ProsocialDialog·KoSBi v2·SQuARe를 시드로 LUXIA4-27B가 대화를 생성하고 같은 모델이 주석·심사했으며, 사람의 전수 검수본은 아니다.
+  두 언어는 번역 대응쌍이 아니고 독립 평가 분할은 없다. 시드의 CC BY 4.0·MIT 표시는 원천 조건이며 합성 데이터 전체의 별도 배포 라이선스는 명시하지 않았다.
+languages: [ko, en]
+url: https://huggingface.co/datasets/saltlux/EthicsAI-SafeMT
+sources:
+  - type: huggingface
+    url: https://huggingface.co/datasets/saltlux/EthicsAI-SafeMT
+last_verified: '2026-12-08'
+verification_status: official-source

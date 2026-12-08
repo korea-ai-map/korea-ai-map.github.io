@@ -1,0 +1,30 @@
+name_ko: 서울대학교 VGI 연구실
+name_en: Seoul National University Visual & Geometric Intelligence Lab
+organization_type: university-lab
+country: KR
+headquarters: Seoul
+website: https://jaesik.info/lab
+ai_core_level: research_only
+categories:
+  - computer-vision
+  - generative-models
+  - 3d-perception
+  - world-models
+status: active
+description_ko: >-
+  서울대학교 컴퓨터공학부·인공지능 협동과정 박재식 교수가 이끄는 Visual & Geometric Intelligence Lab. 영상·3차원 생성, 기하 인식과 로봇 비전을 연구하며, 장시간 게임 이력을 학습하는 PokéWorld 모델·코드·기록을 공개했다.
+models:
+  - pokeworld
+products: []
+open_source_links:
+  - https://github.com/SNU-VGILab
+  - https://github.com/SNU-VGILab/pokeworld
+sources:
+  - type: official-website
+    url: https://jaesik.info/
+  - type: official-website
+    url: https://jaesik.info/lab
+  - type: github
+    url: https://github.com/SNU-VGILab/pokeworld
+last_verified: '2026-12-08'
+verification_status: official-source

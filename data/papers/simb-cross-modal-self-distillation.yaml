@@ -1,0 +1,17 @@
+title: "SIMB: Self-Improving Cross-Modal Distillation via a Mixture-of-Bridges without Forgetting"
+authors_org: "고려대학교 · KT Research · KAIST"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.02025'
+url: https://arxiv.org/abs/2612.02025
+abstract_ko: >-
+  동결된 모달리티 전문가 사이에 학습 가능한 연결 모듈을 두는 Mixture-of-Bridges와 교차 모달 자기증류를 제안한다. 기존 기능을 유지하면서 음성에서 이미지로의 생성처럼 짝지어진 데이터가 부족한 조합을 학습하고, 교사·학생 간 차이를 활용해 추가 표본을 선택한다.
+related_ids:
+  - kt
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.02025
+  - type: paper
+    url: https://arxiv.org/html/2612.02025v1
+last_verified: '2026-12-08'
+verification_status: official-source

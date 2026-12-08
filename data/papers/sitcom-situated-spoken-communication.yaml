@@ -1,0 +1,21 @@
+title: "SitCom: Scaling Egocentric Multi-Party Spoken Dialogue for Situated Communication Assistance"
+authors_org: "서울대학교 · KAIST · KRAFTON · Georgia Tech · NVIDIA"
+venue: "NeurIPS 2026"
+year: 2026
+arxiv_id: '2612.11378'
+url: https://arxiv.org/abs/2612.11378
+abstract_ko: >-
+  진행 중인 다자 음성 대화를 함께 듣는 사용자의 상황 기반 의사소통 지원을 연구한다. 약 1만 5,800시간 합성 자료와 144시간 실제 녹음을 통합한 SitCom, 사람 검증 질의응답 평가, 경량 기준 모델을 통해 화자·시간·방향을 포함한 전사와 대화 도중 질의응답을 평가한다.
+related_ids:
+  - snu-vision-learning-lab
+  - krafton-ai
+  - sitcom-syn
+  - sitcom-bench-data
+  - sitcom-bench
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.11378
+  - type: paper
+    url: https://arxiv.org/pdf/2612.11378
+last_verified: '2026-12-08'
+verification_status: official-source

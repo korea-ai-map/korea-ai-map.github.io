@@ -1,0 +1,17 @@
+title: "VM-VLA: Viewpoint-Robust Monocular Vision-Language-Action Model via Multi-View Representation Learning"
+authors_org: "KAIST · KIST · GIST 인공지능대학원"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.10381'
+url: https://arxiv.org/abs/2612.10381
+abstract_ko: >-
+  추론 때 단일 RGB 입력을 유지하면서 학습 중 여러 시점의 정보를 활용하는 VM-VLA를 제안한다. 3D 기반 새 시점 합성, 교차 시점 재구성, 상대 시점 조건화를 결합해 카메라 위치 변화에 대한 조작 정책의 강건성을 평가한다.
+related_ids:
+  - gist-aigs
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.10381
+  - type: paper
+    url: https://arxiv.org/html/2612.10381v1
+last_verified: '2026-12-08'
+verification_status: official-source

@@ -1,0 +1,19 @@
+title: "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky"
+authors_org: "KAIST AI · NAVER AI Lab · NAVER LABS · 서울대학교 AIIS"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.05086'
+url: https://arxiv.org/abs/2612.05086
+abstract_ko: >-
+  자연어 시나리오를 지형·건물 등 공간 정보에 근거한 제약과 카메라 경로로 바꾸는 Seoul World Model 2를 제안한다. 지상·항공 영상을 공동 학습하고 참조 이미지 편집과 세계 모델 생성을 연결해 실제 도시의 가상 상황을 적절한 위치와 고도에서 시뮬레이션한다.
+related_ids:
+  - kaist
+  - naver
+  - snu-aiis
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.05086
+  - type: paper
+    url: https://arxiv.org/html/2612.05086v1
+last_verified: '2026-12-08'
+verification_status: official-source

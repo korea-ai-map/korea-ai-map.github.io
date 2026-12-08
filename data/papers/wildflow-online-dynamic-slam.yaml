@@ -1,0 +1,16 @@
+title: "WildFlow: Monocular Dynamic SLAM via Online Flow Residual Learning"
+authors_org: "서울대학교"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.03881'
+url: https://arxiv.org/abs/2612.03881
+abstract_ko: >-
+  단안 RGB 영상의 광학 흐름과 강체 흐름 사이 잔차를 이용해 픽셀별 불확실성을 온라인 학습하는 동적 SLAM을 제안한다. 여러 키프레임의 움직임 증거를 사전학습 시각 특징으로 연결하고 번들 조정에서 동적 물체의 영향을 낮춘다.
+related_ids: []
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.03881
+  - type: paper
+    url: https://arxiv.org/html/2612.03881v1
+last_verified: '2026-12-08'
+verification_status: official-source

@@ -1,0 +1,18 @@
+title: "WAMderer: Spatially Grounded World-Action Model for Coherent Traversals"
+authors_org: "KAIST AI · NAVER LABS"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.04359'
+url: https://arxiv.org/abs/2612.04359
+abstract_ko: >-
+  희소한 1인칭 관측과 목표 이미지에서 카메라 경로와 영상을 함께 예측하는 WAMderer를 제안한다. 카메라 광선 토큰, 공유 시공간 위치 표현, 보조 깊이 예측과 기하 일관성 손실을 통해 이동 궤적과 생성 영상의 시점 변화를 정렬한다.
+related_ids:
+  - kaist
+  - naver
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.04359
+  - type: paper
+    url: https://arxiv.org/html/2612.04359v1
+last_verified: '2026-12-08'
+verification_status: official-source

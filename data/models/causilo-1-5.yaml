@@ -1,0 +1,55 @@
+name: Causilo 1.5
+organization_id: nums-ai
+model_family: Causilo
+release_date: '2026-11-25'
+status: active
+modalities:
+  - structured-data
+tasks:
+  - tabular-classification
+  - tabular-regression
+  - in-context-learning
+parameter_count:
+  # 공개 계열은 분류기 275M과 회귀기 277M으로 구성되며 서로 다른 모델의 수를 합산하지 않는다.
+  value: null
+  disclosure: undisclosed
+context_length:
+  # 표의 문맥 행 수를 텍스트 토큰 길이로 환산하지 않는다.
+  value: null
+  confidence: not-applicable
+availability:
+  # 공식 호스팅 API는 대기 신청 단계이다. scikit-learn Python API와 구분한다.
+  api: false
+  weights: true
+  demo: false
+license:
+  name: Nums AI Model License
+  commercial_use: restricted
+deployment:
+  cloud: true
+  on_premise: true
+languages: []
+base_model: from-scratch
+# 서울 소재 Nums AI가 합성 표로 사전학습한 자체 표 기반 모델이다.
+# 분류기·회귀기는 각각 약 8,200만 개의 합성 표를 학습하며, 셀·행 요약 간 반복 교환으로
+# 열 순서 불변성을 유지하고 별도 과제 파인튜닝 없이 문맥 행을 바탕으로 예측한다.
+# Light는 같은 가중치의 앙상블 수를 줄인 추론 설정이므로 별도 모델로 등재하지 않는다.
+# 추론 코드는 Apache-2.0이나 가중치는 별도 Nums AI Model License를 적용한다.
+# 상업·운영 사용과 호스팅/API 제공은 유료 여부와 관계없이 별도 라이선스가 필요하다.
+links:
+  official: https://nums.world/blog/causilo-1-5/
+  model_card: https://huggingface.co/nums-ai/causilo-1.5
+  huggingface: https://huggingface.co/nums-ai/causilo-1.5
+  github: https://github.com/nums-ai/causilo
+  paper: https://arxiv.org/abs/2612.08668
+sources:
+  - type: official-blog
+    url: https://nums.world/blog/causilo-1-5/
+  - type: model-card
+    url: https://huggingface.co/nums-ai/causilo-1.5
+  - type: official-docs
+    url: https://huggingface.co/nums-ai/causilo-1.5/blob/main/LICENSE
+  - type: paper
+    url: https://arxiv.org/abs/2612.08668
+last_verified: '2026-12-08'
+verification_status: verified

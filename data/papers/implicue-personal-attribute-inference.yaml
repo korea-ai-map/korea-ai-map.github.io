@@ -1,0 +1,16 @@
+title: "ImpliCue: A Benchmark for Implicit Personal Attribute Inference from Conversational Cues"
+authors_org: "숭실대학교"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.04019'
+url: https://arxiv.org/abs/2612.04019
+abstract_ko: >-
+  명시적 공개 없이 대화 단서로 개인 속성을 추론하는 개인정보 위험을 평가하는 ImpliCue를 제안한다. 합성 프로필 700개와 대화 1,036개에 정답·추론 가능한 값·근거 구간·근거 강도를 연결해 속성 예측의 정확성과 증거의 충분성을 구분한다.
+related_ids: []
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.04019
+  - type: paper
+    url: https://arxiv.org/html/2612.04019v1
+last_verified: '2026-12-08'
+verification_status: official-source

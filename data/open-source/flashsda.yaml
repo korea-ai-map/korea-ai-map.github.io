@@ -1,0 +1,17 @@
+name: "FlashSDA"
+organization_id: upstage
+repo_type: inference-tool
+url: https://github.com/UpstageAI/FlashSDA
+description_ko: >-
+  업스테이지의 Solar Delta Attention을 위한 TileLang GPU 커널. NVIDIA SM100 계열에서 학습·프리필의 융합 순전파·역전파와 성능 비교를 제공한다. 공개 버전에는 디코딩 커널과 논문에서 설명한 vLLM·SGLang 플러그인이 포함되지 않는다.
+language: Python
+license: "MIT"
+sources:
+  - type: github
+    url: https://github.com/UpstageAI/FlashSDA
+  - type: github
+    url: https://raw.githubusercontent.com/UpstageAI/FlashSDA/main/LICENSE
+  - type: paper
+    url: https://arxiv.org/abs/2612.08728
+last_verified: '2026-12-08'
+verification_status: verified

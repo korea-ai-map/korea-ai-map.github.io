@@ -16,10 +16,11 @@ products: []
 open_source_links:
   - https://github.com/haven-jeon/PyKoSpacing
   - https://huggingface.co/gogamza
+  - https://github.com/haven-jeon/kotag-guard
 sources:
   - type: github
     url: https://github.com/haven-jeon
   - type: huggingface
     url: https://huggingface.co/gogamza
-last_verified: '2026-11-23'
+last_verified: '2026-12-08'
 verification_status: official-source

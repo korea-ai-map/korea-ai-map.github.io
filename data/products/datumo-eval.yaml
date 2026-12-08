@@ -1,0 +1,35 @@
+name_ko: 다투모 이밸
+name_en: Datumo Eval
+organization_id: selectstar
+description_ko: >-
+  셀렉트스타의 LLM·AI 에이전트 평가 플랫폼으로, 평가 기준과 데이터·채점 지표를 구성해 모델 및 서비스 응답을 반복 평가하고 결과를 분석한다.
+  시뮬레이션·레드팀·운영 관측 기능도 제공한다. 2026년 11월 공개한 리더보드와 연계해 K-HLE·KLEAR·K-SAFER·FinRED로
+  공개 API 모델을 평가하고 세부 분류별 결과와 응답을 확인할 수 있으며, 외부에 공개할 수 없는 모델은 온프레미스 평가를 지원한다.
+  평가용 모델을 등록하거나 플랫폼에서 제공하는 생성·판정 모델을 이용할 수 있다. 각 모델의 기반 구조와 가중치 소유 관계는 공개 설명만으로 확정하지 않는다.
+categories:
+  - ai-evaluation
+  - agent-evaluation
+  - ai-safety
+target_users:
+  - enterprise
+  - developer
+  - researcher
+delivery_type:
+  - saas
+  - on-premise
+models_used: []
+model_ownership: unknown
+pricing_public: true
+status: active
+website: https://platform.datumo.com/
+sources:
+  - type: official-docs
+    url: https://docs.datumo.com/en/docs/evaluation/core-concept
+  - type: official-website
+    url: https://selectstar.ai/leaderboard/
+  - type: official-blog
+    url: https://selectstar.ai/blog/insight/selectstar-ai-leaderboard/
+  - type: official-website
+    url: https://selectstar.ai/pricing/
+last_verified: '2026-12-08'
+verification_status: official-source

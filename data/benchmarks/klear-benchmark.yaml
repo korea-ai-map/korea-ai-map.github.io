@@ -1,0 +1,17 @@
+name: KLEAR
+organization_id: selectstar
+category: korean-understanding
+description_ko: >-
+  셀렉트스타와 연세대 ML3 Lab의 지식 적용 평가. CLIcK·KMMLU-Pro·KMMLU-Redux에서
+  지식 요구를 유지하고 적용 판단을 강화한 287문항을 검증했다.
+  같은 문항에 정보 제공 조건을 세 가지로 바꿔 지식 부족과 적용 오류를 분석한다.
+  공개 리더보드의 결과·예시와 Datumo Eval의 평가 서비스를 제공하며,
+  전체 문항 파일의 독립 배포나 재사용 라이선스는 확인되지 않았다.
+url: https://selectstar.ai/leaderboard/
+sources:
+  - type: official-website
+    url: https://selectstar.ai/leaderboard/
+  - type: paper
+    url: https://arxiv.org/abs/2611.09223
+last_verified: '2026-12-08'
+verification_status: official-source

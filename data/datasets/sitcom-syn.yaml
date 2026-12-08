@@ -1,0 +1,23 @@
+name: SitCom-Syn
+organization_id: snu-vision-learning-lab
+category: speech
+description_ko: >-
+  서울대학교·KAIST·KRAFTON 등이 참여한 SitCom 연구의 영어 다자 대화 합성 음향 데이터다. 27,000개 공간 렌더링 설정의 인덱스와
+  참여자 위치별로 들리는 양이 음향을 Parquet로 공개하며, 원래 대화 단계의 경계를 유지한다.
+  train·validation·test 구성이 있고 script_id로 별도 SitCom-MPSD 대본과 연결할 수 있다.
+  SitCom 저자의 기여분은 연구 모델 학습·평가를 포함한 연구 목적만 허용하며 상업 제품·서비스 이용은 허용하지 않는다.
+  합성 음성의 참조 자료와 배경 음향 등 원천 자산의 별도 이용 조건·출처 표시는 계속 적용된다.
+languages: [en]
+license: SitCom Research Use Terms; upstream terms apply
+url: https://huggingface.co/datasets/yhytoto12/SitCom-Syn
+sources:
+  - type: huggingface
+    url: https://huggingface.co/datasets/yhytoto12/SitCom-Syn
+  - type: huggingface
+    url: https://huggingface.co/datasets/yhytoto12/SitCom-Syn/raw/main/LICENSE.md
+  - type: huggingface
+    url: https://huggingface.co/datasets/yhytoto12/SitCom-Syn/raw/main/SOURCE_CREDITS.md
+  - type: official-website
+    url: https://hs-yn.github.io/SitCom/
+last_verified: '2026-12-08'
+verification_status: official-source

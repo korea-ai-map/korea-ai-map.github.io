@@ -1,0 +1,17 @@
+title: "PONIX: Pseudo-Task-Free Continual Adaptation of Vision-Language-Action Models"
+authors_org: "POSTECH 컴퓨터공학과·인공지능대학원"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.01467'
+url: https://arxiv.org/abs/2612.01467
+abstract_ko: >-
+  작업 식별자와 경계가 없지만 배치 안에서는 같은 작업이 이어지는 로봇 시연 스트림을 다루는 PONIX를 제안한다. 사전학습 VLA 표현의 분산을 고려한 전문가 선택과 확장을 통해 과거 시연을 저장하지 않고 새 작업 학습과 재등장 작업 인식을 수행한다.
+related_ids:
+  - postech-gsai
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.01467
+  - type: paper
+    url: https://arxiv.org/html/2612.01467v1
+last_verified: '2026-12-08'
+verification_status: official-source

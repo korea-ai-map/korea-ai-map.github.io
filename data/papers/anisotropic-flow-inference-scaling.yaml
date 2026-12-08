@@ -1,0 +1,16 @@
+title: "Anisotropic Stochasticity for Inference-Time Scaling of Flow Models"
+authors_org: "KAIST"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.01677'
+url: https://arxiv.org/abs/2612.01677
+abstract_ko: >-
+  흐름 모델의 추론 시 보상 최적화에서 모든 방향에 동일한 잡음을 넣는 대신 최종 생성물을 더 크게 바꾸는 방향에 잡음을 집중하는 방법을 제안한다. 원래 주변분포를 보존하는 드리프트 보정과 함께 텍스트 기반 이미지 생성 및 오프라인 강화학습의 보상·계산량 균형을 분석한다.
+related_ids: []
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.01677
+  - type: paper
+    url: https://arxiv.org/html/2612.01677v1
+last_verified: '2026-12-08'
+verification_status: official-source

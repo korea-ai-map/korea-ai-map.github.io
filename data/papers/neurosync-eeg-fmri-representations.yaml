@@ -1,0 +1,16 @@
+title: "NeuroSync-Bench: A Leakage-Aware Benchmark for Simultaneous EEG-fMRI Representation Learning"
+authors_org: "연세대학교 의과대학·디지털헬스케어연구소 · 고려대학교 컴퓨터학과"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.10634'
+url: https://arxiv.org/abs/2612.10634
+abstract_ko: >-
+  동시 EEG-fMRI의 시간적 대응을 학습하는 능력과 기록 식별·느린 상태·잡음에 의존하는 편법을 구분하는 NeuroSync-Bench를 제안한다. 공개 자료를 정규화하는 파이프라인과 피험자 분리·동일 기록 내 검색·교란 통제를 결합한 평가 절차를 제시한다.
+related_ids: []
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.10634
+  - type: paper
+    url: https://arxiv.org/html/2612.10634v1
+last_verified: '2026-12-08'
+verification_status: official-source

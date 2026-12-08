@@ -1,0 +1,14 @@
+name: "FinRED Generation Pipeline"
+organization_id: selectstar
+repo_type: eval-tool
+url: https://github.com/selectstar-ai/FinRED-paper
+description_ko: >-
+  DATUMO INC.와 금융보안원 등이 개발한 금융 LLM 레드팀 벤치마크의 생성 파이프라인. 금융 문서 기반 위협 시나리오·시드 프롬프트 생성, 위협 스키마와 전문가 검증·평가 기준 문서를 제공한다. 공개 저장소에서 별도 코드 라이선스는 확인되지 않으며 데이터 접근 조건과 구분해야 한다.
+language: Python
+sources:
+  - type: github
+    url: https://github.com/selectstar-ai/FinRED-paper
+  - type: paper
+    url: https://arxiv.org/abs/2606.19887
+last_verified: '2026-12-08'
+verification_status: verified

@@ -1,7 +1,10 @@
 name_ko: 솔라 LLM API
 name_en: Solar LLM API
 organization_id: upstage
-description_ko: 업스테이지의 자체 대규모언어모델 Solar를 API로 제공하는 채팅 서비스로, 챗봇 등 생성형 AI 애플리케이션을 구축할 수 있다. Solar는 MoE(전문가 혼합) 구조의 대규모언어모델이다.
+description_ko: >-
+  업스테이지의 자체 언어모델 Solar를 OpenAI 호환 API로 제공해 대화·추론·도구 호출 등 생성형 AI 애플리케이션을 구축하는 서비스다.
+  2026년 12월 3일 Solar Mini 4.5 정식판이 추가됐으며, Mini 4.5 Preview와 solar-mini-4 별칭 호출도 정식판으로 연결된다.
+  기존 Mini 4는 고정 버전 solar-mini-4-260922를 지정하면 12월 30일 종료 전까지 사용할 수 있다.
 categories:
   - enterprise-ai
   - content-generation
@@ -10,13 +13,19 @@ target_users:
   - enterprise
 delivery_type:
   - api
-models_used: []
+models_used:
+  - solar-pro-4
+  - solar-mini-4-5
 model_ownership: own-model
-pricing_public: false
+pricing_public: true
 status: active
-website: https://console.upstage.ai/docs/capabilities/chat
+website: https://console.upstage.ai/docs/capabilities/generate/chat
 sources:
   - type: official-website
-    url: https://console.upstage.ai/docs/capabilities/chat
-last_verified: '2026-07-22'
+    url: https://console.upstage.ai/docs/capabilities/generate/chat
+  - type: official-docs
+    url: https://console.upstage.ai/docs/resources/changelog
+  - type: official-website
+    url: https://www.upstage.ai/pricing/api
+last_verified: '2026-12-08'
 verification_status: official-source

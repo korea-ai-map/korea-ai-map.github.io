@@ -1,0 +1,17 @@
+name: "GPL / CUASense Tools"
+organization_id: kaist-alinlab
+repo_type: eval-tool
+url: https://github.com/yanghyeonseo/GPL
+description_ko: >-
+  KAIST·서울대 연구진의 Grounded Policy Learning 자료 처리와 CUASense 평가 도구. 반사실 화면·설명 쌍과 화면 민감도 평가를 위한 에이전트 연동·행동 파싱 코드를 제공한다. MIT 코드는 이 저장소에 한정되며 외부 에이전트와 데이터의 이용 조건은 별도다.
+language: Python
+license: "MIT (code); downloaded agents and datasets have separate terms"
+sources:
+  - type: github
+    url: https://github.com/yanghyeonseo/GPL
+  - type: github
+    url: https://raw.githubusercontent.com/yanghyeonseo/GPL/main/LICENSE
+  - type: paper
+    url: https://arxiv.org/abs/2612.04357
+last_verified: '2026-12-08'
+verification_status: verified

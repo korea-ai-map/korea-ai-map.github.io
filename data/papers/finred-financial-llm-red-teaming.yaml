@@ -1,0 +1,22 @@
+title: "FinRED: An Expert-Guided Benchmark Generation and Evaluation Framework for Financial LLM Red-Teaming"
+authors_org: "DATUMO INC. · KAIST · 금융보안원(FSI)"
+venue: "IEEE ICDM 2026"
+year: 2026
+arxiv_id: '2606.19887'
+url: https://arxiv.org/abs/2606.19887
+abstract_ko: >-
+  금융 전문가가 정의한 위험 분류와 실제 금융 문서를 결합해 금융 LLM의 위험 행동을 평가하는 FinRED를 제안한다. 위협 시나리오·시드 프롬프트 생성과 금융 특화 평가 기준을 연결하고 전문가 검증으로 현실성과 판단의 정합성을 점검한다. 2026년 6월 최초 공개 후 IEEE ICDM 2026으로 안내된다.
+related_ids:
+  - selectstar
+  - finred-benchmark
+  - finred-dataset
+  - finred-generation
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2606.19887
+  - type: paper
+    url: https://arxiv.org/html/2606.19887v1
+  - type: github
+    url: https://github.com/selectstar-ai/FinRED-paper
+last_verified: '2026-12-08'
+verification_status: verified

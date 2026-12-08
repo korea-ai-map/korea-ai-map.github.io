@@ -1,0 +1,16 @@
+title: "OTTER: One-Step Teacher-Free Image Restoration via Nonparametric Score Distillation"
+authors_org: "중앙대학교 CMLab · University of California, Los Angeles"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2611.40957'
+url: https://arxiv.org/abs/2611.40957
+abstract_ko: >-
+  저품질·고품질 영상 쌍 내부의 반복 구조를 대리 표본으로 활용하는 비모수 점수 증류 OTTER를 제안한다. 별도 교사 모델이나 보조 신경망 없이 고주파 잔차의 인력·반발력과 재구성 손실을 결합해 단일 단계 초해상도 및 영상 복원을 학습한다.
+related_ids: []
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2611.40957
+  - type: paper
+    url: https://arxiv.org/pdf/2611.40957
+last_verified: '2026-12-08'
+verification_status: official-source

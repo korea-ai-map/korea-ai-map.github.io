@@ -1,12 +1,20 @@
 name: KoEVD
 organization_id: keti
 category: safety
-description_ko: 한국어 대화형 AI의 유해성·안전 응답·전략·도구 행동을 단계별로 평가하는 KETI 안전성 벤치마크.
+description_ko: >-
+  한국어 대화형 AI의 유해성·안전 응답·전략·도구 행동을 단계별로 평가하는 KETI 안전성 벤치마크다.
+  별도 KoEVD-Compact는 입력 위험 판단 200건, 안전 응답 선택 100건, 가장 유해한 응답 선택 100건과 선택적 모의 도구 진단 200건을 제공한다.
+  주 과업은 Macro F1 또는 정답률을 각각 보고하며 도구 과업은 진단 지표로 구분한다. 과업 간 원발화가 겹칠 수 있고 기존 6개 모델 응답을 이용해 선정한 부분집합으로,
+  원본의 공식 순위 평가를 대체하지 않는다. 2026년 12월 솔트룩스가 동일 이용 조건으로 Compact 데이터를 재배포했으며 점수를 실제 배포 안전성의 증명으로 제시할 수 없다.
 url: https://huggingface.co/datasets/KETI-NLP/KoEVD
 sources:
   - type: huggingface
     url: https://huggingface.co/datasets/KETI-NLP/KoEVD
   - type: github
     url: https://github.com/KETI-NLP/KoEVD
-last_verified: '2026-09-18'
+  - type: huggingface
+    url: https://huggingface.co/datasets/KETI-NLP/KoEVD-Compact
+  - type: huggingface
+    url: https://huggingface.co/datasets/saltlux/EthicsAI-KoEVD-Compact
+last_verified: '2026-12-08'
 verification_status: verified

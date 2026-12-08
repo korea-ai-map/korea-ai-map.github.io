@@ -1,0 +1,16 @@
+title: "EgoSPARK: Do Video Models Find the Right Evidence for Egocentric Causal Question Answering?"
+authors_org: "고려대학교 인공지능학과 · 통계학과"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2611.40737'
+url: https://arxiv.org/abs/2611.40737
+abstract_ko: >-
+  1인칭 영상 질의응답에서 핵심 사건, 손·도구·대상의 역할과 연결, 사건 간 인과 의존성을 함께 평가하는 EgoSPARK를 제안한다. 13개 원천 데이터에서 구성한 약 2만 9,800개 질문을 바탕으로 정답을 맞혀도 시각적 인과 근거를 제대로 복원하지 못하는 실패를 분석한다.
+related_ids: []
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2611.40737
+  - type: paper
+    url: https://arxiv.org/html/2611.40737v1
+last_verified: '2026-12-08'
+verification_status: official-source

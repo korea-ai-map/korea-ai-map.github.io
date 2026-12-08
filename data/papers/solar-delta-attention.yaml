@@ -1,0 +1,20 @@
+title: "Solar Delta Attention: Channel-Grouped Decay Gates for Chunkwise Delta-Rule Linear Attention"
+authors_org: "Upstage Pretraining Team"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.08728'
+url: https://arxiv.org/abs/2612.08728
+abstract_ko: >-
+  키 채널 그룹별 감쇠 게이트를 사용하는 Solar Delta Attention을 제안한다. 채널별 감쇠의 표현력과 행렬곱 기반 계산의 효율 사이를 조절하며, 공개 데이터 학습 비교와 Blackwell용 FlashSDA 커널에서 학습 손실·속도 차이를 측정한다.
+related_ids:
+  - upstage
+  - flashsda
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.08728
+  - type: paper
+    url: https://arxiv.org/pdf/2612.08728
+  - type: github
+    url: https://github.com/UpstageAI/FlashSDA
+last_verified: '2026-12-08'
+verification_status: verified

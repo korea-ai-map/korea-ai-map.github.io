@@ -1,0 +1,17 @@
+title: "Mitigating Knowledge Conflicts in Retrieval-Augmented Generation via Inference-Time Representation Editing"
+authors_org: "고려대학교 컴퓨터학과 · 건국대학교"
+venue: "NeurIPS 2026"
+year: 2026
+arxiv_id: '2612.01132'
+url: https://arxiv.org/abs/2612.01132
+abstract_ko: >-
+  검색 문서와 모델 내부 지식의 충돌이 잡음 문서와 함께 나타날 때의 RAG 오류를 줄이는 CARE를 제안한다. 근거에 부합하는 생성과 충돌 오류 생성의 중간 표현에서 편집 방향을 학습해 추론 시 적용하고 여러 질의응답 설정에서 평가한다.
+related_ids:
+  - korea-university-nlpai-lab
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.01132
+  - type: paper
+    url: https://arxiv.org/html/2612.01132v1
+last_verified: '2026-12-08'
+verification_status: official-source

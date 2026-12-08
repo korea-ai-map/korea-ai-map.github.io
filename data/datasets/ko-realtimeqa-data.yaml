@@ -1,0 +1,19 @@
+name: Ko-RealtimeQA 월별 데이터
+organization_id: upstage
+category: qa
+description_ko: >-
+  업스테이지가 정책브리핑 뉴스에서 구성한 한국어 최신성 질의응답 자료.
+  검증 시점에 2026년 6~11월 회차를 배포하며 질문·출처 원문·고정된 검색 결과를 구분한다.
+  최신 11월판은 230문항으로 정답만 보류하고, 앞선 회차는 정답까지 공개한다.
+  문항은 자동 생성·검증하며 생성 파이프라인은 미공개다. QA·원문은 CC BY 4.0이나
+  제3자 권리는 유지되고, 검색 결과 동결본은 비상업 연구용으로 별도 재배포가 금지된다.
+languages: [ko]
+license: CC-BY-4.0 (QA·원문); research-use-only (검색 동결본)
+url: https://github.com/UpstageAI/Ko-RealtimeQA/tree/main/release
+sources:
+  - type: github
+    url: https://github.com/UpstageAI/Ko-RealtimeQA
+  - type: github
+    url: https://github.com/UpstageAI/Ko-RealtimeQA/blob/main/release/2026-11/manifest.json
+last_verified: '2026-12-08'
+verification_status: official-source

@@ -1,0 +1,19 @@
+title: "DemoShift-Bench: Are In-Context Learning Robot Policies Ready Beyond Curated Demonstrations?"
+authors_org: "서강대학교 · Johns Hopkins University · Georgia Institute of Technology · University of Washington · Stanford University"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.08887'
+url: https://arxiv.org/abs/2612.08887
+abstract_ko: >-
+  일상적인 사람 시연 영상과 실제 실행 조건이 달라질 때 로봇 정책의 적응을 평가하는 DemoShift-Bench를 제안한다. 시점·속도·방해 요소·추가 제약·영상과 텍스트의 충돌을 통제한다. 서강대 제1저자와 공동교신이 참여하며 제1저자의 Johns Hopkins 연구방문 중 수행된 공동연구다.
+related_ids:
+  - demoshift-eval
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.08887
+  - type: paper
+    url: https://arxiv.org/pdf/2612.08887
+  - type: github
+    url: https://github.com/MYMY-young/DemoShift-Bench
+last_verified: '2026-12-08'
+verification_status: verified

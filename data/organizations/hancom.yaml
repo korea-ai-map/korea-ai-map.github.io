@@ -1,0 +1,26 @@
+name_ko: 한컴
+name_en: Hancom
+organization_type: corporate
+country: KR
+headquarters: 경기도 성남시
+website: https://www.hancom.com/
+ai_core_level: ai_infrastructure
+categories:
+  - document-ai
+  - agent-platform
+  - enterprise-ai
+status: active
+description_ko: >-
+  국내 문서 소프트웨어 기업으로, 문서 구조화와 기업 시스템 연동 기술을 바탕으로 AI 에이전트 운영 플랫폼을 개발한다.
+  한컴 에이전틱 OS에서 여러 에이전트의 실행 조율, 권한 관리, 감사 추적 및 온프레미스 운영 기능을 제공한다.
+models: []
+products:
+  - hancom-agentic-os
+open_source_links: []
+sources:
+  - type: official-website
+    url: https://www.hancom.com/ai/aiOrchestrator/sovereignAgenticOS
+  - type: official-website
+    url: https://ai.hancom.com/ko/agentic-os
+last_verified: '2026-12-08'
+verification_status: official-source

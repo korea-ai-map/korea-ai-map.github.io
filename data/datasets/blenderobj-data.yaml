@@ -1,0 +1,20 @@
+name: BlenderObj
+category: multimodal
+description_ko: >-
+  KAIST 주도 GeoDYN 연구에서 만든 동적 시점·시간 제어 영상 평가 데이터.
+  합성 장면 50개를 두 카메라 경로와 여러 시간 패턴으로 렌더링해 평가 사례 700개를 제공한다.
+  영상·깊이·카메라 자세·마스크·메타데이터를 배포하며 원본 3D 메시·텍스처는 포함하지 않는다.
+  논문 평가는 시점과 시간을 함께 바꾸는 600개를 사용했고 시점만 바꾸는 100개는 추가 공개분이다.
+  14개 실내 배경과 Google Scanned Objects를 이용했으며 Game room 배경의 3개 장면은 별도 CC BY-SA 조건을 적용한다.
+languages: [en]
+license: CC-BY-4.0; scene_000015·000029·000041은 CC BY-SA
+url: https://huggingface.co/datasets/HugMinjun/BlenderObj
+sources:
+  - type: huggingface
+    url: https://huggingface.co/datasets/HugMinjun/BlenderObj
+  - type: official-website
+    url: https://minjunkang.github.io/GeoDYN/
+  - type: paper
+    url: https://arxiv.org/abs/2612.03356
+last_verified: '2026-12-08'
+verification_status: official-source

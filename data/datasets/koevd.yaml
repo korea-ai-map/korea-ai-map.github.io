@@ -6,6 +6,8 @@ description_ko: >-
   발화 위험·응답 선택·유해성·전략·도구 행동의 5단계 평가를 제공한다.
   별도 KoEVD-Compact는 기존 모델 응답으로 선정한 주 과업 400건과 선택적 도구 진단 200건이며,
   원본 공식 평가 분할을 대체하지 않고 과업 간 원발화도 겹칠 수 있다.
+  2026년 12월 솔트룩스는 Compact의 입력·정답·검토 자료를 별도 공개 저장소로 재배포했다.
+  이 재배포본은 채점 코드 없이 데이터를 제공하며 동일한 연구·평가용 이용 조건을 유지한다.
 languages: [ko]
 license: KoEVD Dataset Research Use Terms v1.0
 url: https://huggingface.co/datasets/KETI-NLP/KoEVD
@@ -16,7 +18,9 @@ sources:
     url: https://github.com/KETI-NLP/KoEVD
   - type: huggingface
     url: https://huggingface.co/datasets/KETI-NLP/KoEVD-Compact
+  - type: huggingface
+    url: https://huggingface.co/datasets/saltlux/EthicsAI-KoEVD-Compact
   - type: official-website
     url: https://keti.re.kr/dept/press.php?at=view&idx=148421
-last_verified: '2026-11-06'
+last_verified: '2026-12-08'
 verification_status: verified
