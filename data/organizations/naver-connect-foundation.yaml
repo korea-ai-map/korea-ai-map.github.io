@@ -1,0 +1,28 @@
+name_ko: 네이버 커넥트재단
+name_en: NAVER Connect Foundation
+organization_type: non-profit
+country: KR
+headquarters: 경기도 성남시
+website: https://www.connect.or.kr/
+ai_core_level: research_only
+categories:
+  - ai-education
+  - robotics
+  - training-data
+status: active
+description_ko: >-
+  AI·소프트웨어 교육을 제공하는 국내 비영리 재단. 고등학생 대상 NAVER Connect Robotics Cup을 운영하며
+  로봇 보행 강화학습의 보상 설계·평가 기록과 한국어 Isaac Sim 튜터 학습 자료를 공개한다.
+models: []
+products: []
+open_source_links:
+  - https://huggingface.co/naver-connect
+sources:
+  - type: official-website
+    url: https://www.connect.or.kr/
+  - type: official-website
+    url: https://robotics.connect.or.kr/info
+  - type: huggingface
+    url: https://huggingface.co/naver-connect
+last_verified: '2026-12-13'
+verification_status: official-source

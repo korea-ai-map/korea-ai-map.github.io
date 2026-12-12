@@ -37,6 +37,7 @@ models:
   - kogpt-6b
   - kanana-2-audio-encoder-mediumplus
   - kanana-2-audio-encoder-tiny
+  - kanana-2-o-1-3b
 products:
   - kakao-kanana
   - kakao-ai-agent-marketplace
@@ -48,5 +49,5 @@ sources:
     url: https://huggingface.co/kakaocorp
   - type: model-card
     url: https://huggingface.co/kakaocorp/kanana-1.5-8b-instruct-2505
-last_verified: '2026-12-08'
+last_verified: '2026-12-13'
 verification_status: verified

@@ -1,0 +1,18 @@
+title: "Agentic Progress Estimation for Robotic Tasks"
+authors_org: "KAIST · 아주대학교 · RLWRLD"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.13848'
+url: https://arxiv.org/abs/2612.13848
+abstract_ko: >-
+  그리퍼 움직임·객체 상태·물리 접촉을 각각 관찰하는 VLM 에이전트를 결합해 로봇 작업의 진행과 실패를 진단한다. 단일 진행률 대신 실패 시점·종류·재진입 위치를 추정하고, 실행 복구와 시연 구간 선별에 활용한다.
+related_ids: ["kaist-alinlab","rlwrld"]
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.13848
+  - type: paper
+    url: https://arxiv.org/html/2612.13848v1
+  - type: official-website
+    url: https://mlnha.github.io/agentic-progress-estimation/
+last_verified: '2026-12-13'
+verification_status: official-source

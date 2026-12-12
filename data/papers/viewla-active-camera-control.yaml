@@ -1,0 +1,16 @@
+title: "ViewLA: Recovering Frozen VLA Performance through Active Camera Control"
+authors_org: "서울대학교 · 홍익대학교 · Carnegie Mellon University"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.14488'
+url: https://arxiv.org/abs/2612.14488
+abstract_ko: >-
+  배포 시 카메라 방향과 초점거리가 바뀌어 생기는 VLA 성능 저하를 능동 카메라 제어로 보정한다. 로봇을 기하 기준으로 삼아 학습 시점에 관측을 정렬하며, 정책을 고정한 채 작업 전·실행 중 회전과 줌을 조절한다.
+related_ids: []
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.14488
+  - type: paper
+    url: https://arxiv.org/html/2612.14488v1
+last_verified: '2026-12-13'
+verification_status: official-source

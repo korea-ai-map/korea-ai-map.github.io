@@ -1,0 +1,14 @@
+name: "SMDC"
+repo_type: github-repo
+url: https://github.com/komjii2/SMDC-AAAI27
+description_ko: >-
+  동결된 시각언어 임베딩을 구면상의 의미 방향과 모달리티 편향으로 분해하는 SMDC 구현. 분해 모듈, 손실 함수, 학습 실행과 검색·분류 평가 코드를 공개한다. 저장소에 명시적 라이선스는 확인되지 않았다.
+language: "Python"
+license: "Not specified"
+sources:
+  - type: github
+    url: https://github.com/komjii2/SMDC-AAAI27
+  - type: paper
+    url: https://arxiv.org/abs/2612.16796
+last_verified: '2026-12-13'
+verification_status: verified

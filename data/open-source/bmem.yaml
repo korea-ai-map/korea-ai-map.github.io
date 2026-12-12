@@ -1,0 +1,16 @@
+name: "B-MEM"
+repo_type: framework
+url: https://github.com/kms0805/B-Mem
+description_ko: >-
+  검색한 절차 지식을 환경에 대한 자연어 믿음 상태에 맞춰 평가·적응하는 에이전트 메모리 구현. 기술 저장소·검색·실행 안내와 다중 턴 강화학습 및 평가 스크립트를 제공한다.
+language: "Python"
+license: "Apache-2.0"
+sources:
+  - type: github
+    url: https://github.com/kms0805/B-Mem
+  - type: github
+    url: https://raw.githubusercontent.com/kms0805/B-Mem/main/LICENSE
+  - type: paper
+    url: https://arxiv.org/abs/2612.16400
+last_verified: '2026-12-13'
+verification_status: verified

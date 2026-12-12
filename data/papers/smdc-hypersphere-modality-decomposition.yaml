@@ -1,0 +1,18 @@
+title: "Hypersphere-Aware Modality Decomposition in Vision-Language Joint Embedding Space"
+authors_org: "한양대학교 · AIWORLD · KAIST"
+venue: "AAAI 2027 (accepted; arXiv 2026)"
+year: 2026
+arxiv_id: '2612.16796'
+url: https://arxiv.org/abs/2612.16796
+abstract_ko: >-
+  시각언어 임베딩을 의미 방향과 샘플별 모달리티 편향으로 분해하는 SMDC를 제안한다. 단위 구면의 접공간에서 여러 작은 갱신을 합성해 기하 왜곡을 줄이고, 동결된 인코더의 검색·분류·캡셔닝 전이를 평가한다.
+related_ids: ["smdc"]
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.16796
+  - type: paper
+    url: https://arxiv.org/html/2612.16796v1
+  - type: github
+    url: https://github.com/komjii2/SMDC-AAAI27
+last_verified: '2026-12-13'
+verification_status: verified

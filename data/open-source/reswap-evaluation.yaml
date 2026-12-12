@@ -1,0 +1,20 @@
+name: "ReSwap evaluation package"
+repo_type: eval-tool
+url: https://huggingface.co/datasets/sihyuun/ReSwap/tree/main/reswap
+description_ko: >-
+  요청만 바꾼 이미지 편집 쌍으로 평가기의 판정을 검사하는 ReSwap 실행 패키지. 평가기 어댑터, 점수 수집, 통계 분석과 점수표 재현을 제공한다. 코드는 Apache-2.0이며 함께 배포되는 이미지·생성 결과에는 자료별로 다른 조건이 적용되고, 일부 전체 실험 자료는 재배포되지 않는다.
+language: Python
+license: "Apache-2.0 (code); mixed data and model-output terms"
+sources:
+  - type: huggingface
+    url: https://huggingface.co/datasets/sihyuun/ReSwap/tree/main/reswap
+  - type: huggingface
+    url: https://huggingface.co/datasets/sihyuun/ReSwap/raw/main/reswap/README.md
+  - type: huggingface
+    url: https://huggingface.co/datasets/sihyuun/ReSwap/raw/main/reswap/LICENSE
+  - type: huggingface
+    url: https://huggingface.co/datasets/sihyuun/ReSwap/raw/main/reswap/DATA_CARD.md
+  - type: paper
+    url: https://arxiv.org/abs/2612.16052
+last_verified: '2026-12-13'
+verification_status: verified

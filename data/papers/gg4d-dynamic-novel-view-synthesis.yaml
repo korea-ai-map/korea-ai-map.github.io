@@ -1,0 +1,18 @@
+title: "GG4D: Geometry-Guided Dynamic Novel-View Synthesis"
+authors_org: "POSTECH · 삼성전자"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.12890'
+url: https://arxiv.org/abs/2612.12890
+abstract_ko: >-
+  동적 장면의 새 시점 합성을 위해 명시적 4D 기하와 암묵적 영상 생성을 결합한 GG4D를 제안한다. 정적·동적 영역을 구분한 점군과 재사용 가능한 장면 메모리를 통해 여러 시점의 일관성과 렌더링 품질을 함께 다룬다.
+related_ids: []
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.12890
+  - type: paper
+    url: https://arxiv.org/html/2612.12890v1
+  - type: official-website
+    url: https://daeyeonkr.github.io/publication/GG4D/
+last_verified: '2026-12-13'
+verification_status: official-source

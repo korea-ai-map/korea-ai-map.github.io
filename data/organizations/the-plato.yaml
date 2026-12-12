@@ -1,0 +1,30 @@
+name_ko: 더플레이토
+name_en: ThePlato
+organization_type: startup
+country: KR
+headquarters: Seoul
+website: https://tiro.ooo/ko
+founded_year: 2023
+ai_core_level: ai_native
+categories:
+  - speech-ai
+  - meeting-assistant
+  - knowledge-management
+status: active
+description_ko: >-
+  서울에 소재한 국내 법인으로 AI 회의록 서비스 티로를 개발·운영한다. 대화의 실시간 전사·번역과 요약,
+  단어장·참석자 등 업무 맥락 반영, 회의 간 지식 연결 및 출처를 제공하는 질의응답을 제품으로 제공한다.
+  자체 기반 모델의 보유 여부와 모델 구성은 공개 제품 자료만으로 확정하지 않는다.
+models: []
+products:
+  - tiro
+open_source_links: []
+sources:
+  - type: official-website
+    url: https://tiro.ooo/ko
+  - type: official-website
+    url: https://tiro.ooo/ko/download/app
+  - type: official-website
+    url: https://www.mashupventures.co/portfolio/the-plato/
+last_verified: '2026-12-13'
+verification_status: official-source

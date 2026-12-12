@@ -1,0 +1,38 @@
+name_ko: 티로
+name_en: Tiro
+organization_id: the-plato
+description_ko: >-
+  더플레이토가 2024년 9월 출시한 AI 회의록·업무 지식 서비스다. 화상·대면 대화를 실시간 전사·번역하고
+  회의 주제·참석자·전문용어 단어장을 반영해 요약과 할 일을 정리한다. 축적한 회의를 주제별 위키로 연결하고
+  Ask Tiro에서 출처를 제시하는 질의응답을 제공하며, REST API·MCP를 통해 회의 기록을 업무 도구와 연동한다.
+  웹·데스크톱·모바일 앱을 제공하며 2026년 12월 10일 LG유플러스 유독으로 구독 판매를 확대했다.
+  이는 서비스 최초 출시와 구분되며, 기반 모델의 세부 구성은 공개 자료에서 확인되지 않는다.
+categories:
+  - meeting-assistant
+  - speech-to-text
+  - knowledge-management
+target_users:
+  - consumer
+  - enterprise
+delivery_type:
+  - saas
+  - app
+  - api
+models_used: []
+model_ownership: unknown
+pricing_public: true
+status: active
+website: https://tiro.ooo/ko
+sources:
+  - type: official-website
+    url: https://tiro.ooo/ko
+  - type: official-website
+    url: https://tiro.ooo/ko/download/app
+  - type: official-docs
+    url: https://docs.tiro.ooo/ko/updates
+  - type: api-docs
+    url: https://docs.tiro.ooo/ko/developers/fundamentals/api-overview
+  - type: official-website
+    url: https://news.lguplus.com/23528
+last_verified: '2026-12-13'
+verification_status: official-source

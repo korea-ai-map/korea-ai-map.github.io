@@ -1,0 +1,18 @@
+title: "B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents"
+authors_org: "서울대학교 · MPI-SWS · KAIST · Adobe Research · SK하이닉스"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.16400'
+url: https://arxiv.org/abs/2612.16400
+abstract_ko: >-
+  검색한 절차 지식을 현재 환경과 진행 상태에 맞춰 사용하는 B-MEM을 제안한다. 자연어 믿음 상태로 각 기술의 적용 가능성과 유용성을 판단하고 실행 지침으로 바꾸며, 에이전트 추론과 강화학습에서 평가한다.
+related_ids: ["bmem"]
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.16400
+  - type: paper
+    url: https://arxiv.org/html/2612.16400v1
+  - type: github
+    url: https://github.com/kms0805/B-Mem
+last_verified: '2026-12-13'
+verification_status: verified

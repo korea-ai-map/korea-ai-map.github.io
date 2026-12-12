@@ -1,0 +1,18 @@
+title: "Visual State-Attention Stagnation for Detecting and Escaping VLA Failures"
+authors_org: "서울대학교 전기정보공학부·인공지능 협동과정·자동화시스템공동연구소"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.16143'
+url: https://arxiv.org/abs/2612.16143
+abstract_ko: >-
+  VLA가 효과 없는 행동을 반복할 때 시각 상태와 행동 관련 주의가 함께 정체되는 현상을 분석한다. VSAS 점수의 누적으로 실패를 탐지하고 미세한 시각 상태 변화를 증폭하는 AVS로, 별도 학습이나 추가 정책 실행 없이 복구를 유도한다.
+related_ids: ["snu-mpr-lab"]
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.16143
+  - type: paper
+    url: https://arxiv.org/html/2612.16143v1
+  - type: official-website
+    url: https://hyeonbeomchoi.github.io/projects/vsas/
+last_verified: '2026-12-13'
+verification_status: official-source

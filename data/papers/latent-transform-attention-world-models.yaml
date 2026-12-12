@@ -1,0 +1,20 @@
+title: "Self-Supervised Camera-Controllable World Models with Latent Transform Attention"
+authors_org: "서울대학교 · MIT · KAIST · Reactor · University of Amsterdam · Elorian AI"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.15909'
+url: https://arxiv.org/abs/2612.15909
+abstract_ko: >-
+  라벨 없는 영상에서 얻은 잠재 행동을 직교 행렬로 표현하고 주의 연산 안의 상대 변환으로 쓰는 LTA를 제안한다. 새 시점 복원을 통해 행동의 합성 구조를 학습하고 이를 영상 확산 모델에 전달해 카메라 움직임을 제어한다.
+related_ids: ["snu-laal","lta-world-model","latent-transform-attention"]
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.15909
+  - type: paper
+    url: https://arxiv.org/html/2612.15909v1
+  - type: github
+    url: https://github.com/joon-stack/LTA
+  - type: official-website
+    url: https://joon-stack.github.io/LTA/
+last_verified: '2026-12-13'
+verification_status: verified

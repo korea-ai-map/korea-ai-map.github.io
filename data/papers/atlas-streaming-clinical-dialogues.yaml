@@ -1,0 +1,18 @@
+title: "ATLAS: Agenda Tracking and Linking through Adaptive Selection for Streaming Clinical Dialogues under Bounded Context"
+authors_org: "홍익대학교 · 한국전자기술연구원"
+venue: "NeurIPS 2026 GenAI4Health Workshop (accepted)"
+year: 2026
+arxiv_id: '2612.16521'
+url: https://arxiv.org/abs/2612.16521
+abstract_ko: >-
+  임상 대화의 의제와 미응답 질문을 제한된 문맥 안에서 갱신하는 ATLAS를 제안한다. 신뢰도에 따라 불확실한 연결만 LLM 검증기로 보내는 구조를 평가하며, 전문가 역할극 자료의 구성요소 실험으로서 전체 의제 추적의 신뢰성이 확립된 것은 아님을 명시한다.
+related_ids: ["keti"]
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.16521
+  - type: paper
+    url: https://arxiv.org/html/2612.16521v1
+  - type: official-website
+    url: https://tria-lab.github.io/atlas-site/
+last_verified: '2026-12-13'
+verification_status: official-source

@@ -1,0 +1,16 @@
+title: "Training-Free Agent-Object Interaction Video Generation via Target Grounding and Frequency-Selective Guidance"
+authors_org: "서울대학교"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.16660'
+url: https://arxiv.org/abs/2612.16660
+abstract_ko: >-
+  고정된 이미지-영상 생성 모델이 지정한 객체에 상호작용하도록 추론 중 유도하는 방법을 제안한다. 초기 잠재 표현의 주의량으로 대상을 지정하고 주파수 선택적 혼합으로 접촉과 조작 동작을 보강한다.
+related_ids: []
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.16660
+  - type: paper
+    url: https://arxiv.org/html/2612.16660v1
+last_verified: '2026-12-13'
+verification_status: official-source

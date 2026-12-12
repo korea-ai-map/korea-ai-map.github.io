@@ -1,0 +1,20 @@
+title: "Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval"
+authors_org: "KAIST AI · ETH Zürich AI Center · Sony Group"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.17335'
+url: https://arxiv.org/abs/2612.17335
+abstract_ko: >-
+  긴 영상 스트림의 3D Gaussian Splatting을 위해 공간 가우시안 메모리와 토큰 메모리를 결합한 ReMemSplat을 제안한다. 기존 영역을 재사용하고 새롭거나 부족한 영역에만 질의를 생성하며, 과거 토큰을 갱신해 구간 간 렌더링 손상을 줄인다.
+related_ids: ["kaist","rememsplat-code"]
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.17335
+  - type: paper
+    url: https://arxiv.org/html/2612.17335v1
+  - type: github
+    url: https://github.com/cvlab-kaist/ReMemSplat
+  - type: official-website
+    url: https://cvlab-kaist.github.io/ReMemSplat/
+last_verified: '2026-12-13'
+verification_status: verified

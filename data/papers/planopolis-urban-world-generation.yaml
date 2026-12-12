@@ -1,0 +1,20 @@
+title: "Planopolis: From a Single Layout to a Realistic 3D Urban World"
+authors_org: "KAIST AI·도시연구소 · 연세대학교"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.16851'
+url: https://arxiv.org/abs/2612.16851
+abstract_ko: >-
+  의미 지도와 높이 지도 한 쌍에서 상세한 3D 도시 메시와 외관을 만드는 Planopolis를 제안한다. 생성 단계별 의미 조건을 결합하고 메시의 깊이·의미 정보를 영상 확산 모델에 제공해, 배치 보존과 카메라 경로별 외관 생성을 다룬다.
+related_ids: ["kaist","planopolis","planopolis-code"]
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.16851
+  - type: paper
+    url: https://arxiv.org/html/2612.16851v1
+  - type: github
+    url: https://github.com/cvlab-kaist/Planopolis
+  - type: official-website
+    url: https://cvlab-kaist.github.io/Planopolis/
+last_verified: '2026-12-13'
+verification_status: verified

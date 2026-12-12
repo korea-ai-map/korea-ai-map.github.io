@@ -1,0 +1,16 @@
+title: "When Data Scaling isn't Enough: Leveraging Video Scene Graphs to Improve Compositional Reasoning in Video-Language Models"
+authors_org: "KAIST · Oracle · UC San Diego"
+venue: "AAAI 2027 (accepted; arXiv 2026)"
+year: 2026
+arxiv_id: '2612.14188'
+url: https://arxiv.org/abs/2612.14188
+abstract_ko: >-
+  영상·텍스트 학습 자료의 양만 늘릴 때의 구성적 추론 한계를 분석하고 SGCR-Vid를 제안한다. 영상 장면 그래프를 텍스트와 시각 관계 표현으로 활용해 기존 영상언어 모델의 관계 추론을 소규모 구조화 자료로 보강한다.
+related_ids: []
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.14188
+  - type: paper
+    url: https://arxiv.org/html/2612.14188v1
+last_verified: '2026-12-13'
+verification_status: official-source

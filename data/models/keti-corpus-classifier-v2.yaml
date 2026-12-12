@@ -1,0 +1,53 @@
+name: Qwen3.5-2B-CorpusClassifier-v2
+organization_id: keti
+model_family: KETI CorpusClassifier
+release_date: '2026-12-10'
+status: active
+modalities:
+  - text
+tasks:
+  - document-classification
+  - hierarchical-multilabel-classification
+  - corpus-curation
+parameter_count:
+  value: 1891842651
+  disclosure: confident
+context_length:
+  # 실제 분류 입력 상한이다. 원천 Qwen의 문맥 길이와 구분한다.
+  value: 768
+  confidence: confident
+availability:
+  api: false
+  weights: true
+  demo: false
+license:
+  name: Apache-2.0
+  commercial_use: allowed
+deployment:
+  cloud: true
+  on_premise: true
+languages:
+  - ko
+  - en
+base_model: Qwen/Qwen3.5-2B; KETI-NLP/Qwen3.5-2B-CorpusClassifier
+# 한국전자기술연구원의 외산 Qwen 기반 문서 분류 연구 모델로, 762개 세부 주제와 33개 상위 주제를 출력한다.
+# 20,978개 학습 문서에 Qwen·Phi·Gemma 계열 교사 증류를 적용하고,
+# 마지막·평균·최대 토큰 표현을 결합하는 자체 pooling head와 다중 레이블 분류기를 학습했다.
+# BCE/ASL 목적의 어댑터 가중치를 결합하고 별도 검증 문서로 클래스별 임곗값을 보정했다.
+# 따라서 단순 LoRA 병합·시각 인코더 제거 포맷을 별도 등재한 것이 아니라 학습 기여가 있는 v2만 다룬다.
+# 긴 문서는 앞 512·뒤 256 토큰을 사용하므로 중간에만 있는 주제는 누락될 수 있다.
+# 공식 카드의 자체 평가 점수를 일반적 성능 보장이나 독립 검증 결과로 전재하지 않는다.
+links:
+  model_card: https://huggingface.co/KETI-NLP/Qwen3.5-2B-CorpusClassifier-v2
+  huggingface: https://huggingface.co/KETI-NLP/Qwen3.5-2B-CorpusClassifier-v2
+sources:
+  - type: model-card
+    url: https://huggingface.co/KETI-NLP/Qwen3.5-2B-CorpusClassifier-v2
+  - type: official-docs
+    url: https://huggingface.co/KETI-NLP/Qwen3.5-2B-CorpusClassifier-v2/blob/main/LICENSE
+  - type: official-docs
+    url: https://huggingface.co/KETI-NLP/Qwen3.5-2B-CorpusClassifier-v2/blob/main/config.json
+  - type: huggingface
+    url: https://huggingface.co/KETI-NLP/Qwen3.5-2B-CorpusClassifier-v2/commits/main
+last_verified: '2026-12-13'
+verification_status: official-source

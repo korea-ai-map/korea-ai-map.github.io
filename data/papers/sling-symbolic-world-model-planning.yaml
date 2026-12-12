@@ -1,0 +1,16 @@
+title: "Integrating Symbolic and World Model Planning via Learned Abstraction and Concretization"
+authors_org: "서강대학교"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.12812'
+url: https://arxiv.org/abs/2612.12812
+abstract_ko: >-
+  고정된 잠재 세계 모델과 기호 계획을 연결하는 SLING을 제안한다. 관측을 기호 상태로 추상화하고 계획된 연산을 잠재 하위목표로 구체화해, 선행조건이 있는 다단계 로봇 조작을 수행하고 실행 중 재계획한다.
+related_ids: []
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.12812
+  - type: paper
+    url: https://arxiv.org/html/2612.12812v1
+last_verified: '2026-12-13'
+verification_status: official-source

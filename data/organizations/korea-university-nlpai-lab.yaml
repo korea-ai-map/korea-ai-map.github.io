@@ -30,10 +30,11 @@ open_source_links:
   - https://github.com/nlpai-lab/KURE
   - https://huggingface.co/nlpai-lab
   - https://github.com/dltmddbs100/LEAN
+  - https://github.com/Yoon-Jeong-ho/CarryKV
 sources:
   - type: huggingface
     url: https://huggingface.co/nlpai-lab
   - type: github
     url: https://github.com/nlpai-lab/KURE
-last_verified: '2026-12-08'
+last_verified: '2026-12-13'
 verification_status: official-source

@@ -1,0 +1,16 @@
+title: "Beyond the Calibration Window: Memory-Length-Aware State Pruning for Linear Attention"
+authors_org: "서울대학교 전기정보공학부"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.12939'
+url: https://arxiv.org/abs/2612.12939
+abstract_ko: >-
+  짧은 보정 문맥이 장기 기억을 담당하는 선형 주의 헤드의 중요도를 과소평가하는 문제를 분석한다. 헤드별 기억 길이와 보정 창 길이로 Fisher 중요도를 보정해 재학습 없이 순환 상태를 가지치기하고 검색 성능과 추론 비용을 평가한다.
+related_ids: []
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.12939
+  - type: paper
+    url: https://arxiv.org/html/2612.12939v1
+last_verified: '2026-12-13'
+verification_status: official-source

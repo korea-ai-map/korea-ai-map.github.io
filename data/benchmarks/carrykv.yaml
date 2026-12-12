@@ -1,0 +1,17 @@
+name: CarryKV Relational Memory Evaluation (NatRel)
+organization_id: korea-university-nlpai-lab
+category: domain-specific
+description_ko: >-
+  원래 대화를 제거한 뒤 동일한 기억·질문으로 서로 다른 이력의 관계를 복원하는지 측정하는 평가. 8종 일상 관계의 NatRel 대화 120쌍과 통제된 이력 쌍을 사용하며, 값이 바뀐 개체에 대해 두 이력 모두 정답인 비율인 dual recovery를 계산한다. KV 예산을 맞춘 보존 방식과 질문 변경 후 캐시 재사용을 비교하는 입력·생성·채점 코드를 공개한다. 합성 환경 결과이므로 실제 개인 기억의 정확도로 일반화하지 않는다.
+url: https://github.com/Yoon-Jeong-ho/CarryKV
+# CarryKV는 학습 없는 기억 보존 방법의 이름이기도 하다. 이 항목은 공개 평가 프로토콜을 다룬다.
+# NatRel과 통제 실험을 같은 평가 묶음으로 등재하며 개별 조건은 별도 벤치마크로 세지 않는다.
+sources:
+  - type: github
+    url: https://github.com/Yoon-Jeong-ho/CarryKV
+  - type: huggingface
+    url: https://huggingface.co/datasets/yoonLM/CarryKV
+  - type: paper
+    url: https://arxiv.org/abs/2612.12618
+last_verified: '2026-12-13'
+verification_status: verified

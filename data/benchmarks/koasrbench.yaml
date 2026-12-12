@@ -1,0 +1,15 @@
+name: KoASRBench v2
+organization_id: room821
+category: domain-specific
+description_ko: >-
+  Schift의 한국어 음성인식 평가. 발화 전체와 문항별 문자 오류율을 결합하고
+  일반·실전 음성, 잡음·에코, 고유명사, 무발화·후행 잡음, 방언의 다섯 축을 가중 집계한다.
+  의료 600문항은 일반 4,264문항의 총점과 별도로 보고한다.
+  숫자·한국어 표기 정규화와 반복 출력 처리 조건을 고정하며, 자체 모델 개발사가 운영하는 평가라는 점과
+  특정 구성의 결과를 모든 실제 사용 환경의 품질로 일반화할 수 없다는 점을 구분한다.
+url: https://huggingface.co/datasets/schift-io/KoASRBench
+sources:
+  - type: huggingface
+    url: https://huggingface.co/datasets/schift-io/KoASRBench
+last_verified: '2026-12-13'
+verification_status: official-source

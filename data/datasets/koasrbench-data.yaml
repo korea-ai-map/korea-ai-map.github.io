@@ -1,0 +1,19 @@
+name: KoASRBench v2 데이터
+organization_id: room821
+category: speech
+description_ko: >-
+  Schift가 공개한 한국어 음성인식 평가 자료로 일반·실전 음성 4,264문항과 별도 의료 음성 600문항을 제공한다.
+  표준 음성·전화·회의·강의·청문회, 잡음·동시 발화, 고유명사, 무발화 및 발화 뒤 잡음, 지역 방언을 포함한다.
+  Parquet 파일과 채점 코드·리더보드를 배포하며 의료 문항은 일반 평가 총점에서 제외한다.
+  배포 카드는 CC BY 4.0을 명시한다. 여러 원천 음성과 가공 자료를 묶은 평가로 원천별 조건을 함께 확인해야 하며,
+  최신 청문회 자료를 포함한다는 사실만으로 모든 평가 모델의 학습 노출이 없다고 단정하지 않는다.
+languages: [ko]
+license: CC-BY-4.0 (배포 카드 표기; 원천별 이용 조건 별도)
+url: https://huggingface.co/datasets/schift-io/KoASRBench
+sources:
+  - type: huggingface
+    url: https://huggingface.co/datasets/schift-io/KoASRBench
+  - type: huggingface
+    url: https://huggingface.co/schift-io
+last_verified: '2026-12-13'
+verification_status: official-source

@@ -1,0 +1,16 @@
+title: "STAR: Task-Adaptive Dual-Axis Control for Unified Training-Free Image Editing"
+authors_org: "성균관대학교"
+venue: "AAAI 2027 (accepted; arXiv 2026)"
+year: 2026
+arxiv_id: '2612.12475'
+url: https://arxiv.org/abs/2612.12475
+abstract_ko: >-
+  학습 없이 이미지를 편집할 때 사용자 의도에 따라 확산 단계와 트랜스포머 층의 개입 위치를 조절하는 STAR를 제안한다. 편집 종류별 시간·깊이 좌표를 선택해 원본 보존과 요청된 변화 사이의 균형을 다룬다.
+related_ids: []
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.12475
+  - type: paper
+    url: https://arxiv.org/html/2612.12475v1
+last_verified: '2026-12-13'
+verification_status: official-source

@@ -1,0 +1,16 @@
+title: "Weighted Copula-Veto for Robust and Efficient Layer Pruning of Large Language Models"
+authors_org: "이화여자대학교 · Tencent"
+venue: "Findings of EACL 2027 (accepted; arXiv 2026)"
+year: 2026
+arxiv_id: '2612.17189'
+url: https://arxiv.org/abs/2612.17189
+abstract_ko: >-
+  여러 가지치기 지표 중 하나라도 중요하다고 판단한 층을 보수적으로 보호하는 CoVeR를 제안한다. 코풀라 기반 지표 결합과 저랭크 비선형 복원 모듈을 이용해 층 제거 후 정확성과 계산 비용을 평가한다.
+related_ids: []
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.17189
+  - type: paper
+    url: https://arxiv.org/html/2612.17189v1
+last_verified: '2026-12-13'
+verification_status: official-source

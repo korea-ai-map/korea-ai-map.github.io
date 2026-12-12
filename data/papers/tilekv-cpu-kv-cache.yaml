@@ -1,0 +1,18 @@
+title: "Rearchitecting the KV Cache for On-CPU LLM Serving"
+authors_org: "연세대학교"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.12029'
+url: https://arxiv.org/abs/2612.12029
+abstract_ko: >-
+  CPU 행렬 연산기에 맞춘 TileKV 캐시를 제안한다. 캐시 읽기를 공유하는 주의 연산, 직접 곱셈 가능한 INT8 저장 형식, 읽기 시간 기반 스케줄링을 결합해 CPU 기반 LLM의 접두사 재사용 비용을 줄인다.
+related_ids: ["tilekv"]
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.12029
+  - type: paper
+    url: https://arxiv.org/html/2612.12029v1
+  - type: github
+    url: https://github.com/GyuyeongKim/TileKV-public
+last_verified: '2026-12-13'
+verification_status: verified

@@ -1,0 +1,18 @@
+title: "RayWrist: Geometry-Guided Wrist-Token Completion for Frozen Vision-Language-Action Models"
+authors_org: "POSTECH"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.14342'
+url: https://arxiv.org/abs/2612.14342
+abstract_ko: >-
+  손목 카메라가 없는 배포 환경에서 기존 VLA의 손목 시각 토큰을 보완하는 RayWrist를 제안한다. 로봇·카메라 기하로 도구 주변 특징을 정렬하고 광선 방향의 증거를 모아 토큰을 생성하며, 동결된 정책의 시점 결손 적응을 평가한다.
+related_ids: ["raywrist-code"]
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.14342
+  - type: paper
+    url: https://arxiv.org/html/2612.14342v1
+  - type: github
+    url: https://github.com/seunghub/RayWrist
+last_verified: '2026-12-13'
+verification_status: verified

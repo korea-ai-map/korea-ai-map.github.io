@@ -1,0 +1,16 @@
+title: "Training-Free Open World Object Detection"
+authors_org: "고려대학교"
+venue: "NeurIPS 2026"
+year: 2026
+arxiv_id: '2612.12499'
+url: https://arxiv.org/abs/2612.12499
+abstract_ko: >-
+  사전학습 시각언어 객체 검출기를 재학습하지 않고 열린 세계 검출에 적용하는 CAVE를 제안한다. 시각·속성 임베딩의 군집 통계와 속성 동시출현 정보를 활용해 알려진 범주의 검출과 미지 객체 탐색을 수행한다.
+related_ids: []
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.12499
+  - type: paper
+    url: https://arxiv.org/html/2612.12499v1
+last_verified: '2026-12-13'
+verification_status: official-source

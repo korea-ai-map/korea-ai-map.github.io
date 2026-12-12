@@ -1,0 +1,16 @@
+title: "Transformers Can Learn Multiclass Classification In-Context: Isotropy Governs Generalization"
+authors_org: "KAIST AI"
+venue: "NeurIPS 2026"
+year: 2026
+arxiv_id: '2612.12209'
+url: https://arxiv.org/abs/2612.12209
+abstract_ko: >-
+  다중 클래스 인컨텍스트 분류에서 클래스 중심 벡터의 등방성과 일반화 성능의 관계를 분석한다. 안정 랭크를 이용해 선형 트랜스포머의 표본 복잡도와 불균형 레이블에 대한 성능 차이를 설명하고 실험으로 확인한다.
+related_ids: ["kaist"]
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.12209
+  - type: paper
+    url: https://arxiv.org/html/2612.12209v1
+last_verified: '2026-12-13'
+verification_status: official-source

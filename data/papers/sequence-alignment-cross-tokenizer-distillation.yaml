@@ -1,0 +1,16 @@
+title: "Improved Cross Tokenizer Distillation via Sequence Alignment Maximization"
+authors_org: "삼성리서치 서울 · Epic Games"
+venue: "AAAI 2027 (accepted; arXiv 2026)"
+year: 2026
+arxiv_id: '2612.16905'
+url: https://arxiv.org/abs/2612.16905
+abstract_ko: >-
+  서로 다른 토크나이저를 쓰는 언어모델의 증류를 위해 손실 없이 확률을 옮길 수 있는 어휘 축소 조건을 제안한다. 이 조건을 만족하는 부분 어휘를 탐색해 교사·학생 시퀀스의 정렬을 높이고 여러 모델 쌍에서 지식 전달을 평가한다.
+related_ids: ["samsung-research"]
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.16905
+  - type: paper
+    url: https://arxiv.org/html/2612.16905v1
+last_verified: '2026-12-13'
+verification_status: official-source

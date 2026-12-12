@@ -1,0 +1,29 @@
+name_ko: 넥슨코리아
+name_en: Nexon Korea
+organization_type: corporate
+country: KR
+headquarters: Seongnam
+website: https://company.nexon.com/
+ai_core_level: ai_enabled
+categories:
+  - gaming
+  - generative-ai
+  - content-creation
+status: active
+description_ko: >-
+  성남에 소재한 국내 게임 기업으로 메이플스토리 월드를 운영한다. 자연어로 게임·웹툰 콘텐츠를 제작하고
+  배포하는 AI 창작 환경 휙을 도입해 2026년 12월 국내 시범 서비스를 시작했다.
+  공개 서비스 자료에는 넥슨코리아와 Toben Studio가 함께 표기되며, 사용한 기반 모델은 공개하지 않았다.
+models: []
+products:
+  - nexon-hwick
+open_source_links: []
+sources:
+  - type: official-website
+    url: https://m.nexon.com/terms/656
+  - type: official-website
+    url: https://maplestoryworlds.nexon.com/events/ko/hwick-preview
+  - type: official-website
+    url: https://maplestoryworlds.nexon.com/ko/community/5005/2120/3599778
+last_verified: '2026-12-13'
+verification_status: official-source

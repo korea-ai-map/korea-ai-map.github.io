@@ -1,0 +1,18 @@
+title: "DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion"
+authors_org: "KAIST · POSTECH · 삼성전자"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.15485'
+url: https://arxiv.org/abs/2612.15485
+abstract_ko: >-
+  일시적 방해물에 가려진 정적 장면을 3D 기반 모델의 특징 공간에서 완성하는 DiFF3R를 제안한다. 다른 시점의 증거로 특징을 이동시키는 흐름 매칭과 시점 간 학습을 결합하며, 추론 시 방해물 마스크 없이 복원을 수행한다.
+related_ids: []
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.15485
+  - type: paper
+    url: https://arxiv.org/html/2612.15485v1
+  - type: official-website
+    url: https://cvlab-kaist.github.io/DiFF3R
+last_verified: '2026-12-13'
+verification_status: official-source

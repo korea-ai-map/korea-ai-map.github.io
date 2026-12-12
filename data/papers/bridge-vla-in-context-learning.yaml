@@ -1,0 +1,18 @@
+title: "Bind-and-Reconstruct Post-Training for VLA In-Context Learning"
+authors_org: "서울대학교 · Georgia Institute of Technology"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.14355'
+url: https://arxiv.org/abs/2612.14355
+abstract_ko: >-
+  시연을 문맥으로 받은 VLA가 새 작업에 적응하도록 하는 BRIDGE 후학습 방법을 제안한다. 시연 안의 행동·관측·지시 토큰을 결합하고 시연 행동을 복원하는 학습을 통해 문맥의 다중모달 정보를 활용하도록 유도한다.
+related_ids: ["snu-mpr-lab"]
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.14355
+  - type: paper
+    url: https://arxiv.org/html/2612.14355v1
+  - type: official-website
+    url: https://twkang43.github.io/projects/bridge
+last_verified: '2026-12-13'
+verification_status: official-source

@@ -1,0 +1,16 @@
+name: "Post-Hoc Correctness Strengthening"
+repo_type: eval-tool
+url: https://github.com/changhee16/when-style-overrides-correctness
+description_ko: >-
+  보상 모델의 문체 편향에 대해 가중치 편집과 선형 프로브 점수 보정을 적용하는 연구 코드. 통제된 응답 변형, 보상 모델 학습·평가, 결과 재현 및 예시별 결합 도구를 제공한다. 외부 모델과 평가 자료의 원출처 조건은 별도다.
+language: "Python"
+license: "MIT (code); separate external model and dataset terms"
+sources:
+  - type: github
+    url: https://github.com/changhee16/when-style-overrides-correctness
+  - type: github
+    url: https://raw.githubusercontent.com/changhee16/when-style-overrides-correctness/main/LICENSE
+  - type: paper
+    url: https://arxiv.org/abs/2612.16238
+last_verified: '2026-12-13'
+verification_status: verified

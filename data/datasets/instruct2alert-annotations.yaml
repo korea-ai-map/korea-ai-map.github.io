@@ -1,0 +1,23 @@
+name: Instruct2Alert Annotations
+category: multimodal
+description_ko: >-
+  POSTECH 연구진이 공개한 영상 안전 모니터링 평가용 주석이다. XLSX에 85개 영상 클립을 참조하는 영어 지시문 100개와
+  감시 대상·상황 유형·지속 시간 조건·프레임 단위 정답 경보 구간을 제공한다. 순간 사건 Event와 지속 조건 State가 각각 50개이며,
+  공공 55개·산업 28개·교통 17개 시나리오로 구성된다. UCF-Crime·AI Hub CCTV·YouTube·iSafetyBench·NWPU Campus·WEDA-FALL
+  영상을 참조하지만 원본 영상은 배포하지 않는다. 주석은 CC BY-NC 4.0이며 원영상의 이용 조건은 별도다.
+  일부 영상의 자르기·편집 구간 정보는 저자에게 요청해야 하므로 공개 파일만으로 모든 평가 영상을 복원할 수는 없다.
+languages:
+  - en
+license: CC-BY-NC-4.0
+url: https://github.com/yoelshin-postech/Instruct2Alert/blob/main/data/datasets/safety_vlm_dataset.xlsx
+sources:
+  - type: github
+    url: https://github.com/yoelshin-postech/Instruct2Alert/blob/main/README.md
+  - type: github
+    url: https://github.com/yoelshin-postech/Instruct2Alert/blob/main/data/README.md
+  - type: github
+    url: https://github.com/yoelshin-postech/Instruct2Alert/blob/main/data/LICENSE
+  - type: github
+    url: https://github.com/yoelshin-postech/Instruct2Alert/blob/main/data/datasets/safety_vlm_dataset.xlsx
+last_verified: '2026-12-13'
+verification_status: official-source

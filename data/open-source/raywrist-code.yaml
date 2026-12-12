@@ -1,0 +1,16 @@
+name: "RayWrist"
+repo_type: framework
+url: https://github.com/seunghub/RayWrist
+description_ko: >-
+  로봇과 카메라의 기하를 이용해 누락된 손목 시각 토큰을 생성하는 RayWrist 구현. PyTorch·JAX 어댑터, 기존 VLA 연동, 학습 설정과 추론 예제를 제공한다. 자체 코드는 Apache-2.0이며 기반 정책 가중치와 데이터셋은 원래 조건을 따른다.
+language: "Python"
+license: "Apache-2.0 (code); separate backbone and dataset licenses"
+sources:
+  - type: github
+    url: https://github.com/seunghub/RayWrist
+  - type: github
+    url: https://raw.githubusercontent.com/seunghub/RayWrist/main/LICENSE
+  - type: paper
+    url: https://arxiv.org/abs/2612.14342
+last_verified: '2026-12-13'
+verification_status: verified

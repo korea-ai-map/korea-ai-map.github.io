@@ -1,0 +1,19 @@
+name: ko-pii-ner-legal-l5
+organization_id: braincrew-ai
+category: safety
+description_ko: >-
+  한국어 개인정보 탐지의 법률 문서 오탐을 줄이도록 만든 합성 문서 3,000건.
+  기존 ko-pii-ner-100k에 섞어 쓰는 보조 자료로 학습 2,400건·검증 300건·시험 300건을 제공한다.
+  사건·법령 번호와 법원 자리표시 등 개인정보가 아닌 문자열을 실제 탐지 대상과 함께 배치했다.
+  17개 수작업 템플릿과 합성 값으로 생성했으며 외부 판결문 원문은 포함하지 않는다.
+  시험 자료도 같은 템플릿을 사용하므로 해당 점수만으로 실제 법률 문서 일반화를 판단할 수 없다.
+languages: [ko]
+license: CC-BY-4.0
+url: https://huggingface.co/datasets/seongyeon1/ko-pii-ner-legal-l5
+sources:
+  - type: huggingface
+    url: https://huggingface.co/datasets/seongyeon1/ko-pii-ner-legal-l5
+  - type: model-card
+    url: https://huggingface.co/seongyeon1/ko-pii-ner-roberta-base-v2
+last_verified: '2026-12-13'
+verification_status: official-source

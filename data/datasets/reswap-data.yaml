@@ -1,0 +1,21 @@
+name: ReSwap 공개 평가 데이터
+category: multimodal
+description_ko: >-
+  서울대학교 연구진이 이미지 편집 평가자의 지시 대응성을 검사하기 위해 공개한 자료.
+  합성 장면, COCO 사진과 변형·마스크, 실제 편집 결과 및 GEdit-Bench 기반 출력을 묶으며
+  공개 배포본에 이미지·마스크 파일 3,973개와 뷰어용 항목 560행을 제공한다. 파일 수와 평가 항목 수는 다르다.
+  결과 이미지를 고정한 채 요청을 바꾸는 시험의 지시·예상 결과·점수와 개발·확인 분할을 함께 배포한다.
+  자체 합성·주석·점수는 CC BY 4.0이며 사진별 비상업·동일조건변경허락 등 원천 조건은 유지된다.
+  변경금지 사진과 ImgEdit 자료는 공개본에서 제외되며, 일부 원천·출력은 별도로 받아야 해 논문 전체 평가와 범위가 다르다.
+languages: [en]
+license: CC-BY-4.0 (자체 자료); 사진·외부 데이터별 혼합 조건
+url: https://huggingface.co/datasets/sihyuun/ReSwap
+sources:
+  - type: huggingface
+    url: https://huggingface.co/datasets/sihyuun/ReSwap
+  - type: official-docs
+    url: https://huggingface.co/datasets/sihyuun/ReSwap/blob/main/reswap/DATA_CARD.md
+  - type: official-website
+    url: https://wannagetacat.github.io/ReSwap/
+last_verified: '2026-12-13'
+verification_status: official-source

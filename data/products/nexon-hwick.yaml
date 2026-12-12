@@ -1,0 +1,30 @@
+name_ko: 메이플스토리 월드 휙
+name_en: MapleStory Worlds HWICK
+organization_id: nexon-korea
+description_ko: >-
+  넥슨코리아가 메이플스토리 월드에서 2026년 12월 11일 국내 시범 서비스를 시작한 AI 창작 환경이다.
+  휙 스튜디오에서 자연어로 기획·그림·콘텐츠 제작을 진행하고, 숏폼 게임 휙플과 웹툰 휙툰을 게시·관리한다.
+  스튜디오 접근은 공개되어 있으나 현재 콘텐츠 제작은 일부 크리에이터에게만 허용되며, 일반 사용자는
+  공개된 콘텐츠를 PC·모바일 브라우저와 전용 앱에서 플레이하거나 감상할 수 있다.
+  전체 이용자 대상 제작 기능은 추후 제공 예정이며, 기반 모델의 이름과 소유 관계는 공개하지 않았다.
+categories:
+  - generative-ai
+  - game-creation
+  - content-creation
+target_users:
+  - creator
+  - consumer
+delivery_type:
+  - web-service
+  - app
+models_used: []
+model_ownership: unknown
+status: beta
+website: https://maplestoryworlds.nexon.com/events/ko/hwick-preview
+sources:
+  - type: official-website
+    url: https://maplestoryworlds.nexon.com/events/ko/hwick-preview
+  - type: official-website
+    url: https://maplestoryworlds.nexon.com/ko/community/5005/2120/3599778
+last_verified: '2026-12-13'
+verification_status: official-source

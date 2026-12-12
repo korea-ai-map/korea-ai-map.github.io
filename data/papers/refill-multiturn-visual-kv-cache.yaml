@@ -1,0 +1,18 @@
+title: "REFILL: Post-Answer Cache Completion with Pixel Pre-Pruning for Efficient Multi-Turn Vision-Language Models"
+authors_org: "한양대학교 전자공학과"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.14464'
+url: https://arxiv.org/abs/2612.14464
+abstract_ko: >-
+  첫 답변의 영상 토큰 축소와 이후 질문을 위한 KV 캐시 준비를 분리하는 REFILL을 제안한다. 답변 뒤 남겨둔 특징으로 캐시를 완성해 다음 질문이 다른 영역을 선택하게 하며, 추가 계산과 대기시간 활용 조건을 함께 평가한다.
+related_ids: ["refill-code"]
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.14464
+  - type: paper
+    url: https://arxiv.org/html/2612.14464v1
+  - type: github
+    url: https://github.com/lmo970901/REFILL
+last_verified: '2026-12-13'
+verification_status: verified

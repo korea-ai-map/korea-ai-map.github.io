@@ -1,0 +1,18 @@
+title: "WOLF: Monocular Visual-Wheel Odometry with SE(3)-Lifted Wheel Motion using Foundation Model-based Ground Surface Estimation"
+authors_org: "서울대학교 기계공학부·미래자동차모빌리티학과"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.14306'
+url: https://arxiv.org/abs/2612.14306
+abstract_ko: >-
+  단안 깊이 모델이 관측한 지면 법선을 바퀴 운동 적분에 반영하는 WOLF를 제안한다. 평면상의 바퀴 이동을 3차원 회전·이동으로 확장해 경사 변화에서 누적되는 수직 드리프트를 줄이고 실시간 주행 추정을 평가한다.
+related_ids: ["wolf-odometry"]
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.14306
+  - type: paper
+    url: https://arxiv.org/html/2612.14306v1
+  - type: github
+    url: https://github.com/Hyunho111/WOLF
+last_verified: '2026-12-13'
+verification_status: verified

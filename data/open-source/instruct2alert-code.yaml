@@ -1,0 +1,16 @@
+name: "Instruct2Alert"
+repo_type: framework
+url: https://github.com/yoelshin-postech/Instruct2Alert
+description_ko: >-
+  자연어 안전 지시를 실행 가능한 시각 검증과 시간적 경보 제어로 나누는 영상 감시 연구 구현. 계획기·검증기·실행 파이프라인·평가 스크립트를 제공한다. 코드는 AGPL-3.0, 주석은 CC BY-NC 4.0이며 영상 원본은 배포하지 않는다.
+language: "Python"
+license: "AGPL-3.0 (code); CC-BY-NC-4.0 (annotations); upstream video terms"
+sources:
+  - type: github
+    url: https://github.com/yoelshin-postech/Instruct2Alert
+  - type: github
+    url: https://raw.githubusercontent.com/yoelshin-postech/Instruct2Alert/main/LICENSE
+  - type: paper
+    url: https://arxiv.org/abs/2612.12805
+last_verified: '2026-12-13'
+verification_status: verified

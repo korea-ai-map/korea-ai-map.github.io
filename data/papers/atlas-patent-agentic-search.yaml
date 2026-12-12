@@ -1,0 +1,16 @@
+title: "Atlas-Patent: Building a High-Fidelity Agentic Search System for Patent Practice"
+authors_org: "LG AI연구원 · 국내 특허 실무 전문가"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.15137'
+url: https://arxiv.org/abs/2612.15137
+abstract_ko: >-
+  특허 실무의 복합 조건 검색을 지원하는 Atlas-Patent의 개발과 평가를 보고한다. 변리사 연구에서 도출한 요구를 바탕으로 조건 준수·원문 근거·검증 가능한 증거를 결합하고, 비교 실험과 비공개 베타 사용을 통해 실무 유용성을 조사한다.
+related_ids: ["lg-ai-research"]
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.15137
+  - type: paper
+    url: https://arxiv.org/html/2612.15137v1
+last_verified: '2026-12-13'
+verification_status: official-source

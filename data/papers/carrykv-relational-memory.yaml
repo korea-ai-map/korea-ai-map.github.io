@@ -1,0 +1,18 @@
+title: "Same Text, Different Bindings: Relational Memory in Contextualized KV States"
+authors_org: "고려대학교 컴퓨터학과"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.12618'
+url: https://arxiv.org/abs/2612.12618
+abstract_ko: >-
+  요약 텍스트가 같아도 문맥에서 계산한 KV 상태에 서로 다른 관계 정보가 남는지 검증한다. CarryKV는 원래 대화의 요약 토큰 상태를 보존하고 위치를 재설정해 새 문맥에서 재사용하며, 관계를 바꾼 대화 쌍과 질문 변경 조건으로 평가한다.
+related_ids: ["korea-university-nlpai-lab","carrykv-data","carrykv","carrykv-code"]
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.12618
+  - type: paper
+    url: https://arxiv.org/html/2612.12618v1
+  - type: github
+    url: https://github.com/Yoon-Jeong-ho/CarryKV
+last_verified: '2026-12-13'
+verification_status: verified

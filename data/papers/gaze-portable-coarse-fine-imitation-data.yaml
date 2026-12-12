@@ -1,0 +1,16 @@
+title: "A Portable Data Collection System with Human Gaze toward Coarse-to-Fine Imitation Learning"
+authors_org: "KAIST · Idaho State University"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.12717'
+url: https://arxiv.org/abs/2612.12717
+abstract_ko: >-
+  시선 추적 안경과 자체 위치 추적 휴대형 그리퍼를 결합한 로봇 시연 수집 장치를 제안한다. 머리·그리퍼 자세, 시선, 손목·머리 영상을 동기화해 거친 이동부터 정밀 조작까지 모방학습에 필요한 다중 해상도 관측을 수집한다.
+related_ids: []
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.12717
+  - type: paper
+    url: https://arxiv.org/html/2612.12717v1
+last_verified: '2026-12-13'
+verification_status: official-source

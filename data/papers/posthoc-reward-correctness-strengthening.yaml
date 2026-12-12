@@ -1,0 +1,20 @@
+title: "When Style Overrides Correctness: Post-Hoc Correctness Strengthening in Reward Models"
+authors_org: "서울대학교 · 한양대학교"
+venue: "AAAI 2027 AI Alignment (accepted; arXiv 2026)"
+year: 2026
+arxiv_id: '2612.16238'
+url: https://arxiv.org/abs/2612.16238
+abstract_ko: >-
+  보상 모델이 정확성보다 문체를 우선하는 오류를 줄이기 위해 검증 가능한 정답 신호로 정확성을 보강한다. 원래 선호 학습 자료 없이 가중치 공간 편집과 선형 프로브 기반 점수 보정을 적용하고 정확성 개선과 일반 성능 보존의 상충을 비교한다.
+related_ids: ["reward-correctness-strengthening"]
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.16238
+  - type: paper
+    url: https://arxiv.org/html/2612.16238v1
+  - type: github
+    url: https://github.com/changhee16/when-style-overrides-correctness
+  - type: official-website
+    url: https://changhee16.github.io/when-style-overrides-correctness/
+last_verified: '2026-12-13'
+verification_status: verified

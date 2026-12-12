@@ -1,0 +1,16 @@
+title: "Sink-Scoped Control and Recovery for LLM Agents under Indirect Prompt Injection"
+authors_org: "성균관대학교"
+venue: "ACM SAC 2027 (accepted; arXiv 2026)"
+year: 2026
+arxiv_id: '2612.15592'
+url: https://arxiv.org/abs/2612.15592
+abstract_ko: >-
+  도구 사용 에이전트의 권한 관련 인자를 출처에 따라 검사하고 거절된 값을 복구하는 실행 환경을 제안한다. 신뢰 참조와 상태 대응으로 복구하는 두 경로를 비교하며, 안전한 실행 대상과 작업에 맞는 대상이 다를 수 있음을 ScopeBench에서 분석한다.
+related_ids: []
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.15592
+  - type: paper
+    url: https://arxiv.org/html/2612.15592v1
+last_verified: '2026-12-13'
+verification_status: official-source

@@ -1,0 +1,16 @@
+title: "Large Language Models Can Edit Robot Policies in Weight Space"
+authors_org: "POSTECH 인공지능대학원·전자전기공학과 · 서울과학기술대학교"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.14417'
+url: https://arxiv.org/abs/2612.14417
+abstract_ko: >-
+  LLM이 배포된 이동 정책의 가중치를 직접 수정하는 EDIT를 제안한다. 역전파 재학습 없이 정책과 상호작용 기록을 바탕으로 새로운 보행 행동을 만들거나 센서·구동기 장애를 보정하며, 시뮬레이션에서 복구를 평가한다.
+related_ids: ["postech-gsai"]
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.14417
+  - type: paper
+    url: https://arxiv.org/html/2612.14417v1
+last_verified: '2026-12-13'
+verification_status: official-source

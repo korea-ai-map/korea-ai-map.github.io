@@ -1,0 +1,16 @@
+title: "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers"
+authors_org: "KAIST AI"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.15491'
+url: https://arxiv.org/abs/2612.15491
+abstract_ko: >-
+  강한 교사 모델과 자연어로 부정적 행동을 유도한 동일 모델을 대비시키는 증류 방법을 연구한다. 별도 강화학습 교사 없이 대조 보상을 만들고, 유도 성공률과 학생 정책 성능의 관계를 이론 및 수학 추론 실험으로 분석한다.
+related_ids: ["kaist"]
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.15491
+  - type: paper
+    url: https://arxiv.org/html/2612.15491v1
+last_verified: '2026-12-13'
+verification_status: official-source

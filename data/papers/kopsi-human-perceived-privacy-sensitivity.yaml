@@ -1,0 +1,18 @@
+title: "Beyond Identifiability: A Multidimensional Dataset for Human-Perceived Privacy Sensitivity in Social Media Images"
+authors_org: "성균관대학교 · Jaume I University"
+venue: "AAAI 2027 AI for Social Impact (accepted; arXiv 2026)"
+year: 2026
+arxiv_id: '2612.12857'
+url: https://arxiv.org/abs/2612.12857
+abstract_ko: >-
+  한국 소셜미디어 이미지 4,999장의 식별 가능성·위치·활동 민감도와 공유 허용 판단을 주석화한 KoPSI를 소개한다. 시각 표현과 미세조정 모델이 각 차원을 얼마나 포착하는지 비교하며, 원본 이미지 대신 주석·임베딩 중심으로 자료를 공개한다.
+related_ids: ["kopsi-data","kopsi-analysis"]
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.12857
+  - type: paper
+    url: https://arxiv.org/html/2612.12857v1
+  - type: github
+    url: https://github.com/dxlabskku/KoPSI
+last_verified: '2026-12-13'
+verification_status: verified

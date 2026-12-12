@@ -3,15 +3,19 @@ organization_id: rlwrld
 repo_type: framework
 url: https://github.com/wongyun-yu/DexEngine
 description_ko: >-
-  POSTECH·RLWRLD의 사람 시연 기반 로봇 데이터 생성 구현. 손 동작 리타기팅, 팔의 역기구학적 배치, 물리 시뮬레이션의 잔차 강화학습 보정, 데이터 기록·증강을 제공한다. 자체 코드는 Apache-2.0이며 외부 로봇 자산·데이터와 MANO 모델에는 원출처별 이용 조건이 적용된다.
+  POSTECH·RLWRLD의 사람 시연 기반 로봇 데이터 생성 구현. 손 동작 리타기팅, 역기구학적 배치와 잔차 강화학습 보정에 더해, 공개 v0.6 코드에서 부유형 손과 CPU·GPU 작업 분리, 배치 렌더링·기록 도구를 제공한다. 코드 버전과 별도 배포 데이터 버전은 구분되며, 자체 코드의 Apache-2.0과 외부 로봇 자산·데이터·MANO 모델의 조건은 각각 적용된다.
 language: Python
 license: "Apache-2.0 (code); external models, data and assets subject to their respective terms"
 sources:
   - type: github
     url: https://github.com/wongyun-yu/DexEngine
   - type: github
-    url: https://raw.githubusercontent.com/wongyun-yu/DexEngine/v0.1/LICENSE
+    url: https://raw.githubusercontent.com/wongyun-yu/DexEngine/v0.6/LICENSE
+  - type: github
+    url: https://raw.githubusercontent.com/wongyun-yu/DexEngine/v0.6/CHANGELOG.md
+  - type: github
+    url: https://raw.githubusercontent.com/wongyun-yu/DexEngine/v0.6/THIRD_PARTY.md
   - type: paper
     url: https://arxiv.org/abs/2611.33579
-last_verified: '2026-11-29'
+last_verified: '2026-12-13'
 verification_status: verified

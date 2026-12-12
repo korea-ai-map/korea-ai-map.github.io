@@ -1,0 +1,65 @@
+name: Planopolis
+organization_id: kaist
+model_family: Planopolis
+# 카드의 release 2026-12-08은 체크포인트 묶음 이름이다. 실제 HF 가중치 공개는 12월 11일이다.
+release_date: '2026-12-11'
+status: active
+modalities:
+  - image
+  - structured-data
+  - text
+  - video
+tasks:
+  - layout-to-3d-generation
+  - semantic-mesh-generation
+  - controlled-video-generation
+parameter_count:
+  # 여러 단계의 생성기·분류기와 비디오 어댑터를 하나의 파라미터 수로 합산하지 않는다.
+  value: null
+  disclosure: undisclosed
+context_length:
+  value: null
+  confidence: not-applicable
+availability:
+  api: false
+  weights: true
+  demo: false
+license:
+  name: CC-BY-NC-4.0; NVIDIA Open Model License (video derivative)
+  commercial_use: prohibited
+deployment:
+  cloud: true
+  on_premise: true
+languages:
+  - en
+base_model: microsoft/TRELLIS.2-4B; nvidia/Cosmos-Transfer2.5-2B
+# KAIST AI대학원·KAIST Urban Institute·연세대 공동 연구이다.
+# 외산 TRELLIS 기반 3D 생성기에 자체 Cascaded Semantic Conditioning을 도입해
+# 높이 정보를 반영한 의미 분포로 희소 구조를 만들고, 복셀 의미를 예측해 형상·면 의미로 이어지는 모듈을 학습했다.
+# 의미 지도와 높이 지도에서 생성한 도시 메시를 깊이·의미 조건으로 렌더링하고,
+# Cosmos의 LoRA와 제어 분기를 학습한 비디오 모델로 카메라 경로·텍스트에 맞춘 외관 영상을 생성한다.
+# HF에는 ss_flow·voxel_semantic·slat_flow·face_semantic·video의 실제 safetensors가 공개되어 있다.
+# TRELLIS 디코더와 NVIDIA 기반 모델은 포함되지 않으며 각각의 저장소와 조건에 따라 별도로 받아야 한다.
+# 비디오 파생 가중치에는 CC BY-NC 4.0과 NVIDIA Open Model License가 함께 적용된다.
+# 코드의 MIT 조건을 가중치의 상업 이용 허용으로 해석하지 않는다.
+links:
+  official: https://cvlab-kaist.github.io/Planopolis/
+  model_card: https://huggingface.co/sangohkim/Planopolis
+  huggingface: https://huggingface.co/sangohkim/Planopolis
+  github: https://github.com/cvlab-kaist/Planopolis
+  paper: https://arxiv.org/abs/2612.16851
+sources:
+  - type: model-card
+    url: https://huggingface.co/sangohkim/Planopolis
+  - type: huggingface
+    url: https://huggingface.co/sangohkim/Planopolis/commits/main
+  - type: official-docs
+    url: https://huggingface.co/sangohkim/Planopolis/blob/main/video/NOTICE
+  - type: github
+    url: https://github.com/cvlab-kaist/Planopolis
+  - type: official-website
+    url: https://cvlab-kaist.github.io/Planopolis/
+  - type: paper
+    url: https://arxiv.org/abs/2612.16851
+last_verified: '2026-12-13'
+verification_status: verified

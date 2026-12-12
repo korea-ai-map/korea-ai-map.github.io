@@ -1,0 +1,19 @@
+name: Isaac Sim 한국어 튜터 학습 데이터
+organization_id: naver-connect-foundation
+category: qa
+description_ko: >-
+  네이버 커넥트재단이 로봇 대회의 AI 튜터 학습에 사용한 질문·답변 33,696쌍.
+  Isaac Sim 5.1·Isaac Lab 2.3.2의 개념·코드·오류 해결 등 3,516개 주제를 다루며 한국어 답변은 30,996건이다.
+  공개 문서를 참고한 재작성·코드 예제를 포함하고, 대회 전용 내용과 중복·자리표시 코드를 제거했다.
+  파이썬 예제의 문법 검사는 실행 정확성 검증과 구분한다.
+  데이터는 Apache 2.0이며 원천 Isaac Sim·Isaac Lab과 별도 구성요소의 조건은 유지된다.
+languages: [ko, en]
+license: Apache-2.0
+url: https://huggingface.co/datasets/naver-connect/isaac-sim-tutor-ko-sft
+sources:
+  - type: huggingface
+    url: https://huggingface.co/datasets/naver-connect/isaac-sim-tutor-ko-sft
+  - type: huggingface
+    url: https://huggingface.co/naver-connect
+last_verified: '2026-12-13'
+verification_status: official-source

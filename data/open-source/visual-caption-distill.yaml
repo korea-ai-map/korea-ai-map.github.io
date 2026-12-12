@@ -1,0 +1,24 @@
+name: Visual Caption Distill
+organization_id: keti
+repo_type: inference-tool
+url: https://github.com/KETI-NLP/visual-caption-distill
+description_ko: >-
+  한국전자기술연구원 KETI-NLP가 2026년 12월 10일 공개한 이미지 캡션·OCR·근거 기반 QA 생성 파이프라인이다.
+  Qwen 기반 한국어 문서용·영어 일반 장면용 LoRA를 입력별로 선택하고, PaddleOCR·EasyOCR와 Gemma 기반
+  시각 검증기를 결합해 관찰 사실·추론·이미지 내 문자를 구분한 구조화 결과를 생성한다.
+  로컬 추론, 전용 OCR, 검증·QA 생성과 SFT·RPO 학습 스크립트가 포함되며, 불확실한 결과의 외부 API 전달은 선택 기능이다.
+  코드의 Apache-2.0 조건과 별개로 모델 가중치에는 각 기반 모델·배포 저장소의 이용 조건이 적용된다.
+  저장소의 품질·비용 수치는 개발팀의 특정 평가 조건에 따른 보고이며 오류 없는 생성을 보증하지 않는다.
+language: Python
+license: Apache-2.0
+sources:
+  - type: github
+    url: https://github.com/KETI-NLP/visual-caption-distill
+  - type: github
+    url: https://github.com/KETI-NLP/visual-caption-distill/blob/main/LICENSE
+  - type: github
+    url: https://github.com/KETI-NLP/visual-caption-distill/blob/main/scripts/infer_dual_lora.py
+  - type: huggingface
+    url: https://huggingface.co/KETI-NLP/qwen38-vision-captioner-lora
+last_verified: '2026-12-13'
+verification_status: official-source

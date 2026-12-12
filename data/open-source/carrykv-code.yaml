@@ -1,0 +1,17 @@
+name: "CarryKV"
+organization_id: korea-university-nlpai-lab
+repo_type: eval-tool
+url: https://github.com/Yoon-Jeong-ho/CarryKV
+description_ko: >-
+  요약 토큰의 문맥화된 KV 상태를 잘라 보존하고 위치를 재설정해 새 문맥에서 사용하는 CarryKV 구현. 모델별 생성·인과 개입·채점과 공개 예측의 통계 재현을 지원한다. 코드는 MIT이며 입력 자료와 생성 출력에는 별도 조건이 적용된다.
+language: "Python"
+license: "MIT (code); separate input-data and generated-output terms"
+sources:
+  - type: github
+    url: https://github.com/Yoon-Jeong-ho/CarryKV
+  - type: github
+    url: https://raw.githubusercontent.com/Yoon-Jeong-ho/CarryKV/main/LICENSE
+  - type: paper
+    url: https://arxiv.org/abs/2612.12618
+last_verified: '2026-12-13'
+verification_status: verified

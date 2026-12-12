@@ -1,0 +1,16 @@
+title: "RoboEscape: A Physical Escape-Room Benchmark for Diagnosing Dual-System VLAs"
+authors_org: "서울대학교 · KAIST · University of Massachusetts Amherst"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.14646'
+url: https://arxiv.org/abs/2612.14646
+abstract_ko: >-
+  모바일 조작 로봇이 단서와 선행조건을 찾아 탈출 퍼즐을 푸는 RoboEscape 평가를 제안한다. 상위 계획기 또는 하위 실행기를 기준 모듈로 대체해 실패 원인을 구분하고, 사람 평가의 여섯 난이도 축으로 성능을 분석한다.
+related_ids: ["snu-pi-lab"]
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.14646
+  - type: paper
+    url: https://arxiv.org/html/2612.14646v1
+last_verified: '2026-12-13'
+verification_status: official-source

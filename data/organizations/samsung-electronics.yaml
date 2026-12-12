@@ -1,0 +1,27 @@
+name_ko: 삼성전자
+name_en: Samsung Electronics
+organization_type: corporate
+country: KR
+headquarters: Suwon
+website: https://www.samsung.com/sec/
+ai_core_level: ai_enabled
+categories:
+  - consumer-electronics
+  - wearable-ai
+  - multimodal
+status: active
+description_ko: >-
+  수원에 본점을 둔 국내 전자 기업으로 모바일·웨어러블 기기의 AI 통합과 하드웨어를 개발한다.
+  구글·젠틀몬스터·워비파커와 협력한 인텔리전트 아이웨어에서 카메라·음성 입출력 및 Galaxy 스마트폰과의
+  분산 처리 설계를 담당한다. 이 제품의 생성형 AI는 구글 Gemini이며, 자체 기반 모델 연구조직 삼성리서치는 별도 항목으로 기록한다.
+models: []
+products:
+  - samsung-intelligent-eyewear
+open_source_links: []
+sources:
+  - type: official-website
+    url: https://www.samsung.com/sec/ir/reports-disclosures/public-disclosure/4045/
+  - type: official-website
+    url: https://news.samsung.com/us/samsung-announces-u-s-release-intelligent-eyewear-bringing-smart-way-world/
+last_verified: '2026-12-13'
+verification_status: official-source

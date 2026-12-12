@@ -1,0 +1,22 @@
+name: CarryKV Synthetic Evaluation Data
+organization_id: korea-university-nlpai-lab
+category: qa
+description_ko: >-
+  고려대 연구진이 문맥 기억의 관계 복원 능력을 평가하기 위해 공개한 영어 합성 입력·실험 기록. NatRel 대화 120쌍과 controlled A·B 각 200쌍 등을 제공하며, 같은 기억·질문 아래 두 이력의 개체와 값 연결만 바꾼다. 저자 작성 시나리오·질문·정답에는 CC BY 4.0을 적용하지만 Claude 생성 대화와 모델 출력·판정 기록은 별도 조건이다. 학습 분할과 모델 가중치는 포함하지 않는다.
+languages:
+  - en
+license: CC-BY-4.0 (author-created inputs only); separate terms for generated dialogues and records
+url: https://huggingface.co/datasets/yoonLM/CarryKV
+# NatRel JSONL 120행과 controlled/B.jsonl 200행을 직접 확인했다.
+# 여러 평가 조건·모델 예측 행을 독립 데이터 사례 수로 합산하지 않는다.
+sources:
+  - type: huggingface
+    url: https://huggingface.co/datasets/yoonLM/CarryKV
+  - type: official-docs
+    url: https://huggingface.co/datasets/yoonLM/CarryKV/blob/main/LICENSE.md
+  - type: github
+    url: https://github.com/Yoon-Jeong-ho/CarryKV
+  - type: paper
+    url: https://arxiv.org/abs/2612.12618
+last_verified: '2026-12-13'
+verification_status: verified

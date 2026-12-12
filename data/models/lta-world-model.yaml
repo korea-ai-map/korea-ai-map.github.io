@@ -1,0 +1,58 @@
+name: LTA World Models
+organization_id: snu-laal
+model_family: Latent Transform Attention
+# 최초 체크포인트 업로드는 12월 9일 23:33 UTC, 한국 시간 12월 10일이다.
+release_date: '2026-12-10'
+status: active
+modalities:
+  - image
+  - video
+tasks:
+  - novel-view-synthesis
+  - camera-controlled-video-generation
+  - world-modeling
+parameter_count:
+  # 1.3B는 Wan 기반 모델의 명칭이다. 별도 NVS 인코더까지 포함한 계열 전체 수로 전재하지 않는다.
+  value: null
+  disclosure: undisclosed
+context_length:
+  value: null
+  confidence: not-applicable
+availability:
+  api: false
+  weights: true
+  demo: false
+license:
+  name: CC-BY-NC-4.0
+  commercial_use: prohibited
+deployment:
+  cloud: true
+  on_premise: true
+languages: []
+base_model: Wan-AI/Wan2.1-T2V-1.3B (video world model)
+# 서울대 LAAL·MIT가 공동 지도하고 KAIST 등과 공동 연구한 카메라 제어 월드 모델이다.
+# 단순 Wan 파인튜닝이 아니라 잠재 행동을 직교 행렬로 나타내고 attention 안의 상대 변환으로 사용하는
+# 자체 LTA 구조를 제안한다. 카메라 정답 없이 NVS 재구성 학습으로 행동 인코더를 학습하고
+# 그 행동을 조건으로 외산 Wan 비디오 모델을 학습한다.
+# 공개 계열은 5개 문맥 뷰를 사용하는 NVS 200k 체크포인트와 Wan DMD 200 체크포인트다.
+# 공식 추론 예시는 관측 영상 13프레임에서 64프레임을 생성하며 별도 영상에서 카메라 움직임을 가져온다.
+# Wan 원천 가중치는 별도로 내려받아야 한다. 공개 코드의 MIT와 가중치의 비상업 조건을 구분한다.
+links:
+  official: https://joon-stack.github.io/LTA/
+  model_card: https://huggingface.co/quiet-storm/LTA
+  huggingface: https://huggingface.co/quiet-storm/LTA
+  github: https://github.com/joon-stack/LTA
+  paper: https://arxiv.org/abs/2612.15909
+sources:
+  - type: model-card
+    url: https://huggingface.co/quiet-storm/LTA
+  - type: huggingface
+    url: https://huggingface.co/quiet-storm/LTA/commits/main
+  - type: github
+    url: https://github.com/joon-stack/LTA
+  - type: official-website
+    url: https://joon-stack.github.io/LTA/
+  - type: paper
+    url: https://arxiv.org/abs/2612.15909
+last_verified: '2026-12-13'
+verification_status: verified

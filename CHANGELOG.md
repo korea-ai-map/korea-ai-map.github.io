@@ -8,20 +8,27 @@
 ## [2026.12]
 
 ### Added
+- **12월 13일 모델 보강 4건**: Kanana-2-o-1.3b, KETI CorpusClassifier v2, LTA, Planopolis를 실제 가중치 공개 근거로 추가. 자체 옴니모달 학습·증류·분류 구조·잠재 행동·의미 조건 학습 기여를 기록하고 외산 기반 모델 및 코드·가중치별 이용 조건을 구분.
+- **AI 제품 3건·조직 6곳**: 티로, 메이플스토리 월드 휙, 삼성 인텔리전트 아이웨어를 추가. 최초 출시와 구독 유통 확대, 제작 제한 베타, 외산 Gemini 사용을 구분하고 더플레이토·넥슨코리아·삼성전자·네이버 커넥트재단·룸821·서울대 LAAL을 연결.
+- **데이터셋 8건·벤치마크 4건**: KoASRBench, 네이버 로봇 대회 보상 설계·Isaac Sim 튜터, 법률 PII 보조 자료, CarryKV, KoPSI, Instruct2Alert, ReSwap을 보강. 파일·시나리오·평가 행 수와 중복 부분집합, 원영상 미배포, 혼합 라이선스 및 재현 가능한 범위를 구분.
+- **공개 구현 15건·연구 논문 46건**: Visual Caption Distill과 B-MEM·CarryKV·Instruct2Alert·KoPSI·LTA·Planopolis·RayWrist·REFILL·ReMemSplat·ReSwap·보상 모델 정확성 보강·SMDC·TileKV·WOLF의 코드를 추가. 최근 논문의 국내 연구 소속과 2027년 학회 승인·2026년 사전공개를 구분하고 실제 배포된 자산에 연결.
 - **12월 8일 모델 보강 13건**: Solar Mini 4.5 정식판, Kanana-2 오디오 인코더 2종, LEAN 2종, ETRI SafeQwen·Trinity Vero600K 각 2종, Causilo 1.5·DPC·PokéWorld·ManyUp을 추가. 외부 기반 모델·코덱·특징 추출기와 국내 연구진의 학습 기여를 구분하고, 같은 계열의 추론 설정·배포 형식은 중복 집계하지 않음.
 - **기업·여행 AI 제품 4건**: 한컴 Agentic OS 베타, Datumo Eval, 카카오 AI 에이전트 마켓플레이스, NOL AI노리를 실제 서비스 개시 근거로 추가. 한컴·놀유니버스·Nums AI·서울대 VGI Lab·서강대 NLP·ISDS Lab 등 조직 5곳을 연결.
 - **데이터셋 12건·벤치마크 12건**: 한국어 최신성·지식 적용·안전성·금융 평가, 한국 문화 VQA, CUASense·GPL, CERA-Bench, BlenderObj, SitCom, PokéWorld 기록 및 HuGEM 실물 평가를 보강. 비공개 정답과 공개 파일, 접근 승인, 원천·재배포본, 학습용·평가용 자료 및 부분집합의 중복을 구분.
 - **공개 구현 17건**: Ko-FreshQA·Ko-RealtimeQA 평가 도구, KoTag Guard, LEAN·GPL·HuGEM·Causilo·FlashSDA·DPC·PokéWorld·ManyUp·CERA·DemoShift·FinRED·NaviDrive·ProbFormer·SpikeBill을 추가. 코드와 가중치·원천 데이터의 이용 조건, 미배포 기능과 라이선스 미명시를 기록.
 - **연구 논문 56건 보강**: 최근 arXiv 공개 연구 54편과 기존 자산에 연결되는 FinRED(2026년 6월)·HoliSafe(2025년) 누락분 2편을 추가. 국내 주도·공동연구 소속과 학회 표기 근거를 확인하고, 공개 예정 코드·가중치는 별도 자산으로 등재하지 않음.
-- **데이터 확충**: 조직 177 · 모델 251 · 제품 97 · 오픈소스 114 · 데이터셋 163 · 벤치마크 57 · 논문 459 (합계 1318). 이번 갱신은 신규 119건·기존 20건 수정.
+- **데이터 확충**: 조직 183 · 모델 255 · 제품 100 · 오픈소스 129 · 데이터셋 171 · 벤치마크 61 · 논문 505 (합계 1404). 12월 13일 갱신은 신규 86건·기존 6건 수정. 12월 8일 갱신은 신규 119건·기존 20건 수정으로 당시 합계 1318건.
 
 ### Changed
+- DexEngine 데이터의 v0.5 재생성·공개 시연 331,530건·577.7시간을 반영하고 전체 생성량 및 폐기 표식 자료와 구분. 공개 구현은 현재 v0.6 코드·Apache-2.0 및 제3자 조건으로 갱신하며 데이터 버전과 별도로 기록.
+- 카카오·KETI·KAIST AI대학원·고려대 NLP & AI 연구실의 신규 모델·구현 연결과 검증일을 갱신.
 - Solar Mini 4.5 Preview를 정식판 자동 연결 근거로 `deprecated` 처리. Solar Mini 4는 고정 버전의 12월 30일 종료 전까지 활성 상태를 유지하며 별칭의 연결 변경을 기록.
 - 한국어 PII 탐지 모델의 v2를 기존 계열에서 갱신하고 법률 오탐 억제용 재학습·평가 범위를 명시. Upstage Document Parse의 머리말·꼬리말 제외 옵션과 Solar API의 정식 모델·가격 공개 상태를 갱신.
 - KMME r8의 참조 답·검수 구성을 반영하고 KoEVD-Compact의 솔트룩스 재배포를 기존 항목에 연결. Datumo·셀렉트스타 명칭 설명, KLEAR·Trinity 논문 및 관련 조직의 자산 연결을 갱신.
 - README와 PLAN의 집계 기준일·수록 규모를 실제 YAML 파일 수에 맞추고 11월 스냅샷 집계는 보존.
 
 ### Not included
+- 12월 13일 확인에서 단순 외산 LoRA·양자화·서빙 변형, 독자 개발 근거가 부족한 후보 및 출시 예정 제품은 제외. ReMemSplat은 가중치가 공개 예정이므로 코드·논문만 수록하고 RoboEscape·Point or Abstain은 실제 평가 자료 배포를 확인하지 못해 논문만 수록. KoPSI는 같은 자료의 중복 벤치마크 항목을 만들지 않음.
 - 외산 기반의 단순 미세조정·양자화·변환본, 국내 개발 주체가 불명확한 K-CUA, 독자 학습 근거가 부족한 KoTag Guard 모델은 보류. KoTag Guard의 공개 구현은 별도 수록.
 - 출시 예정 제품과 배포 예정 연구 가중치는 제외. HuGEM 원천 학습 시연은 허브 인증 없이 실제 파일을 확인하지 못해 데이터셋 추가를 보류하고 공개 평가 절차·결과·코드만 수록.
 

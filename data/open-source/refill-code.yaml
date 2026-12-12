@@ -1,0 +1,18 @@
+name: "REFILL"
+repo_type: inference-tool
+url: https://github.com/lmo970901/REFILL
+description_ko: >-
+  영상 픽셀 사전 가지치기와 답변 후 KV 캐시 완성으로 다중 질문 추론을 지원하는 REFILL 구현. 모델별 어댑터와 정확도·지연 평가 도구를 제공한다. 자체 코드의 MIT와 함께 별도 라이선스가 있거나 명시되지 않은 비교 기법 코드의 조건을 확인해야 한다.
+language: "Python"
+license: "MIT (own code); mixed third-party baseline terms, including code without a license; separate weights/data terms"
+sources:
+  - type: github
+    url: https://github.com/lmo970901/REFILL
+  - type: github
+    url: https://raw.githubusercontent.com/lmo970901/REFILL/main/LICENSE
+  - type: github
+    url: https://raw.githubusercontent.com/lmo970901/REFILL/main/THIRD_PARTY_NOTICES.md
+  - type: paper
+    url: https://arxiv.org/abs/2612.14464
+last_verified: '2026-12-13'
+verification_status: verified

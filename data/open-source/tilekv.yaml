@@ -1,0 +1,16 @@
+name: "TileKV"
+repo_type: inference-tool
+url: https://github.com/GyuyeongKim/TileKV-public
+description_ko: >-
+  CPU 기반 vLLM의 접두사 캐시 재사용을 위한 TileKV 구현. Intel AMX용 INT8 KV 저장·공유 읽기 주의 커널과 읽기 시간 기반 스케줄링, 재현 스크립트를 제공한다.
+language: "Python · C++"
+license: "Apache-2.0"
+sources:
+  - type: github
+    url: https://github.com/GyuyeongKim/TileKV-public
+  - type: github
+    url: https://raw.githubusercontent.com/GyuyeongKim/TileKV-public/main/LICENSE
+  - type: paper
+    url: https://arxiv.org/abs/2612.12029
+last_verified: '2026-12-13'
+verification_status: verified

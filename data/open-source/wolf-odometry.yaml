@@ -1,0 +1,16 @@
+name: "WOLF"
+repo_type: framework
+url: https://github.com/Hyunho111/WOLF
+description_ko: >-
+  관측된 지면 법선으로 바퀴 운동을 3차원 적분하는 단안 시각·바퀴 주행 추정 구현. 깊이 모델 준비, 설정·실행, 데이터 변환 도구와 실시간 추정기를 제공한다. 자체 추가 코드는 BSD-3-Clause이며 기반 구현·모델·자료의 조건은 별도로 적용된다.
+language: "C++ · Python"
+license: "BSD-3-Clause (WOLF additions); mixed upstream code, model and data terms"
+sources:
+  - type: github
+    url: https://github.com/Hyunho111/WOLF
+  - type: github
+    url: https://raw.githubusercontent.com/Hyunho111/WOLF/main/LICENSE
+  - type: paper
+    url: https://arxiv.org/abs/2612.14306
+last_verified: '2026-12-13'
+verification_status: verified

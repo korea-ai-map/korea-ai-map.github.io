@@ -1,0 +1,27 @@
+name_ko: 룸821
+name_en: Room821 Inc.
+organization_type: startup
+country: KR
+headquarters: 서울특별시 서대문구
+website: https://schift.io/
+ai_core_level: model_builder
+categories:
+  - document-ai
+  - speech-recognition
+  - privacy
+  - ai-evaluation
+status: active
+description_ko: >-
+  Schift 브랜드로 문서 OCR·음성인식·개인정보 처리 서비스를 개발하는 국내 기업.
+  공식 Hugging Face 계정에서 모델과 한국어 음성인식 평가 자료 KoASRBench 등을 공개한다.
+models: []
+products: []
+open_source_links:
+  - https://huggingface.co/schift-io
+sources:
+  - type: official-website
+    url: https://schift.io/ko/terms/
+  - type: huggingface
+    url: https://huggingface.co/schift-io
+last_verified: '2026-12-13'
+verification_status: official-source

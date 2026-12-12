@@ -1,0 +1,16 @@
+title: "ShotFix: Agentic Tree Search for Multi-Shot Video Generation"
+authors_org: "고려대학교 인공지능학과 · Runway"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.16083'
+url: https://arxiv.org/abs/2612.16083
+abstract_ko: >-
+  다중 장면 영상 생성의 오류를 프롬프트·참조 이미지·키프레임 수정 후보의 트리 탐색으로 보정하는 ShotFix를 제안한다. 평가·제안·선택·장면 연결 에이전트가 후보와 지속 상태를 관리하며, 대본 준수와 장면 간 일관성을 평가한다.
+related_ids: []
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.16083
+  - type: paper
+    url: https://arxiv.org/html/2612.16083v1
+last_verified: '2026-12-13'
+verification_status: official-source

@@ -1,0 +1,17 @@
+name: "Latent Transform Attention (LTA)"
+organization_id: snu-laal
+repo_type: framework
+url: https://github.com/joon-stack/LTA
+description_ko: >-
+  잠재 행동을 직교 변환으로 주의 연산에 적용하는 LTA 연구 구현. 새 시점 합성 인코더 학습, Wan 기반 세계 모델 학습과 영상 생성 명령을 제공한다. 자체 코드는 MIT, 포함된 minWM은 Apache-2.0이며 모델 가중치는 별도 배포 조건을 따른다.
+language: "Python"
+license: "MIT (own code); Apache-2.0 (minWM); separate model-weight terms"
+sources:
+  - type: github
+    url: https://github.com/joon-stack/LTA
+  - type: github
+    url: https://raw.githubusercontent.com/joon-stack/LTA/main/LICENSE
+  - type: paper
+    url: https://arxiv.org/abs/2612.15909
+last_verified: '2026-12-13'
+verification_status: verified

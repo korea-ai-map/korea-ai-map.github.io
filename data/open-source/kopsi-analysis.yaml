@@ -1,0 +1,14 @@
+name: "KoPSI analysis"
+repo_type: eval-tool
+url: https://github.com/dxlabskku/KoPSI
+description_ko: >-
+  KoPSI의 개인정보 민감도 주석을 분석하고 고정 임베딩 및 미세조정 모델을 비교하는 코드. 중복을 고려한 분할, 학습·평가 스크립트와 사전 계산 임베딩을 제공한다. 원본 이미지는 공개하지 않으며 코드·자료의 명시적 라이선스는 아직 확인되지 않았다.
+language: "Python"
+license: "Not specified; citation and license announced as forthcoming"
+sources:
+  - type: github
+    url: https://github.com/dxlabskku/KoPSI
+  - type: paper
+    url: https://arxiv.org/abs/2612.12857
+last_verified: '2026-12-13'
+verification_status: verified

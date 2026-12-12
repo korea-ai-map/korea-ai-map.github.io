@@ -1,0 +1,33 @@
+name_ko: 삼성 인텔리전트 아이웨어
+name_en: Samsung Intelligent Eyewear
+organization_id: samsung-electronics
+description_ko: >-
+  삼성전자가 구글·젠틀몬스터·워비파커와 협력해 개발한 AI 안경으로, 2026년 12월 10일 판매를 시작했다.
+  카메라로 보는 주변 환경에 대한 질의응답, 음성 대화·번역, 정보 요약과 스마트폰 연계 작업을 제공한다.
+  삼성은 카메라·마이크·스피커 및 Galaxy 스마트폰으로 일부 연산을 넘기는 분산 처리 구조를 설계했고,
+  생성형 AI에는 외산 모델인 구글 Gemini를 사용한다. 미국은 두 브랜드의 컬렉션을, 한국은 젠틀몬스터 컬렉션을 판매한다.
+  활성화에는 지원 국가의 삼성·구글 계정과 호환 스마트폰이 필요하며, 제품과 기능에는 연령·지역 제한이 있다.
+categories:
+  - wearable-ai
+  - multimodal-assistant
+  - consumer-electronics
+target_users:
+  - consumer
+delivery_type:
+  - hardware
+models_used: []
+model_ownership: external-model
+pricing_public: true
+status: active
+website: https://www.samsung.com/us/intelligent-eyewear/
+sources:
+  - type: official-website
+    url: https://www.samsung.com/us/intelligent-eyewear/
+  - type: official-website
+    url: https://news.samsung.com/us/samsung-announces-u-s-release-intelligent-eyewear-bringing-smart-way-world/
+  - type: official-website
+    url: https://news.samsung.com/kr/삼성전자-구글·젠틀몬스터·워비파커와-협업한-인
+  - type: official-website
+    url: https://www.gentlemonster.com/kr/ko/category/intelligent-eyewear/shop-all
+last_verified: '2026-12-13'
+verification_status: official-source

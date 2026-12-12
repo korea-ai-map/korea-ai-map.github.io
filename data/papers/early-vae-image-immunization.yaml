@@ -1,0 +1,16 @@
+title: "Rethinking Image Immunization for Transferable and Purification-Robust Protection"
+authors_org: "POSTECH · GIST"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.15036'
+url: https://arxiv.org/abs/2612.15036
+abstract_ko: >-
+  생성형 모델에 의한 이미지 조작을 방해하는 보호 교란의 모델 간 전이성과 정화 저항성을 함께 연구한다. 초기 VAE 인코더 표현과 채널 간 관계를 교란하는 목적함수를 사용해 여러 확산 모델과 후처리 조건에서 평가한다.
+related_ids: []
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.15036
+  - type: paper
+    url: https://arxiv.org/html/2612.15036v1
+last_verified: '2026-12-13'
+verification_status: official-source

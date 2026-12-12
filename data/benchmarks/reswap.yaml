@@ -1,0 +1,17 @@
+name: ReSwap
+category: multimodal
+description_ko: >-
+  서울대학교 연구진의 이미지 편집 평가자 진단 벤치마크. 같은 편집 결과에 다른 요청을 제시해
+  요청된 변화와 요청 밖 변화를 점수 체계가 구별하는지 검사한다.
+  합성·자연 이미지의 요청·원천 교환, 실제 편집과 무변경 출력 등 12가지 조건을 평가하며
+  한 객체 내부의 추가 변화와 변화량을 검사하는 확장도 제공한다.
+  공개 실행·분석 코드와 평가 점수를 제공하지만 재배포가 제한된 원천은 공개본에서 제외한다.
+  조건 충족 수는 전문가 선호 일치율과 별개 지표이며, 특정 평가자의 점수를 보편적인 편집 품질로 해석하지 않는다.
+url: https://huggingface.co/datasets/sihyuun/ReSwap
+sources:
+  - type: huggingface
+    url: https://huggingface.co/datasets/sihyuun/ReSwap
+  - type: official-website
+    url: https://wannagetacat.github.io/ReSwap/
+last_verified: '2026-12-13'
+verification_status: official-source

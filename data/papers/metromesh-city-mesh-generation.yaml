@@ -1,0 +1,18 @@
+title: "MetroMesh: City Mesh Generation from Sparse Aerial Views via Geometry-Anchored Masked Voxel Completion"
+authors_org: "KAIST AI · NAVER AI Lab · 서울대학교 AI연구원"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.13005'
+url: https://arxiv.org/abs/2612.13005
+abstract_ko: >-
+  희소 항공 영상으로 도시 메시를 생성하는 MetroMesh를 제안한다. 실제 축척의 중첩 구간마다 가려진 복셀을 완성하고 관측 기하와 영상 특징을 결합해 텍스처 메시를 조립하며, 학습에 쓰지 않은 도시에서 평가한다.
+related_ids: ["kaist","naver","snu-aiis"]
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.13005
+  - type: paper
+    url: https://arxiv.org/html/2612.13005v1
+  - type: official-website
+    url: https://metro-mesh.github.io/
+last_verified: '2026-12-13'
+verification_status: official-source

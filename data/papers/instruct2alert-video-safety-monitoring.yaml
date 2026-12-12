@@ -1,0 +1,18 @@
+title: "Instruct2Alert: Decoupling Visual Verification from Temporal Alert Control in Video Safety Monitoring"
+authors_org: "POSTECH"
+venue: "WACV 2027 Applications Track (accepted; arXiv 2026)"
+year: 2026
+arxiv_id: '2612.12805'
+url: https://arxiv.org/abs/2612.12805
+abstract_ko: >-
+  자연어 안전 지시를 시각 검증 조건과 시간적 경보 제어로 분리하는 Instruct2Alert를 제안한다. 별도 VLM 학습 없이 대상·조건을 확인하고 지속시간과 해제 허용치를 적용하며, 85개 영상의 100개 시나리오에서 오경보와 탐지 지연의 관계를 평가한다.
+related_ids: ["instruct2alert-annotations","instruct2alert","instruct2alert-code"]
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.12805
+  - type: paper
+    url: https://arxiv.org/pdf/2612.12805
+  - type: github
+    url: https://github.com/yoelshin-postech/Instruct2Alert
+last_verified: '2026-12-13'
+verification_status: verified

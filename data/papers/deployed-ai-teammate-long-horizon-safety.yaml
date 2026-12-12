@@ -1,0 +1,16 @@
+title: "When Agent Responses Shape What Follows: Safety in a Deployed AI Teammate"
+authors_org: "KRAFTON"
+venue: "NeurIPS 2026 BiAlign Workshop (oral)"
+year: 2026
+arxiv_id: '2612.17122'
+url: https://arxiv.org/abs/2612.17122
+abstract_ko: >-
+  상용 멀티플레이 게임에 배포된 음성 AI 동료의 한국어·영어 대화를 분석한다. 과거 에이전트의 부적절한 응답이 이후 상호작용의 안전성에 미치는 영향을 평가하고, 안전 규칙 수정과 대화 이력 편집을 통한 완화 가능성을 조사한다.
+related_ids: ["krafton-ai"]
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.17122
+  - type: paper
+    url: https://arxiv.org/html/2612.17122v1
+last_verified: '2026-12-13'
+verification_status: official-source

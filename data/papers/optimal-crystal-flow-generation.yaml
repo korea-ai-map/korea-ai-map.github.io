@@ -1,0 +1,16 @@
+title: "Optimal Crystal Flow for Fast and Reliable Crystal Generation"
+authors_org: "서울대학교 · KAIST · UIUC · 이화여자대학교 · 한화에어로스페이스 · 강원대학교"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.15987'
+url: https://arxiv.org/abs/2612.15987
+abstract_ko: >-
+  결정 구조 생성에서 원자 배치의 모호성을 샘플 내부의 최적 대응으로 해소하는 OCFlow를 제안한다. 흐름 매칭의 좌표 이동을 줄여 적은 샘플링 단계와 학습보다 큰 결정 구조에서도 유효성과 안정성을 평가한다.
+related_ids: ["snu-vip-lab"]
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.15987
+  - type: paper
+    url: https://arxiv.org/html/2612.15987v1
+last_verified: '2026-12-13'
+verification_status: official-source

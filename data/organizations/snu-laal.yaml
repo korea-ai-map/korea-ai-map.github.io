@@ -1,0 +1,30 @@
+name_ko: 서울대 학습 및 적응 알고리즘 연구실
+name_en: SNU Learning and Adaptation Algorithms Lab
+organization_type: university-lab
+country: KR
+headquarters: Seoul
+website: https://snu-laal.com/
+ai_core_level: research_only
+categories:
+  - machine-learning
+  - representation-learning
+  - world-model
+status: active
+description_ko: >-
+  김태섭 교수가 이끄는 서울대 데이터사이언스대학원 소속 LAAL. 메타 학습·표현 학습·에이전트 학습과 적응 알고리즘을 연구하며, 공동 연구로 잠재 행동을 학습하는 LTA 카메라 제어 월드 모델의 가중치와 구현을 공개했다.
+models:
+  - lta-world-model
+products: []
+open_source_links:
+  - https://github.com/joon-stack/LTA
+sources:
+  - type: official-website
+    url: https://snu-laal.com/
+  - type: official-website
+    url: https://snu-laal.com/people.html
+  - type: official-website
+    url: https://gsds.snu.ac.kr/people-post/taesup-kim/
+  - type: official-website
+    url: https://joon-stack.github.io/LTA/
+last_verified: '2026-12-13'
+verification_status: verified

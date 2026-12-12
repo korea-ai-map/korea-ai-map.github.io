@@ -1,0 +1,16 @@
+title: "When and What to Query in Robot Task Planning under Partial Observability"
+authors_org: "서강대학교 · Vertical Labs"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.14322'
+url: https://arxiv.org/abs/2612.14322
+abstract_ko: >-
+  부분적으로만 관측되는 로봇 작업에서 외부에 언제 무엇을 질문할지 결정하는 방법을 제안한다. 가능한 상태에 대한 가중 믿음의 불확실성으로 질문 시점을 정하고 기대 정보 감소가 큰 질문을 골라 계획을 갱신한다.
+related_ids: []
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.14322
+  - type: paper
+    url: https://arxiv.org/html/2612.14322v1
+last_verified: '2026-12-13'
+verification_status: official-source

@@ -1,0 +1,16 @@
+title: "Bridging the Gap between Theory of Mind and Action in LLMs"
+authors_org: "KAIST AI"
+venue: "arXiv"
+year: 2026
+arxiv_id: '2612.14374'
+url: https://arxiv.org/abs/2612.14374
+abstract_ko: >-
+  언어모델이 타인의 믿음과 의도를 추론해도 그에 맞는 행동을 선택하지 못하는 간극을 연구한다. 협력·경쟁 상황의 ToMA 평가를 구성하고 행동 선택 단계에서 마음이론 정보를 명시하는 전략을 비교한다.
+related_ids: ["kaist"]
+sources:
+  - type: paper
+    url: https://arxiv.org/abs/2612.14374
+  - type: paper
+    url: https://arxiv.org/html/2612.14374v1
+last_verified: '2026-12-13'
+verification_status: official-source

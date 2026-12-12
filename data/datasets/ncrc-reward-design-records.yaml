@@ -1,0 +1,19 @@
+name: NAVER Connect Robotics Cup 보상 설계 기록
+organization_id: naver-connect-foundation
+category: domain-specific
+description_ko: >-
+  네이버 커넥트재단의 2026년 고등학생 로봇 대회에서 수집한 보행 강화학습 기록.
+  187팀의 보상 가중치 변경·학습 13,134건과 예선 제출 평가 845건, 기준 설정·팀 정보·영상 498편을 제공한다.
+  같은 학습 기록을 시간순으로 정리한 team_journey는 별도의 추가 학습 사례가 아니다.
+  Isaac Lab의 H1·Go2 시뮬레이션과 PPO를 사용했으며 본선 대결 기록은 포함하지 않는다.
+  참가자 동의 후 익명화한 자료로 CC BY-NC 4.0 조건을 적용한다.
+languages: [ko, en]
+license: CC-BY-NC-4.0
+url: https://huggingface.co/datasets/naver-connect/naver-connect-robotics-cup
+sources:
+  - type: huggingface
+    url: https://huggingface.co/datasets/naver-connect/naver-connect-robotics-cup
+  - type: official-website
+    url: https://robotics.connect.or.kr/info
+last_verified: '2026-12-13'
+verification_status: official-source

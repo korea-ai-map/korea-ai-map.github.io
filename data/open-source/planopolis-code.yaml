@@ -1,0 +1,19 @@
+name: "Planopolis code"
+organization_id: kaist
+repo_type: framework
+url: https://github.com/cvlab-kaist/Planopolis
+description_ko: >-
+  의미·높이 지도에서 3D 도시 메시를 만들고 경로별 외관 영상을 생성하는 Planopolis 구현. 메시 추론·영상 생성과 설치·설정 도구를 제공한다. 코드는 MIT이며 별도 가중치의 CC BY-NC 4.0과 Cosmos 파생 영상 모델의 NVIDIA 이용 조건을 구분해야 한다.
+language: "Python"
+license: "MIT (code); CC-BY-NC-4.0 (weights), with additional NVIDIA terms for video weights"
+sources:
+  - type: github
+    url: https://github.com/cvlab-kaist/Planopolis
+  - type: github
+    url: https://raw.githubusercontent.com/cvlab-kaist/Planopolis/main/LICENSE
+  - type: github
+    url: https://raw.githubusercontent.com/cvlab-kaist/Planopolis/main/THIRD_PARTY_NOTICES.md
+  - type: paper
+    url: https://arxiv.org/abs/2612.16851
+last_verified: '2026-12-13'
+verification_status: verified
